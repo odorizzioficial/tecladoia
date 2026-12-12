@@ -1,6 +1,6 @@
 # Teclado IA
 
-<img width="1672" height="941" alt="CapaTecladoIAOdorizzi" src="https://github.com/user-attachments/assets/1c1c8ba2-60f0-40fa-ab6a-a3ca2fc0a83b" />
+<p align="center"><img src="docs/capa.jpg" alt="TecladoIA: sua IA sempre ao seu lado"></p>
 
 **Um teclado Android com IA dentro.** Corrija, melhore, traduza, resuma e reescreva o que você digita, ou dite por voz, sem sair do app em que você está. Funciona com a sua chave do **Google Gemini** ou com uma **IA offline** que roda no próprio aparelho, sem servidor intermediário e sem conta.
 
