@@ -6,13 +6,6 @@
 
 App nativo em Kotlin + Jetpack Compose. Grátis, de código aberto e sem root.
 
-<p align="center">
-  <img src="docs/screenshots/04-assistente.jpg" width="23%" alt="Assistente: motor de IA em uso e estado do serviço">
-  <img src="docs/screenshots/03-funcoes.jpg" width="23%" alt="Minhas funções: seus próprios prompts">
-  <img src="docs/screenshots/01-layout.jpg" width="23%" alt="Teclado: layout Vidro Líquido">
-  <img src="docs/screenshots/02-definicoes.jpg" width="23%" alt="Definições: IA, idiomas, barra e aparência">
-</p>
-
 ## ✨ Destaques
 
 - **IA em cada tecla de atalho:** Corrigir, Melhorar, Traduzir, Mudar tom, Resumir e Reescrever, aplicados direto no campo, com **Desfazer** na própria barra.
