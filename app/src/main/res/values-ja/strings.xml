@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">初期設定に戻す</string>
     <string name="kb_strip_added">上部バーに追加しました。</string>
     <string name="kb_strip_removed">上部バーから外しました。</string>
-    <string name="kb_timer_sound_title">タイマーの音</string>
+    <string name="kb_timer_sound_title">音と振動</string>
     <string name="kb_timer_sound_pick">端末の音を選ぶ</string>
     <string name="kb_timer_sound_default">標準のアラーム音</string>
     <string name="kb_timer_sound_note">音とバイブレーションのスイッチはタイマー内にあり、初期設定ではオフです。</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">アラームとリマインダーに針式の時計を追加。タップやドラッグで時、続けて分（1分刻み）を選べます。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">写真と動画</string>
+    <string name="perm_photos_sub">キーボードが新しいスクリーンショットを貼り付け用に表示します。端末のギャラリーを読むだけで、何も送信しません。</string>
+    <string name="kb_sounds_sound_sub">時間になると音を鳴らします。</string>
+    <string name="kb_sounds_vibe_sub">時間になると端末が振動します。</string>
+    <string name="kb_sounds_note">タイマーは音と振動がオフで始まり、アラームとリマインダーは両方オンで始まります。それぞれに専用の音とスイッチがあります。</string>
+    <string name="news_all_46">写真と動画の権限を最初に求めるようになりました（任意のShizukuなら自動で許可）。「音と振動」で、タイマー・アラーム・リマインダーそれぞれの音とスイッチを設定できます。</string>
 </resources>

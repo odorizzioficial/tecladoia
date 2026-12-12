@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">Restore default</string>
     <string name="kb_strip_added">Added to the top bar.</string>
     <string name="kb_strip_removed">Removed from the top bar.</string>
-    <string name="kb_timer_sound_title">Timer sound</string>
+    <string name="kb_timer_sound_title">Sounds and vibration</string>
     <string name="kb_timer_sound_pick">Choose a sound from your phone</string>
     <string name="kb_timer_sound_default">Default alarm sound</string>
     <string name="kb_timer_sound_note">The sound and vibration switches are inside the timer and come off by default.</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">Alarms and reminders now have an analog clock: tap or drag to pick the hour and then the minutes (any minute).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">Photos and videos</string>
+    <string name="perm_photos_sub">The keyboard offers your new screenshot to paste. It only reads the gallery on the device, nothing is sent.</string>
+    <string name="kb_sounds_sound_sub">Plays the sound when the time comes.</string>
+    <string name="kb_sounds_vibe_sub">Vibrates the phone when the time comes.</string>
+    <string name="kb_sounds_note">The timer starts with sound and vibration off. Alarms and reminders start with both on. Each one has its own sound and switches.</string>
+    <string name="news_all_46">Photos and videos permission is now asked right at the start (and optional Shizuku grants it automatically). In Sounds and vibration, the timer, alarm and reminder each have their own sound and sound/vibration switches.</string>
 </resources>

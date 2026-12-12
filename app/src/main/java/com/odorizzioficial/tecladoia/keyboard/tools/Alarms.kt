@@ -46,6 +46,8 @@ object Alarms {
     const val PREF_TIMER_SOUND_ON = "timer_sound_on"
     const val PREF_TIMER_VIBRATE_ON = "timer_vibrate_on"
     const val PREF_TIMER_SOUND_URI = "timer_sound_uri"
+    const val PREF_ALARM_SOUND_URI = "alarm_sound_uri"
+    const val PREF_REM_SOUND_URI = "reminder_sound_uri"
     const val PREF_ALARM_SOUND = "alarm_sound_on"
     const val PREF_ALARM_VIBRATE = "alarm_vibrate_on"
     const val PREF_REM_SOUND = "reminder_sound_on"
@@ -287,7 +289,8 @@ class AlarmReceiver : BroadcastReceiver() {
                 // Som e vibracao seguem as chaves do painel de alarmes (ligadas por padrao).
                 Alarms.ring(
                     context, KeyboardPrefs.getBool(context, Alarms.PREF_ALARM_SOUND, true),
-                    KeyboardPrefs.getBool(context, Alarms.PREF_ALARM_VIBRATE, true), ""
+                    KeyboardPrefs.getBool(context, Alarms.PREF_ALARM_VIBRATE, true),
+                    KeyboardPrefs.getString(context, Alarms.PREF_ALARM_SOUND_URI)
                 )
                 Alarms.notifyRing(
                     context, id,
@@ -317,7 +320,8 @@ class AlarmReceiver : BroadcastReceiver() {
                 Alarms.removeReminder(context, id)
                 Alarms.ring(
                     context, KeyboardPrefs.getBool(context, Alarms.PREF_REM_SOUND, true),
-                    KeyboardPrefs.getBool(context, Alarms.PREF_REM_VIBRATE, true), ""
+                    KeyboardPrefs.getBool(context, Alarms.PREF_REM_VIBRATE, true),
+                    KeyboardPrefs.getString(context, Alarms.PREF_REM_SOUND_URI)
                 )
                 Alarms.notifyRing(
                     context, 9500 + id,

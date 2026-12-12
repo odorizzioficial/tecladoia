@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">Restaurar valores por defecto</string>
     <string name="kb_strip_added">Añadido a la barra superior.</string>
     <string name="kb_strip_removed">Quitado de la barra superior.</string>
-    <string name="kb_timer_sound_title">Sonido del temporizador</string>
+    <string name="kb_timer_sound_title">Sonidos y vibración</string>
     <string name="kb_timer_sound_pick">Elegir un sonido del teléfono</string>
     <string name="kb_timer_sound_default">Sonido de alarma predeterminado</string>
     <string name="kb_timer_sound_note">Los interruptores de sonido y vibración están dentro del temporizador y vienen desactivados.</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">Las alarmas y recordatorios ahora tienen un reloj de agujas: toca o arrastra para elegir la hora y luego los minutos (cualquier minuto).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">Fotos y videos</string>
+    <string name="perm_photos_sub">El teclado ofrece la captura nueva para pegar. Solo lee la galería del dispositivo, no se envía nada.</string>
+    <string name="kb_sounds_sound_sub">Suena cuando llegue la hora.</string>
+    <string name="kb_sounds_vibe_sub">Vibra el teléfono cuando llegue la hora.</string>
+    <string name="kb_sounds_note">El temporizador viene con sonido y vibración desactivados. Alarmas y recordatorios vienen con ambos activados. Cada uno tiene su propio sonido e interruptores.</string>
+    <string name="news_all_46">El permiso de fotos y videos ahora se pide al inicio (y Shizuku opcional lo concede solo). En Sonidos y vibración, temporizador, alarma y recordatorio tienen cada uno su sonido e interruptores.</string>
 </resources>

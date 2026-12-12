@@ -126,21 +126,6 @@ fun KeyboardScreen(modifier: Modifier = Modifier) {
     var test by remember { mutableStateOf("") }
     val savedPrompts by AppGraph.prompts.prompts.collectAsState(initial = emptyList())
 
-    // Print novo na barra vem ligado por padrao: na primeira vez que a aba abre, ja pede a permissao de fotos.
-    val shotPermTop = if (android.os.Build.VERSION.SDK_INT >= 33) android.Manifest.permission.READ_MEDIA_IMAGES
-    else android.Manifest.permission.READ_EXTERNAL_STORAGE
-    val shotAskLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
-        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
-    ) { granted -> KeyboardPrefs.putBool(context, "shot_offer", granted) }
-    androidx.compose.runtime.LaunchedEffect(Unit) {
-        if (!KeyboardPrefs.getBool(context, "shot_asked", false) &&
-            androidx.core.content.ContextCompat.checkSelfPermission(context, shotPermTop) != android.content.pm.PackageManager.PERMISSION_GRANTED
-        ) {
-            KeyboardPrefs.putBool(context, "shot_asked", true)
-            shotAskLauncher.launch(shotPermTop)
-        }
-    }
-
     // Ao voltar dos ajustes do Android, confere de novo se o teclado ficou ativo.
     val owner = LocalLifecycleOwner.current
     DisposableEffect(owner) {
@@ -1075,12 +1060,28 @@ private fun StripEditor(cfg: KeyboardConfig, prompts: List<CustomPrompt>, onChan
     ) { Text(stringResource(R.string.kb_strip_reset)) }
 }
 
-/** Escolha do som do temporizador entre os sons do proprio aparelho. */
+/** Sons e vibracao: temporizador, alarme e lembrete, cada um com o seu som e as suas chaves. */
 @Composable
 private fun TimerSoundSection() {
+    SoundGroup(R.string.kb_tool_timer, Alarms.PREF_TIMER_SOUND_ON, Alarms.PREF_TIMER_VIBRATE_ON, Alarms.PREF_TIMER_SOUND_URI, false)
+    SoundGroup(R.string.kb_alarm_title, Alarms.PREF_ALARM_SOUND, Alarms.PREF_ALARM_VIBRATE, Alarms.PREF_ALARM_SOUND_URI, true)
+    SoundGroup(R.string.kb_reminder_notif_title, Alarms.PREF_REM_SOUND, Alarms.PREF_REM_VIBRATE, Alarms.PREF_REM_SOUND_URI, true)
+    Text(
+        stringResource(R.string.kb_sounds_note),
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(16.dp)
+    )
+}
+
+@Composable
+private fun SoundGroup(titleRes: Int, prefSound: String, prefVibrate: String, prefUri: String, defaultOn: Boolean) {
     val context = LocalContext.current
-    var uri by remember { mutableStateOf(Alarms.timerSoundUri(context)) }
+    var soundOn by remember { mutableStateOf(KeyboardPrefs.getBool(context, prefSound, defaultOn)) }
+    var vibOn by remember { mutableStateOf(KeyboardPrefs.getBool(context, prefVibrate, defaultOn)) }
+    var uri by remember { mutableStateOf(KeyboardPrefs.getString(context, prefUri)) }
     val title = remember(uri) { Alarms.soundTitle(context, uri) }
+    val groupTitle = stringResource(titleRes)
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { r ->
         if (r.resultCode == Activity.RESULT_OK) {
             val picked: Uri? = if (Build.VERSION.SDK_INT >= 33) {
@@ -1090,19 +1091,34 @@ private fun TimerSoundSection() {
                 r.data?.getParcelableExtra(RingtoneManager.EXTRA_RINGTONE_PICKED_URI)
             }
             uri = picked?.toString().orEmpty()
-            KeyboardPrefs.putString(context, Alarms.PREF_TIMER_SOUND_URI, uri)
+            KeyboardPrefs.putString(context, prefUri, uri)
         }
     }
+    Text(
+        groupTitle,
+        style = MaterialTheme.typography.titleMedium,
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier.padding(start = 16.dp, top = 14.dp, bottom = 2.dp)
+    )
+    ToggleRow(
+        title = stringResource(R.string.kb_timer_sound),
+        subtitle = stringResource(R.string.kb_sounds_sound_sub),
+        icon = Icons.Rounded.MusicNote,
+        fullText = true,
+        checked = soundOn,
+        onCheckedChange = { soundOn = it; KeyboardPrefs.putBool(context, prefSound, it) }
+    )
     SettingRow(
         title = stringResource(R.string.kb_timer_sound_pick),
         subtitle = title.ifBlank { stringResource(R.string.kb_timer_sound_default) },
         icon = Icons.Rounded.MusicNote,
+        fullText = true,
         onClick = {
             val i = Intent(RingtoneManager.ACTION_RINGTONE_PICKER)
                 .putExtra(RingtoneManager.EXTRA_RINGTONE_TYPE, RingtoneManager.TYPE_ALL)
                 .putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_DEFAULT, true)
                 .putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_SILENT, false)
-                .putExtra(RingtoneManager.EXTRA_RINGTONE_TITLE, context.getString(R.string.kb_timer_sound_title))
+                .putExtra(RingtoneManager.EXTRA_RINGTONE_TITLE, groupTitle)
             if (uri.isNotBlank()) i.putExtra(RingtoneManager.EXTRA_RINGTONE_EXISTING_URI, Uri.parse(uri))
             launcher.launch(i)
         }
@@ -1111,16 +1127,18 @@ private fun TimerSoundSection() {
         TextButton(
             onClick = {
                 uri = ""
-                KeyboardPrefs.putString(context, Alarms.PREF_TIMER_SOUND_URI, "")
+                KeyboardPrefs.putString(context, prefUri, "")
             },
             modifier = Modifier.padding(horizontal = 8.dp)
         ) { Text(stringResource(R.string.kb_timer_sound_default)) }
     }
-    Text(
-        stringResource(R.string.kb_timer_sound_note),
-        style = MaterialTheme.typography.bodySmall,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-        modifier = Modifier.padding(16.dp)
+    ToggleRow(
+        title = stringResource(R.string.kb_timer_vibration),
+        subtitle = stringResource(R.string.kb_sounds_vibe_sub),
+        icon = Icons.Rounded.Vibration,
+        fullText = true,
+        checked = vibOn,
+        onCheckedChange = { vibOn = it; KeyboardPrefs.putBool(context, prefVibrate, it) }
     )
 }
 

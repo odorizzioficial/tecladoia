@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">Rétablir par défaut</string>
     <string name="kb_strip_added">Ajouté à la barre du haut.</string>
     <string name="kb_strip_removed">Retiré de la barre du haut.</string>
-    <string name="kb_timer_sound_title">Son du minuteur</string>
+    <string name="kb_timer_sound_title">Sons et vibration</string>
     <string name="kb_timer_sound_pick">Choisir un son du téléphone</string>
     <string name="kb_timer_sound_default">Son d’alarme par défaut</string>
     <string name="kb_timer_sound_note">Les interrupteurs son et vibration sont dans le minuteur et désactivés par défaut.</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">Alarmes et rappels ont maintenant une horloge à aiguilles : touchez ou faites glisser pour choisir l’heure puis les minutes (n’importe lesquelles).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">Photos et vidéos</string>
+    <string name="perm_photos_sub">Le clavier propose la nouvelle capture à coller. Il lit seulement la galerie de l’appareil, rien n’est envoyé.</string>
+    <string name="kb_sounds_sound_sub">Joue le son à l’heure dite.</string>
+    <string name="kb_sounds_vibe_sub">Fait vibrer le téléphone à l’heure dite.</string>
+    <string name="kb_sounds_note">Le minuteur démarre sans son ni vibration. Alarmes et rappels démarrent avec les deux. Chacun a son propre son et ses interrupteurs.</string>
+    <string name="news_all_46">L’autorisation photos et vidéos est maintenant demandée dès le début (et Shizuku, en option, l’accorde seul). Dans Sons et vibration, minuteur, alarme et rappel ont chacun leur son et leurs interrupteurs.</string>
 </resources>

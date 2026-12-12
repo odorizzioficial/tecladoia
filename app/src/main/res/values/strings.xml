@@ -674,7 +674,7 @@
     <string name="kb_strip_reset">Restaurar padrão</string>
     <string name="kb_strip_added">Colocado na barra de cima.</string>
     <string name="kb_strip_removed">Tirado da barra de cima.</string>
-    <string name="kb_timer_sound_title">Som do temporizador</string>
+    <string name="kb_timer_sound_title">Sons e vibração</string>
     <string name="kb_timer_sound_pick">Escolher som do aparelho</string>
     <string name="kb_timer_sound_default">Som de alarme padrão</string>
     <string name="kb_timer_sound_note">As chaves de som e de vibração ficam dentro do temporizador e vêm desligadas por padrão.</string>
@@ -957,4 +957,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">Alarmes e lembretes agora têm um relógio de ponteiros: toque ou arraste para escolher a hora e depois os minutos (qualquer minuto).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">Fotos e vídeos</string>
+    <string name="perm_photos_sub">O teclado oferece o print novo para colar. Só lê a galeria no aparelho, nada é enviado.</string>
+    <string name="kb_sounds_sound_sub">Toca o som quando chegar a hora.</string>
+    <string name="kb_sounds_vibe_sub">Vibra o celular quando chegar a hora.</string>
+    <string name="kb_sounds_note">O temporizador vem com som e vibração desligados. Alarmes e lembretes vêm com os dois ligados. Cada um tem o seu próprio som e as suas chaves.</string>
+    <string name="news_all_46">Permissão de fotos e vídeos agora é pedida logo no começo (e o Shizuku opcional ativa sozinho). Em Sons e vibração, temporizador, alarme e lembrete têm cada um o seu som e as suas chaves de som e vibração.</string>
 </resources>

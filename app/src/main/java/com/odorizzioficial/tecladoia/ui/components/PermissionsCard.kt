@@ -48,6 +48,7 @@ import com.odorizzioficial.tecladoia.service.AccessibilityStatus
 import com.odorizzioficial.tecladoia.service.KeyboardOverlayService
 import android.os.Build
 import androidx.compose.material.icons.rounded.Notifications
+import androidx.compose.material.icons.rounded.PhotoLibrary
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.rememberCoroutineScope
@@ -84,6 +85,11 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
         context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) ==
         PackageManager.PERMISSION_GRANTED
 
+    // Fotos e videos: o teclado oferece o print novo para colar (lê so a galeria, nada sai do aparelho).
+    val mediaPermission = if (Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_IMAGES
+    else Manifest.permission.READ_EXTERNAL_STORAGE
+    fun mediaGranted(): Boolean = context.checkSelfPermission(mediaPermission) == PackageManager.PERMISSION_GRANTED
+    var media by remember { mutableStateOf(mediaGranted()) }
     var notifications by remember { mutableStateOf(notificationsGranted()) }
     var mic by remember { mutableStateOf(micGranted()) }
     var enabledSetting by remember { mutableStateOf(enabledInSettings()) }
@@ -102,6 +108,7 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
     }
 
     fun refreshAll() {
+        media = mediaGranted()
         mic = micGranted()
         notifications = notificationsGranted()
         battery = batteryFree()
@@ -129,6 +136,7 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
+                media = mediaGranted()
                 mic = micGranted()
                 notifications = notificationsGranted()
                 battery = batteryFree()
@@ -143,6 +151,13 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
     val micLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) { granted -> mic = granted }
+
+    val mediaLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        media = granted
+        com.odorizzioficial.tecladoia.keyboard.KeyboardPrefs.putBool(context, "shot_offer", granted)
+    }
 
     val notificationsLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
@@ -227,6 +242,25 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
                         )
                     } else {
                         micLauncher.launch(Manifest.permission.RECORD_AUDIO)
+                    }
+                }
+            )
+            RowDivider()
+            PermissionRow(
+                icon = Icons.Rounded.PhotoLibrary,
+                title = stringResource(R.string.perm_photos),
+                detail = stringResource(R.string.perm_photos_sub),
+                granted = media,
+                actionLabel = stringResource(if (media) R.string.common_manage else R.string.common_allow),
+                onAction = {
+                    if (media) {
+                        context.startActivity(
+                            Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS)
+                                .setData(Uri.fromParts("package", context.packageName, null))
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        )
+                    } else {
+                        mediaLauncher.launch(mediaPermission)
                     }
                 }
             )

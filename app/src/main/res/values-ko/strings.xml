@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">기본값 복원</string>
     <string name="kb_strip_added">상단 바에 추가했습니다.</string>
     <string name="kb_strip_removed">상단 바에서 제거했습니다.</string>
-    <string name="kb_timer_sound_title">타이머 소리</string>
+    <string name="kb_timer_sound_title">소리 및 진동</string>
     <string name="kb_timer_sound_pick">휴대폰 소리 선택</string>
     <string name="kb_timer_sound_default">기본 알람 소리</string>
     <string name="kb_timer_sound_note">소리와 진동 스위치는 타이머 안에 있으며 기본으로 꺼져 있습니다.</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">알람과 미리 알림에 바늘 시계가 생겼습니다. 눌러서 또는 끌어서 시간, 이어서 분(1분 단위)을 고르세요.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">사진 및 동영상</string>
+    <string name="perm_photos_sub">키보드가 새 스크린샷을 붙여넣도록 보여 줍니다. 기기의 갤러리만 읽으며 아무것도 전송하지 않습니다.</string>
+    <string name="kb_sounds_sound_sub">시간이 되면 소리를 냅니다.</string>
+    <string name="kb_sounds_vibe_sub">시간이 되면 휴대폰이 진동합니다.</string>
+    <string name="kb_sounds_note">타이머는 소리와 진동이 꺼진 상태로 시작하고, 알람과 미리 알림은 둘 다 켜져 있습니다. 각각 고유한 소리와 스위치가 있습니다.</string>
+    <string name="news_all_46">사진 및 동영상 권한을 처음부터 요청합니다(선택 사항인 Shizuku가 자동으로 허용). 소리 및 진동에서 타이머, 알람, 미리 알림이 각각 자신의 소리와 스위치를 가집니다.</string>
 </resources>

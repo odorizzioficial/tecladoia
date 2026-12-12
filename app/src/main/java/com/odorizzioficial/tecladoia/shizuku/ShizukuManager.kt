@@ -176,6 +176,9 @@ class ShizukuManager(private val context: Context) {
         val commands = buildList {
             add("pm grant $pkg android.permission.RECORD_AUDIO")
             if (Build.VERSION.SDK_INT >= 33) add("pm grant $pkg android.permission.POST_NOTIFICATIONS")
+            // Fotos e videos (o teclado oferece o print novo para colar).
+            if (Build.VERSION.SDK_INT >= 33) add("pm grant $pkg android.permission.READ_MEDIA_IMAGES")
+            else add("pm grant $pkg android.permission.READ_EXTERNAL_STORAGE")
             add("appops set $pkg REQUEST_INSTALL_PACKAGES allow")
             add("dumpsys deviceidle whitelist +$pkg")
             add("settings put secure enabled_accessibility_services '${services.joinToString(":")}'")

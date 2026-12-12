@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">Restabiliți implicitul</string>
     <string name="kb_strip_added">Adăugat pe bara de sus.</string>
     <string name="kb_strip_removed">Scos de pe bara de sus.</string>
-    <string name="kb_timer_sound_title">Sunetul temporizatorului</string>
+    <string name="kb_timer_sound_title">Sunete și vibrație</string>
     <string name="kb_timer_sound_pick">Alegeți un sunet din telefon</string>
     <string name="kb_timer_sound_default">Sunet de alarmă implicit</string>
     <string name="kb_timer_sound_note">Comutatoarele de sunet și vibrație sunt în temporizator și vin dezactivate.</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">Alarmele și mementourile au acum un ceas cu ace: atinge sau trage pentru a alege ora, apoi minutele (orice minut).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">Fotografii și videoclipuri</string>
+    <string name="perm_photos_sub">Tastatura oferă captura nouă pentru lipire. Citește doar galeria din dispozitiv, nu se trimite nimic.</string>
+    <string name="kb_sounds_sound_sub">Redă sunetul când vine ora.</string>
+    <string name="kb_sounds_vibe_sub">Telefonul vibrează când vine ora.</string>
+    <string name="kb_sounds_note">Temporizatorul vine cu sunet și vibrație oprite. Alarmele și mementourile vin cu ambele pornite. Fiecare are sunetul și comutatoarele lui.</string>
+    <string name="news_all_46">Permisiunea pentru fotografii și videoclipuri se cere acum chiar la început (iar Shizuku, opțional, o acordă singur). La Sunete și vibrație, temporizatorul, alarma și mementoul au fiecare sunetul și comutatoarele lui.</string>
 </resources>

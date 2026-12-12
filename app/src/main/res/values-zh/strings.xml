@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">恢复默认</string>
     <string name="kb_strip_added">已添加到顶部栏。</string>
     <string name="kb_strip_removed">已从顶部栏移除。</string>
-    <string name="kb_timer_sound_title">计时器声音</string>
+    <string name="kb_timer_sound_title">声音和振动</string>
     <string name="kb_timer_sound_pick">从手机中选择声音</string>
     <string name="kb_timer_sound_default">默认闹钟声音</string>
     <string name="kb_timer_sound_note">声音和振动开关位于计时器内，默认关闭。</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">闹钟和提醒现在有指针式时钟：点按或拖动先选小时，再选分钟（任意分钟）。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">照片和视频</string>
+    <string name="perm_photos_sub">键盘会提供新截图供你粘贴。只读取设备上的相册，不会上传任何内容。</string>
+    <string name="kb_sounds_sound_sub">时间到时播放声音。</string>
+    <string name="kb_sounds_vibe_sub">时间到时手机振动。</string>
+    <string name="kb_sounds_note">计时器默认关闭声音和振动，闹钟和提醒默认两者都开启。每一项都有自己的声音和开关。</string>
+    <string name="news_all_46">照片和视频权限现在在开始时就请求（可选的 Shizuku 会自动授予）。在“声音和振动”中，计时器、闹钟和提醒各有自己的声音和开关。</string>
 </resources>

@@ -655,7 +655,7 @@
     <string name="kb_strip_reset">डिफ़ॉल्ट बहाल करें</string>
     <string name="kb_strip_added">ऊपरी बार में जोड़ा गया।</string>
     <string name="kb_strip_removed">ऊपरी बार से हटाया गया।</string>
-    <string name="kb_timer_sound_title">टाइमर की ध्वनि</string>
+    <string name="kb_timer_sound_title">ध्वनि और कंपन</string>
     <string name="kb_timer_sound_pick">फ़ोन से ध्वनि चुनें</string>
     <string name="kb_timer_sound_default">डिफ़ॉल्ट अलार्म ध्वनि</string>
     <string name="kb_timer_sound_note">ध्वनि और कंपन के स्विच टाइमर के अंदर हैं और डिफ़ॉल्ट रूप से बंद रहते हैं।</string>
@@ -938,4 +938,12 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_45">अलार्म और रिमाइंडर में अब सुइयों वाली घड़ी है: छूकर या खींचकर पहले घंटा, फिर मिनट (कोई भी) चुनें।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_photos">फ़ोटो और वीडियो</string>
+    <string name="perm_photos_sub">कीबोर्ड नया स्क्रीनशॉट पेस्ट करने के लिए दिखाता है। यह केवल डिवाइस की गैलरी पढ़ता है, कुछ भेजा नहीं जाता।</string>
+    <string name="kb_sounds_sound_sub">समय आने पर ध्वनि बजती है।</string>
+    <string name="kb_sounds_vibe_sub">समय आने पर फ़ोन कंपन करता है।</string>
+    <string name="kb_sounds_note">टाइमर में ध्वनि और कंपन बंद रहते हैं, अलार्म और रिमाइंडर में दोनों चालू। हर एक की अपनी ध्वनि और स्विच हैं।</string>
+    <string name="news_all_46">फ़ोटो और वीडियो की अनुमति अब शुरुआत में ही माँगी जाती है (वैकल्पिक Shizuku अपने-आप दे देता है)। ध्वनि और कंपन में टाइमर, अलार्म और रिमाइंडर की अपनी ध्वनि और स्विच हैं।</string>
 </resources>
