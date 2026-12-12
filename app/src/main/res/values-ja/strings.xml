@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">アプリの権限</string>
     <string name="settings_permissions_row_sub">ユーザー補助、マイク、電池</string>
     <string name="settings_backup_section">バックアップ</string>
-    <string name="settings_backup_row">機能のバックアップ</string>
-    <string name="settings_backup_row_sub">作成した機能を保存・復元します</string>
+    <string name="settings_backup_row">フルバックアップ</string>
+    <string name="settings_backup_row_sub">すべての設定、APIキー、機能（プロンプト）を保存</string>
     <string name="settings_about_section">このアプリについて</string>
     <string name="settings_about_row">このアプリについて</string>
     <string name="settings_about_row_sub">概要、権限、プライバシー、Androidの制限</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">バックアップ</string>
     <string name="backup_export_title">バックアップを保存</string>
-    <string name="backup_export_sub">アプリ内に%1$d件の機能があります。端末のダウンロードフォルダにファイルを書き出します。</string>
+    <string name="backup_export_sub">すべてを保存：アプリとキーボードの全設定、APIキー、%1$d個の機能（プロンプト）。注意：ファイルにキーが含まれるため大切に保管してください。</string>
     <string name="backup_export_button">ダウンロードに保存</string>
     <string name="backup_import_title">バックアップを復元</string>
-    <string name="backup_import_sub">以前保存したバックアップファイルを選択してください。現在の機能は置き換えられます。</string>
+    <string name="backup_import_sub">以前保存したバックアップを選択。現在の設定・キー・機能はファイルの内容で置き換わります。</string>
     <string name="backup_import_button">ファイルを選択</string>
     <string name="backup_import_confirm_title">バックアップを復元しますか？</string>
-    <string name="backup_import_confirm_message">現在の機能は選択したファイルの内容に置き換えられます。この操作は取り消せません。</string>
+    <string name="backup_import_confirm_message">すべて（設定・APIキー・機能）がファイルの内容で置き換わります。元に戻せません。</string>
     <string name="backup_import_confirm_button">復元</string>
-    <string name="backup_export_success">ダウンロード/%1$s に保存しました（%2$d件）。</string>
+    <string name="backup_export_success">フルバックアップを Downloads/%1$s に保存しました（設定、キー、%2$d個の機能）。</string>
     <string name="backup_export_error">バックアップを保存できませんでした。もう一度お試しください。</string>
-    <string name="backup_import_success">%1$d件の機能を復元しました。</string>
+    <string name="backup_import_success">バックアップを復元しました：設定、キー、%1$d個の機能。アプリを再起動すると反映されます。</string>
     <string name="backup_import_error">このバックアップファイルを読み込めませんでした。</string>
 
     <string name="appearance_animation">アニメーション</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">Androidのウィンドウが表示されたら確認して、しばらくお待ちください。アプリは閉じて自動で開き直します。</string>
     <string name="update_install_retry">もう一度試す</string>
     <string name="news_all_18">アプリ内アップデートに、インストール中の待機画面を追加。インストール中は再インストールを案内しません。</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">キーボード</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">キーボード</string>
+    <string name="kb_intro">AIとツールを内蔵した液体ガラスのキーボード。フローティングバーは不要です。</string>
+    <string name="kb_step_enable">1. キーボードを有効にする</string>
+    <string name="kb_step_enable_sub">Androidの設定が開きます。一覧でTecladoIAをオンにしてください。</string>
+    <string name="kb_step_select">2. キーボードとして使う</string>
+    <string name="kb_step_select_sub">開いた一覧で TecladoIA を選んでください。</string>
+    <string name="kb_choose">選ぶ</string>
+    <string name="kb_test_field">ここをタップして試す</string>
+    <string name="kb_layouts_title">レイアウト</string>
+    <string name="kb_layout_pixel">リキッドガラス</string>
+    <string name="kb_layout_pixel_sub">Googleのキーボードに近いキー配置をガラス調で。</string>
+    <string name="kb_layout_soon">レイアウトは今後追加予定</string>
+    <string name="kb_layout_soon_sub">ここから選べるようになります。</string>
+    <string name="kb_accents_title">アクセント</string>
+    <string name="kb_accents_auto">自動</string>
+    <string name="kb_accents_auto_sub">端末の言語に従います。全言語のアクセントをオンにしなくても Ç、ã、õ、~ が使えます。</string>
+    <string name="kb_accents_order">アクセントの順序</string>
+    <string name="kb_accents_order_sub">文字を長押ししたとき、上にある言語が先に表示されます。使う言語だけオンにしてください。</string>
+    <string name="kb_accents_order_auto">自動をオフにすると言語と順序を選べます。</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Ç キーを自動表示</string>
+    <string name="kb_cedilla_auto_sub">ポルトガル語が含まれるとき、Lの隣に Ç を表示します。</string>
+    <string name="kb_cedilla_key">Ç キーを表示</string>
+    <string name="kb_cedilla_key_sub">Lの隣に専用キーを置きます。</string>
+    <string name="kb_tilde_note">どの言語・レイアウトでも、~ は常に ?123 の次の =\\&lt; にあります。</string>
+    <string name="kb_inside_title">キーボード内の機能</string>
+    <string name="kb_ai_bar">キーボード内のAIバー</string>
+    <string name="kb_ai_bar_sub">修正・改善・翻訳とあなたの機能を、キーのすぐ上に。</string>
+    <string name="kb_tools">ツール</string>
+    <string name="kb_tools_toggle_sub">電卓、スクリーンショット、世界時計、タイマー、カレンダー、リマインダー。</string>
+    <string name="kb_look_title">外観</string>
+    <string name="kb_refraction">ガラスの屈折</string>
+    <string name="kb_transparency">透明度</string>
+    <string name="kb_key_height">キーの高さ</string>
+    <string name="kb_number_row">数字行</string>
+    <string name="kb_number_row_sub">オフの場合、上段の文字を長押しすると数字が入力できます。</string>
+    <string name="kb_haptics">入力時の振動</string>
+    <string name="kb_haptics_sub">キーを押すたびに軽く振動します。</string>
+    <string name="kb_glass_note">完全な液体レンズ効果にはAndroid 13以上が必要で、それ未満ではすりガラス調になります。背面アプリのぼかしはAndroid 12以上です。</string>
+    <string name="kb_tool_calculator">電卓</string>
+    <string name="kb_tool_screenshot">スクリーンショット</string>
+    <string name="kb_tool_world_clock">世界時計</string>
+    <string name="kb_tool_timer">タイマー</string>
+    <string name="kb_tool_calendar">カレンダー</string>
+    <string name="kb_insert">挿入</string>
+    <string name="kb_clock_tab_clocks">時計</string>
+    <string name="kb_clock_tab_alarms">アラーム</string>
+    <string name="kb_clock_add">都市を追加</string>
+    <string name="kb_alarm_set">設定</string>
+    <string name="kb_alarm_none">アラームはまだありません。</string>
+    <string name="kb_alarm_title">アラーム</string>
+    <string name="kb_alarm_ring">アラームが鳴っています。</string>
+    <string name="kb_timer_start">開始</string>
+    <string name="kb_timer_cancel">キャンセル</string>
+    <string name="kb_timer_notif_title">時間になりました</string>
+    <string name="kb_timer_notif_text">タイマーが終了しました。</string>
+    <string name="kb_notif_channel">アラームとタイマー</string>
+    <string name="kb_screenshot_no_service">スクリーンショットを撮るには、設定でTecladoIAのユーザー補助サービスをオンにしてください。</string>
+    <string name="kb_ai_no_text">先にテキストを入力または選択してください。</string>
+    <string name="news_all_19">新しい「キーボード」メニュー：AIバーとツールを内蔵した液体ガラスのキーボード（Googleキーボード風）。</string>
+    <string name="news_all_20">キーボード内ツール：電卓、スクリーンショット、アラーム付き世界時計、タイマー、月間カレンダー。自動アクセント（全言語をオンにせず Ç、ã、õ、~ が使えます）と、アクセントの順序の選択。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">キーボード設定</string>
+    <string name="kb_preview">プレビュー</string>
+    <string name="kb_layout_swipe">横にスワイプしてレイアウトを見る。</string>
+    <string name="kb_layout_inuse">使用中</string>
+    <string name="kb_size_title">キーボードのサイズ</string>
+    <string name="kb_size_note">初期設定は Gboard の高さと間隔と同じです。自由に調整してプレビューで確認できます。</string>
+    <string name="kb_row_gap">行の間隔</string>
+    <string name="kb_key_gap">キーの間隔</string>
+    <string name="kb_side_margin">左右の余白</string>
+    <string name="kb_bottom_margin">下の余白</string>
+    <string name="kb_font_size">文字サイズ</string>
+    <string name="kb_size_reset">Gboard のサイズに戻す</string>
+    <string name="kb_typing_title">入力</string>
+    <string name="kb_suggestions">単語の候補</string>
+    <string name="kb_suggestions_sub">入力中にキーの上に単語を表示します。</string>
+    <string name="kb_autocorrect">自動修正</string>
+    <string name="kb_autocorrect_sub">スペースや句読点でアクセント込みで単語を修正します。直後に削除すると元に戻ります。</string>
+    <string name="kb_longpress">キー長押しで文字を表示</string>
+    <string name="kb_longpress_sub">文字を長押しするとアクセント、数字、記号が出ます。</string>
+    <string name="kb_longpress_time">長押しの時間</string>
+    <string name="kb_typing_note">候補と修正はアプリ内蔵の辞書を使い、言語は「アクセント」で選んだものです（オフライン可）。パスワード、メール、住所、銀行アプリでは無効です。</string>
+    <string name="kb_gestures_title">ジェスチャーモード</string>
+    <string name="kb_gestures_switch">ジェスチャーモードを有効にする</string>
+    <string name="kb_gestures_sub">文字をなぞって入力、スペースバーでスライドするとカーソル移動、削除キーでスライドすると単語ごとに削除します。</string>
+    <string name="kb_gestures_note">初期設定でオンです。なぞり入力は「アクセント」で選んだ言語の辞書を使います。</string>
+    <string name="kb_strip_title">上部バー</string>
+    <string name="kb_strip_hint">キーボード上で項目を長押ししてドラッグすると並べ替えられ、ツールメニューでツールを長押しするとバーに追加されます。ここでも整理できます。</string>
+    <string name="kb_strip_add">バーに追加</string>
+    <string name="kb_strip_reset">初期設定に戻す</string>
+    <string name="kb_strip_added">上部バーに追加しました。</string>
+    <string name="kb_strip_removed">上部バーから外しました。</string>
+    <string name="kb_timer_sound_title">タイマーの音</string>
+    <string name="kb_timer_sound_pick">端末の音を選ぶ</string>
+    <string name="kb_timer_sound_default">標準のアラーム音</string>
+    <string name="kb_timer_sound_note">音とバイブレーションのスイッチはタイマー内にあり、初期設定ではオフです。</string>
+    <string name="kb_timer_sound">音</string>
+    <string name="kb_timer_vibration">バイブ</string>
+    <string name="kb_tool_reminders">リマインダー</string>
+    <string name="kb_reminder_new">新しいリマインダー</string>
+    <string name="kb_reminder_none">リマインダーはまだありません。</string>
+    <string name="kb_reminder_note_hint">メモを書く…</string>
+    <string name="kb_reminder_day">日</string>
+    <string name="kb_reminder_month">月</string>
+    <string name="kb_reminder_year">年</string>
+    <string name="kb_reminder_hour">時</string>
+    <string name="kb_reminder_minute">分</string>
+    <string name="kb_reminder_save">リマインダーを保存</string>
+    <string name="kb_reminder_invalid">メモを書き、未来の日時を選んでください。</string>
+    <string name="kb_reminder_notif_title">リマインダー</string>
+    <string name="kb_clock_search">国または都市を検索…</string>
+    <string name="kb_emoji_title">絵文字</string>
+    <string name="kb_emoji_no_recent">使った絵文字がここに表示されます。</string>
+    <string name="news_all_21">キーボード：Gboard と同じサイズ（調整とプレビュー付き）、ジェスチャーモード、アクセント対応の候補と自動修正、絵文字、ドラッグで並べ替えられる上部バー、レイアウトのカルーセル。</string>
+    <string name="news_all_22">ツール：日時付きリマインダー、好きな国と都市を選べる世界時計、端末の音とバイブ付きタイマー（スイッチは初期設定でオフ）。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">マイク</string>
+    <string name="kb_voice_stop">音声入力を止める</string>
+    <string name="kb_listening">聞き取り中…</string>
+    <string name="kb_voice_unavailable">この端末では音声入力を使えません。</string>
+    <string name="kb_voice_granted">マイクを許可しました。もう一度マイクをタップしてください。</string>
+    <string name="kb_glide_none">単語を認識できませんでした。もう一度お試しください。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">キーボード：なぞり入力、内蔵オフライン辞書による候補と自動修正、マイク、はるかに速い削除、効くようになったガラスの屈折と透明度、設定画面に固定されるプレビュー。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">クリップボード</string>
+    <string name="kb_clip_select">選択</string>
+    <string name="kb_clip_cancel">キャンセル</string>
+    <string name="kb_clip_delete_n">削除（%d）</string>
+    <string name="kb_clip_clear_all">すべて消去</string>
+    <string name="kb_clip_confirm">確認？</string>
+    <string name="kb_clip_empty">まだコピーはありません。テキスト、コード、写真をコピーするとここに表示されます。</string>
+    <string name="kb_clip_off">履歴はオフです。「キーボード › クリップボード」でオンにしてください。</string>
+    <string name="kb_clip_pin">固定</string>
+    <string name="kb_clip_unpin">固定を解除</string>
+    <string name="kb_clip_image_copied">写真をコピーしました。この入力欄は画像に対応していないため、好きな場所に貼り付けてください。</string>
+    <string name="kb_clip_title">クリップボード</string>
+    <string name="kb_clip_switch">コピーしたものを保存</string>
+    <string name="kb_clip_switch_sub">テキスト、コード、写真がキーボードの履歴に残ります。</string>
+    <string name="kb_clip_auto_title">自動で削除するまでの時間</string>
+    <string name="kb_clip_ttl_never">しない（ずっと保存）</string>
+    <string name="kb_clip_ttl_1h">1時間</string>
+    <string name="kb_clip_ttl_24h">24時間</string>
+    <string name="kb_clip_ttl_7d">7日</string>
+    <string name="kb_clip_ttl_30d">30日</string>
+    <string name="kb_clip_note">固定した項目は自動では削除されません。すべてこの端末内にのみ保存されます。機密としてマークされたコピー（パスワード管理アプリなど）は保存されません。</string>
+    <string name="kb_clip_count">%d 件を保存中</string>
+    <string name="kb_clip_clear_everything">すべて削除（固定も含む）</string>
+    <string name="kb_calc_title">電卓</string>
+    <string name="kb_sci_switch">関数電卓</string>
+    <string name="kb_sci_sub">電卓にsin・cos・tan・log・平方根・べき乗・階乗を追加します。初期設定ではオフです。</string>
+    <string name="kb_calc_error">計算式が正しくありません</string>
+    <string name="kb_layout_glass">リキッドガラス</string>
+    <string name="kb_layout_glass_sub">Googleキーボード風のリキッドガラスのキー。</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">ModBoardキーボードの見た目。ソリッドなキーで、ショートカットにAIが入ります。</string>
+    <string name="kb_layout_use">このレイアウトを使う</string>
+    <string name="news_all_24">キーボード：テキストと写真のクリップボード（固定、任意の自動削除、個別または一括削除）、任意の関数電卓、ModBoardレイアウト、名称を「リキッドガラス」に変更、ショートカット並べ替えの新アニメーション。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">ここに入力：実際のキーボードで、調整すると同時に変わります。</string>
+    <string name="kb_dict_ok">辞書は有効です：%s 語。</string>
+    <string name="kb_dict_none">辞書はまだ読み込まれていません。テキスト欄でキーボードを開いてください。</string>
+    <string name="news_all_25">キーボード：アクセント付き自動修正（voce→você、nao→não）、候補、電卓内で切り替えられる関数電卓、ModBoardレイアウト（Gboard風）、実際のキーボードを下に表示してリアルタイムで変わるサイズ・外観の設定。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">関数電卓：オン</string>
+    <string name="kb_sci_off">関数電卓：オフ</string>
+    <string name="kb_tools_edit">カスタマイズ</string>
+    <string name="kb_tools_done">完了</string>
+    <string name="kb_tools_hint">タップで表示/非表示、矢印で順番を変更します。</string>
+    <string name="kb_tools_move_left">左へ移動</string>
+    <string name="kb_tools_move_right">右へ移動</string>
+    <string name="kb_tools_hide">非表示</string>
+    <string name="kb_tools_show">表示</string>
+    <string name="news_all_26">キーボード：Gboardと同じキー位置とサイズ（反応しない部分なし）、隣のキーを考慮した修正の改善、誤字をタップして候補表示、カスタマイズできるツールメニュー、電卓内の「関数電卓」ボタン。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">バーに固定</string>
+    <string name="kb_tools_unpin">バーから外す</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">編集中: %1$s</string>
+    <string name="kb_modboard_note">ModBoardはガラスなしのソリッドなキーです。ここでは透明度（0＝不透明）だけ調整できます。レイアウトごとにサイズと見た目を保存します。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">コピーした写真</string>
+    <string name="news_all_27">キーボード：Gboard風の候補（入力中に表示、誤字修正とアクセント補完）、新しい大きな辞書、コピーした内容を貼り付けるボタン、ツールをバーに固定、下部固定のサイズプレビュー、ガラスなしのModBoard（透明度のみ）とレイアウトごとのサイズ・外観。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">レイアウト・サイズ・外観</string>
+    <string name="kb_cat_look">外観</string>
+    <string name="kb_cat_typing">入力</string>
+    <string name="kb_cat_tools">ツールとバー</string>
+    <string name="news_all_28">キーボード：設定をカテゴリ別に分け（各画面で開く）、選択中のレイアウトにネオンの光を付けたカルーセル、文字の長押しで á の次に ã、固定した電卓はキーボードに直接戻る、AIを使う人はマイクで自動補正、ショートカットのドラッグで複数を一度に飛ばせる、候補を強化。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">キーボード：レイアウト・サイズ・外観を別メニューに、設定と同じアニメーション、数字の長押しが切れない、キーの押し心地を滑らかに、é を常に先頭に。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku（任意）</string>
+    <string name="perm_shizuku_install">任意：Shizukuを使うと、下の権限をすべて一度にオンにできます。「インストール」をタップ。</string>
+    <string name="perm_shizuku_start">Shizukuはインストール済みですが停止中です。開いてサービスを開始してください。</string>
+    <string name="perm_shizuku_auth">ShizukuでTecladoIAを許可してください。その後は自動ですべてオンになります。</string>
+    <string name="perm_shizuku_ready">準備完了：「すべてオン」をタップすると全権限を一度に有効にします。</string>
+    <string name="perm_shizuku_done">すべての権限を一度に有効にしました（マイク、通知、バッテリー、ユーザー補助、キーボード）。</string>
+    <string name="perm_shizuku_act_install">インストール</string>
+    <string name="perm_shizuku_act_auth">許可</string>
+    <string name="perm_shizuku_act_all">すべてオン</string>
+    <string name="news_all_30">権限：リストの先頭に任意のShizukuを追加。マイク・通知・バッテリー・ユーザー補助・キーボードを一度に有効にします。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">AIでテキストを修正中…</string>
+    <string name="kb_tool_adjust">調整</string>
+    <string name="kb_tool_size">サイズ</string>
+    <string name="kb_tool_look">外観</string>
+    <string name="kb_tool_buttons">ボタン</string>
+    <string name="kb_adj_key_height">キーの高さ</string>
+    <string name="kb_adj_side">左右の余白</string>
+    <string name="kb_adj_bottom">下の余白</string>
+    <string name="kb_adj_row_gap">行の間隔</string>
+    <string name="kb_adj_key_gap">キーの間隔</string>
+    <string name="kb_adj_font">文字サイズ</string>
+    <string name="kb_adj_transparency">透明度</string>
+    <string name="kb_adj_refraction">ガラスの輝き</string>
+    <string name="kb_adj_number_row">数字行</string>
+    <string name="kb_adj_on">オン</string>
+    <string name="kb_adj_off">オフ</string>
+    <string name="kb_adj_reset">リセット</string>
+    <string name="kb_adj_done">完了</string>
+    <string name="kb_btn_create">ボタンを作成</string>
+    <string name="kb_btn_none">ボタンはまだありません。Pix・メール・定型文を作成：ボタンをタップで挿入、またはショートカット（例：?pix）を入力してスペース。</string>
+    <string name="kb_btn_name">名前</string>
+    <string name="kb_btn_shortcut">ショートカット</string>
+    <string name="kb_btn_text">テキスト</string>
+    <string name="kb_btn_name_hint">ボタン名（例：Pix）</string>
+    <string name="kb_btn_shortcut_hint">ショートカット（例：?pix）</string>
+    <string name="kb_btn_text_hint">挿入するテキスト</string>
+    <string name="kb_btn_save">保存</string>
+    <string name="kb_btn_delete">削除</string>
+    <string name="kb_btn_invalid">ボタンの名前とテキストを入力してください。</string>
+    <string name="kb_btn_hold_edit">ボタンを長押しで編集</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">キーボード：AIを使う音声入力が修正済みで入力されます（最初の単語の重複なし）。E・I・O・U・Aの長押しで最初に鋭アクセントが入ります。ピリオド長押しでGboardの記号を表示。Enter長押しと「調整/サイズ/外観」ツールでその場で変更。定型文ボタン（Pix、メール…）とショートカット ?名前 を追加。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">明るく軽やかで、背景・キー・文字・Enter・ボタンまで全部好きな色に。</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">リキッドガラスに流れるRGBの枠、各キー下のカラフルな光。</string>
+    <string name="kb_solid_note">このレイアウトはガラスなしの単色キーです。ここでは透明度のみ調整します（0 = 不透明）。サイズと外観はレイアウトごとに保存されます。</string>
+    <string name="news_all_32">新しいレイアウトを2つ追加：Gboardライト（明るく軽やか）とRGB（流れる色の枠と各キー下の光）。Enter長押しで、Gboardのように端をドラッグしてサイズ変更できます。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">外観を変更</string>
+    <string name="kb_cb_colors_title">ColorBoardの色</string>
+    <string name="kb_cb_bg">キーボードの背景</string>
+    <string name="kb_cb_key">文字キー</string>
+    <string name="kb_cb_special">特殊キー（Shift、削除…）</string>
+    <string name="kb_cb_enter">Enterキー</string>
+    <string name="kb_cb_text">文字とアイコン</string>
+    <string name="kb_cb_chip">上部バーのボタン</string>
+    <string name="kb_cb_accent">ハイライト（選択中）</string>
+    <string name="kb_cb_reset">色をリセット</string>
+    <string name="kb_cb_hue">色相</string>
+    <string name="kb_cb_sat">彩度</string>
+    <string name="kb_cb_bri">明るさ</string>
+    <string name="news_all_33">AI付きマイクは話しながら入力し、間ごとに修正します。RGBレイアウトはリキッドガラスになり読みやすく。Gboardライトは、外観で全部の色を選べるColorBoardに。Enter長押しの調整も正確で跳ねません。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">キーに文字を表示</string>
+    <string name="kb_show_hints_sub">長押しで最初に出る文字をキーの角に表示します（例：á、ã、! @ #）。</string>
+    <string name="news_all_34">各メニューのスクロール位置を戻っても覚えます。数字の長押しでPCキーボードの記号（1!、2@、3#…）。アクセントにキー上の文字表示スイッチを追加。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">単語候補がどのアプリでも使えるようになりました（Instagram、YouTubeなど）。oを長押しすると最初にóが出ます。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">ウイルスチェック</string>
+    <string name="kb_virus_title">ウイルスチェッカー</string>
+    <string name="kb_virus_desc">キーボードからVirusTotalでリンクやファイルを検査します（ツール → ウイルスチェック）。VirusTotalのアカウントが必要です。アカウントもAPIキーも無料です。</string>
+    <string name="kb_virus_steps">1）VirusTotalの無料アカウントを作成。2）プロフィールを開いてAPIキーをコピー。3）下に貼り付け。</string>
+    <string name="kb_virus_site_signup">無料アカウント作成</string>
+    <string name="kb_virus_site_key">APIキーを取得</string>
+    <string name="kb_virus_key_label">VirusTotal APIキー</string>
+    <string name="kb_virus_save">キーを保存</string>
+    <string name="kb_virus_remove">キーを削除</string>
+    <string name="kb_virus_saved">保存済みキー：</string>
+    <string name="kb_virus_need_key">リンクやファイルの検査にはVirusTotalのAPIキーが必要です。無料ですがアカウントが必要です。「API設定」をタップ。</string>
+    <string name="kb_virus_config">API設定</string>
+    <string name="kb_virus_get_key">無料キーを取得</string>
+    <string name="kb_virus_paste">リンクを貼付</string>
+    <string name="kb_virus_type">リンク入力</string>
+    <string name="kb_virus_file">ファイル選択</string>
+    <string name="kb_virus_scan">リンクを検査</string>
+    <string name="kb_virus_type_hint">リンクを入力してEnter</string>
+    <string name="kb_virus_idle">リンクを貼り付け・入力するか、検査するファイルを選んでください。</string>
+    <string name="kb_virus_working">検査中…%1$d%%。最大1分かかります。</string>
+    <string name="kb_virus_clean">安全：%1$d個のエンジンのどれも問題を検出しませんでした。</string>
+    <string name="kb_virus_warn">注意：%2$d個中%1$d個のエンジンが不審と判定しました。</string>
+    <string name="kb_virus_bad">危険：%2$d個中%1$d個のエンジンが脅威を検出。開かないで！</string>
+    <string name="kb_virus_report">詳細レポートを見る</string>
+    <string name="kb_virus_err_key">VirusTotalがキーを拒否しました。アプリでAPIキーを確認してください。</string>
+    <string name="kb_virus_err_limit">無料枠の上限に達しました（毎分4回、1日500回）。しばらくしてからお試しください。</string>
+    <string name="kb_virus_err_big">650MBを超えるファイルはVirusTotalが受け付けません。</string>
+    <string name="kb_virus_err_net">接続できないか、VirusTotalが応答しませんでした。</string>
+    <string name="kb_virus_err_other">今は検査できませんでした。もう一度お試しください。</string>
+    <string name="news_all_36">ツールに「ウイルスチェック」を追加：キーボードからVirusTotalでリンクやファイルを検査（キーボード → ウイルスチェッカーで無料APIキーを設定）。Oの長押しはóが先、隣にô。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">キーをテスト</string>
+    <string name="kb_virus_test_running">テスト中…</string>
+    <string name="kb_virus_test_ok">動作しています！キーは有効です。</string>
+    <string name="kb_virus_test_bad">VirusTotalがこのキーを拒否しました。全部コピーしたか確認してください。</string>
+    <string name="kb_virus_test_net">VirusTotalに接続できません。ネットを確認してください。</string>
+    <string name="kb_virus_test_other">VirusTotalの応答が想定外でした。もう一度お試しください（無料枠の制限かも）。</string>
+    <string name="kb_virus_undetected">検出なし</string>
+    <string name="kb_virus_noanswer">応答なし</string>
+    <string name="kb_tools_pin_hint">ヒント：ツールを長押しするとキーボードバーに固定できます。</string>
+    <string name="news_all_37">ウイルスチェックがキーボード内で全エンジンの一覧（検出は赤）を表示。アプリにキーのテストボタン、リンクの貼り付けで即検査。ツールに長押しで固定できるヒントも追加。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">すべて消去</string>
+    <string name="news_all_38">ウイルスチェック：検査中の進行バー、リンクを消して再検査できる✕ボタン、ファイル選択後にパネルへ正しく戻るように。入力中は全消去ボタンも。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">VirusTotalへファイルを送信中…%1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotalはまだ分析中です。ファイルは送信済み。1分後にもう一度選ぶと結果が出ます。</string>
+    <string name="news_all_39">ウイルスチェックが大きなファイル（APK、APKM、ZIP、RAR、EXE、PDF、Word、Excel、MP3…最大650MB）に対応。ファイル名、段階（送信/分析）、失敗の理由も表示。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">修正：ウイルスチェックでファイルを選ぶと検査が実際に始まります（以前は選択画面が閉じるだけでした）。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">新しいスクリーンショットを貼り付け候補に</string>
+    <string name="kb_shot_offer_sub">スクリーンショットを撮るとキーボードバーにサムネイル付きで表示され、貼り付けできます。写真へのアクセス許可が必要です。</string>
+    <string name="kb_tool_keycfg">キーのカスタマイズ</string>
+    <string name="kb_keycfg_emoji">絵文字キー</string>
+    <string name="kb_keycfg_period">ピリオドキー</string>
+    <string name="kb_keycfg_swap">入れ替え</string>
+    <string name="kb_keycfg_reset">標準</string>
+    <string name="kb_keycfg_switch_ime">キーボード切替</string>
+    <string name="news_all_41">全レイアウトで透明度をオフにしました。キーボードで絵文字キーを長押しすると、好きなショートカット（VirusTotal、スクリーンショット、時計、自作ボタン）を選べ、ピリオドキーと入れ替えもできます。バックアップはAPIキーを含めすべて保存。新しいスクリーンショットはバーに表示され貼り付け可能。リンク入力中に戻るボタン、VirusTotalキーは保存後すぐ確認。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">スペースバーの両側にある強調された2つのキーのどちらかをタップして、ショートカットを選びます。</string>
+    <string name="kb_keycfg_left">左のキー（カンマの隣）</string>
+    <string name="kb_keycfg_right">右のキー（Enterの隣）</string>
+    <string name="news_all_42">キーのカスタマイズが簡単に：スペースの両隣の2キーだけが有効になり、タップしてショートカットを選べます。テキスト・リンク・スクショの切り取り/コピーがバーに表示され貼り付け可能に。切り取り後に古い候補が残りません。キーボード有効化後は正しい画面に戻ります。</string>
 </resources>

@@ -211,8 +211,8 @@
     <string name="settings_permissions_row">Permissões do app</string>
     <string name="settings_permissions_row_sub">Acessibilidade, microfone e bateria</string>
     <string name="settings_backup_section">Backup</string>
-    <string name="settings_backup_row">Backup das funções</string>
-    <string name="settings_backup_row_sub">Salvar ou restaurar suas funções personalizadas</string>
+    <string name="settings_backup_row">Backup completo</string>
+    <string name="settings_backup_row_sub">Salva todas as configurações, chaves de API e as funções (prompts)</string>
     <string name="settings_about_section">Sobre</string>
     <string name="settings_about_row">Sobre o app</string>
     <string name="settings_about_row_sub">Resumo, permissões, privacidade e bloqueios do Android</string>
@@ -351,17 +351,17 @@
     <!-- Backup das funcoes personalizadas -->
     <string name="backup_title">Backup</string>
     <string name="backup_export_title">Salvar backup</string>
-    <string name="backup_export_sub">%1$d funções salvas no app. Exporte um arquivo para a pasta Downloads do aparelho.</string>
+    <string name="backup_export_sub">Salva TUDO: todas as configurações do app e do teclado, as chaves de API e as %1$d funções (prompts). Atenção: o arquivo contém suas chaves, guarde com cuidado.</string>
     <string name="backup_export_button">Salvar backup em Downloads</string>
     <string name="backup_import_title">Restaurar backup</string>
-    <string name="backup_import_sub">Escolha um arquivo de backup salvo antes. As funções atuais serão substituídas.</string>
+    <string name="backup_import_sub">Escolha um backup salvo antes. As configurações, chaves e funções atuais serão substituídas pelas do arquivo.</string>
     <string name="backup_import_button">Escolher arquivo</string>
     <string name="backup_import_confirm_title">Restaurar backup?</string>
-    <string name="backup_import_confirm_message">As funções atuais serão substituídas pelas do arquivo escolhido. Essa ação não pode ser desfeita.</string>
+    <string name="backup_import_confirm_message">Tudo (configurações, chaves de API e funções) será substituído pelo que está no arquivo. Essa ação não pode ser desfeita.</string>
     <string name="backup_import_confirm_button">Restaurar</string>
-    <string name="backup_export_success">Backup salvo em Downloads/%1$s (%2$d funções).</string>
+    <string name="backup_export_success">Backup completo salvo em Downloads/%1$s (configurações, chaves e %2$d funções).</string>
     <string name="backup_export_error">Não foi possível salvar o backup. Tente novamente.</string>
-    <string name="backup_import_success">%1$d funções restauradas com sucesso.</string>
+    <string name="backup_import_success">Backup restaurado: configurações, chaves e %1$d funções. Feche e abra o app para aplicar tudo.</string>
     <string name="backup_import_error">Não foi possível ler esse arquivo de backup.</string>
 
     <!-- Modos de animacao -->
@@ -570,4 +570,370 @@
     <string name="update_install_waiting_sub">Confirme na janela do Android, se ela aparecer, e aguarde. O app vai fechar e abrir de novo sozinho.</string>
     <string name="update_install_retry">Tentar de novo</string>
     <string name="news_all_18">Atualização dentro do app com tela de aguarde durante a instalação, sem oferecer instalar de novo enquanto ela acontece.</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">Teclado</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">Teclado</string>
+    <string name="kb_intro">Um teclado de vidro líquido com a IA e as ferramentas dentro dele, sem barra flutuante.</string>
+    <string name="kb_step_enable">1. Ativar o teclado</string>
+    <string name="kb_step_enable_sub">Abre os ajustes do Android: ligue o TecladoIA na lista.</string>
+    <string name="kb_step_select">2. Usar como teclado</string>
+    <string name="kb_step_select_sub">Escolha o TecladoIA na lista que abrir.</string>
+    <string name="kb_choose">Escolher</string>
+    <string name="kb_test_field">Toque aqui para testar o teclado</string>
+    <string name="kb_layouts_title">Layout</string>
+    <string name="kb_layout_pixel">Vidro Líquido</string>
+    <string name="kb_layout_pixel_sub">Teclas parecidas com as do teclado do Google, em vidro.</string>
+    <string name="kb_layout_soon">Mais layouts em breve</string>
+    <string name="kb_layout_soon_sub">Você poderá escolher aqui.</string>
+    <string name="kb_accents_title">Acentos</string>
+    <string name="kb_accents_auto">Automático</string>
+    <string name="kb_accents_auto_sub">Segue os idiomas do aparelho. Ç, ã, õ e o ~ ficam à mão sem ligar os acentos de todas as línguas.</string>
+    <string name="kb_accents_order">Ordem dos acentos</string>
+    <string name="kb_accents_order_sub">Quem está no topo aparece primeiro ao segurar uma letra. Ligue só os idiomas que usa.</string>
+    <string name="kb_accents_order_auto">Desligue o automático para escolher os idiomas e a ordem.</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Tecla Ç automática</string>
+    <string name="kb_cedilla_auto_sub">Mostra o Ç ao lado do L quando o português está entre os idiomas.</string>
+    <string name="kb_cedilla_key">Mostrar tecla Ç</string>
+    <string name="kb_cedilla_key_sub">Uma tecla própria ao lado do L.</string>
+    <string name="kb_tilde_note">O ~ fica sempre em ?123 e depois =\\&lt; , com qualquer idioma ou layout, e também ao segurar a, o e n.</string>
+    <string name="kb_inside_title">Dentro do teclado</string>
+    <string name="kb_ai_bar">Barra de IA no teclado</string>
+    <string name="kb_ai_bar_sub">Corrigir, melhorar, traduzir e suas funções, direto sobre as teclas.</string>
+    <string name="kb_tools">Ferramentas</string>
+    <string name="kb_tools_toggle_sub">Calculadora, captura de tela, relógio mundial, temporizador, calendário e lembretes.</string>
+    <string name="kb_look_title">Aparência</string>
+    <string name="kb_refraction">Refração do vidro</string>
+    <string name="kb_transparency">Transparência</string>
+    <string name="kb_key_height">Altura das teclas</string>
+    <string name="kb_number_row">Fileira de números</string>
+    <string name="kb_number_row_sub">Sem ela, os números ficam ao segurar as letras de cima.</string>
+    <string name="kb_haptics">Vibração ao digitar</string>
+    <string name="kb_haptics_sub">Um toque leve a cada tecla.</string>
+    <string name="kb_glass_note">A lente líquida completa usa o Android 13 ou mais novo; antes disso o vidro é fosco, e o desfoque do app ao fundo vem no Android 12 ou mais novo.</string>
+    <string name="kb_tool_calculator">Calculadora</string>
+    <string name="kb_tool_screenshot">Captura de tela</string>
+    <string name="kb_tool_world_clock">Relógio mundial</string>
+    <string name="kb_tool_timer">Temporizador</string>
+    <string name="kb_tool_calendar">Calendário</string>
+    <string name="kb_insert">Inserir</string>
+    <string name="kb_clock_tab_clocks">Relógios</string>
+    <string name="kb_clock_tab_alarms">Alarmes</string>
+    <string name="kb_clock_add">Adicionar cidade</string>
+    <string name="kb_alarm_set">Definir</string>
+    <string name="kb_alarm_none">Nenhum alarme ainda.</string>
+    <string name="kb_alarm_title">Alarme</string>
+    <string name="kb_alarm_ring">Seu alarme tocou.</string>
+    <string name="kb_timer_start">Iniciar</string>
+    <string name="kb_timer_cancel">Cancelar</string>
+    <string name="kb_timer_notif_title">Tempo esgotado</string>
+    <string name="kb_timer_notif_text">O temporizador terminou.</string>
+    <string name="kb_notif_channel">Alarmes e temporizador</string>
+    <string name="kb_screenshot_no_service">Para capturar a tela, ative o serviço de acessibilidade do TecladoIA nos Ajustes.</string>
+    <string name="kb_ai_no_text">Escreva ou selecione um texto primeiro.</string>
+    <string name="news_all_19">Novo menu Teclado: um teclado de vidro líquido (estilo do teclado do Google) com a barra de IA e as ferramentas dentro dele.</string>
+    <string name="news_all_20">Ferramentas no teclado: calculadora, captura de tela, relógio mundial com alarme, temporizador e calendário mensal. Acentos automáticos (Ç, ã, õ e ~ sem ligar todos os idiomas) e ordem dos acentos à sua escolha.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">Configurações do teclado</string>
+    <string name="kb_preview">Prévia</string>
+    <string name="kb_layout_swipe">Deslize para o lado para ver os layouts.</string>
+    <string name="kb_layout_inuse">Em uso</string>
+    <string name="kb_size_title">Tamanho do teclado</string>
+    <string name="kb_size_note">O padrão copia a altura e o espaçamento do Gboard. Ajuste como quiser e veja na prévia.</string>
+    <string name="kb_row_gap">Espaço entre fileiras</string>
+    <string name="kb_key_gap">Espaço entre teclas</string>
+    <string name="kb_side_margin">Margem lateral</string>
+    <string name="kb_bottom_margin">Margem de baixo</string>
+    <string name="kb_font_size">Tamanho da letra</string>
+    <string name="kb_size_reset">Voltar ao tamanho do Gboard</string>
+    <string name="kb_typing_title">Digitação</string>
+    <string name="kb_suggestions">Sugestões de palavras</string>
+    <string name="kb_suggestions_sub">Mostra palavras sobre as teclas enquanto você digita.</string>
+    <string name="kb_autocorrect">Correção automática</string>
+    <string name="kb_autocorrect_sub">Corrige a palavra, com acentos, ao digitar espaço ou pontuação. Apagar logo em seguida desfaz.</string>
+    <string name="kb_longpress">Segurar a tecla mostra caracteres</string>
+    <string name="kb_longpress_sub">Acentos, números e símbolos aparecem ao segurar a letra.</string>
+    <string name="kb_longpress_time">Tempo para segurar</string>
+    <string name="kb_typing_note">Sugestões e correção usam um dicionário do próprio app, nos idiomas escolhidos em Acentos (funciona offline). Não funcionam em senhas, e-mails, endereços e apps de banco.</string>
+    <string name="kb_gestures_title">Modo gestos</string>
+    <string name="kb_gestures_switch">Ativar modo gestos</string>
+    <string name="kb_gestures_sub">Digite deslizando o dedo pelas letras, deslize no espaço para mover o cursor e em apagar para apagar palavra por palavra.</string>
+    <string name="kb_gestures_note">Ligado por padrão. A digitação por deslizar usa o dicionário dos idiomas escolhidos em Acentos.</string>
+    <string name="kb_strip_title">Barra de cima</string>
+    <string name="kb_strip_hint">No teclado, segure um item e arraste para reordenar. No menu de ferramentas, segure uma ferramenta para colocá-la na barra. Aqui você também pode organizar.</string>
+    <string name="kb_strip_add">Adicionar à barra</string>
+    <string name="kb_strip_reset">Restaurar padrão</string>
+    <string name="kb_strip_added">Colocado na barra de cima.</string>
+    <string name="kb_strip_removed">Tirado da barra de cima.</string>
+    <string name="kb_timer_sound_title">Som do temporizador</string>
+    <string name="kb_timer_sound_pick">Escolher som do aparelho</string>
+    <string name="kb_timer_sound_default">Som de alarme padrão</string>
+    <string name="kb_timer_sound_note">As chaves de som e de vibração ficam dentro do temporizador e vêm desligadas por padrão.</string>
+    <string name="kb_timer_sound">Som</string>
+    <string name="kb_timer_vibration">Vibração</string>
+    <string name="kb_tool_reminders">Lembretes</string>
+    <string name="kb_reminder_new">Novo lembrete</string>
+    <string name="kb_reminder_none">Nenhum lembrete ainda.</string>
+    <string name="kb_reminder_note_hint">Escreva a nota…</string>
+    <string name="kb_reminder_day">Dia</string>
+    <string name="kb_reminder_month">Mês</string>
+    <string name="kb_reminder_year">Ano</string>
+    <string name="kb_reminder_hour">Hora</string>
+    <string name="kb_reminder_minute">Min</string>
+    <string name="kb_reminder_save">Salvar lembrete</string>
+    <string name="kb_reminder_invalid">Escreva a nota e escolha uma data futura.</string>
+    <string name="kb_reminder_notif_title">Lembrete</string>
+    <string name="kb_clock_search">Buscar país ou cidade…</string>
+    <string name="kb_emoji_title">Emojis</string>
+    <string name="kb_emoji_no_recent">Os emojis que você usar aparecem aqui.</string>
+    <string name="news_all_21">Teclado: tamanho igual ao do Gboard (com ajuste e prévia), modo gestos, sugestões e correção automática com acentos, emojis, barra de cima que você reorganiza arrastando e carrossel de layouts.</string>
+    <string name="news_all_22">Ferramentas: lembretes com data e hora, relógio mundial com qualquer país e cidade, e temporizador com som do aparelho e vibração (chaves desligadas por padrão).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">Microfone</string>
+    <string name="kb_voice_stop">Parar ditado</string>
+    <string name="kb_listening">Ouvindo…</string>
+    <string name="kb_voice_unavailable">Ditado por voz indisponível neste aparelho.</string>
+    <string name="kb_voice_granted">Microfone liberado. Toque no microfone de novo.</string>
+    <string name="kb_glide_none">Não reconheci a palavra. Tente de novo.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">Teclado: digitação por deslizar, sugestões e correção automática com dicionário próprio (offline), microfone, apagar muito mais rápido, vidro com refração e transparência funcionando e prévia fixa na tela de ajustes.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">Área de transferência</string>
+    <string name="kb_clip_select">Selecionar</string>
+    <string name="kb_clip_cancel">Cancelar</string>
+    <string name="kb_clip_delete_n">Apagar (%d)</string>
+    <string name="kb_clip_clear_all">Limpar tudo</string>
+    <string name="kb_clip_confirm">Confirmar?</string>
+    <string name="kb_clip_empty">Nada copiado ainda. Copie um texto, código ou foto e ele aparece aqui.</string>
+    <string name="kb_clip_off">O histórico está desligado. Ligue em Teclado › Área de transferência.</string>
+    <string name="kb_clip_pin">Fixar</string>
+    <string name="kb_clip_unpin">Desafixar</string>
+    <string name="kb_clip_image_copied">Foto copiada. Este campo não recebe imagem: cole onde quiser.</string>
+    <string name="kb_clip_title">Área de transferência</string>
+    <string name="kb_clip_switch">Guardar o que eu copiar</string>
+    <string name="kb_clip_switch_sub">Textos, códigos e fotos ficam no histórico do teclado.</string>
+    <string name="kb_clip_auto_title">Apagar sozinho depois de</string>
+    <string name="kb_clip_ttl_never">Nunca (guardar sempre)</string>
+    <string name="kb_clip_ttl_1h">1 hora</string>
+    <string name="kb_clip_ttl_24h">24 horas</string>
+    <string name="kb_clip_ttl_7d">7 dias</string>
+    <string name="kb_clip_ttl_30d">30 dias</string>
+    <string name="kb_clip_note">Itens fixados nunca são apagados sozinhos. Tudo fica só neste aparelho. Cópias marcadas como sensíveis (como senhas de gerenciadores) não são guardadas.</string>
+    <string name="kb_clip_count">%d itens guardados</string>
+    <string name="kb_clip_clear_everything">Apagar tudo (inclusive fixados)</string>
+    <string name="kb_calc_title">Calculadora</string>
+    <string name="kb_sci_switch">Calculadora científica</string>
+    <string name="kb_sci_sub">Mostra seno, cosseno, tangente, log, raiz, potência e fatorial na calculadora. Desligada por padrão.</string>
+    <string name="kb_calc_error">Conta inválida</string>
+    <string name="kb_layout_glass">Vidro Líquido</string>
+    <string name="kb_layout_glass_sub">Teclas em vidro líquido, no estilo do teclado do Google.</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">O visual do teclado do ModBoard, com teclas sólidas e a sua IA nos atalhos.</string>
+    <string name="kb_layout_use">Usar este layout</string>
+    <string name="news_all_24">Teclado: área de transferência com textos e fotos (fixar, limpeza automática opcional, apagar um por um ou tudo), calculadora científica opcional, layout ModBoard, nome Vidro Líquido e animação nova ao reordenar os atalhos.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">Digite aqui: é o teclado de verdade, ele muda enquanto você ajusta.</string>
+    <string name="kb_dict_ok">Dicionário ativo: %s palavras.</string>
+    <string name="kb_dict_none">Dicionário ainda não carregado: abra o teclado em um campo de texto.</string>
+    <string name="news_all_25">Teclado: correção automática com acentos (voce→você, nao→não), sugestões, calculadora científica ativada pela própria calculadora, layout ModBoard (estilo Gboard) e ajustes de tamanho e aparência com o teclado de verdade embaixo, mudando ao vivo.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">Científica: ligada</string>
+    <string name="kb_sci_off">Científica: desligada</string>
+    <string name="kb_tools_edit">Personalizar</string>
+    <string name="kb_tools_done">Pronto</string>
+    <string name="kb_tools_hint">Toque para mostrar/esconder e use as setas para mudar a ordem.</string>
+    <string name="kb_tools_move_left">Mover para a esquerda</string>
+    <string name="kb_tools_move_right">Mover para a direita</string>
+    <string name="kb_tools_hide">Esconder</string>
+    <string name="kb_tools_show">Mostrar</string>
+    <string name="news_all_26">Teclado: letras na mesma posição e tamanho do Gboard (toque sem zonas mortas), correção melhor com teclas vizinhas, sugestões ao tocar numa palavra errada, menu de ferramentas personalizável e botão Científica dentro da calculadora.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">Fixar na barra</string>
+    <string name="kb_tools_unpin">Tirar da barra</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">Editando: %1$s</string>
+    <string name="kb_modboard_note">O ModBoard tem teclas sólidas, sem vidro. Aqui você ajusta só a transparência (0 = opaco). Cada layout guarda o seu próprio tamanho e aparência.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">Foto copiada</string>
+    <string name="news_all_27">Teclado: sugestões estilo Gboard (aparecem enquanto você digita, corrigem erros e põem acento, como olá), dicionário novo e maior, botão de colar o que você copiou, fixar ferramentas na barra, prévia de tamanho fixa embaixo e ModBoard sem vidro (só transparência), com tamanho e aparência próprios.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">Layout, tamanho e aparência</string>
+    <string name="kb_cat_look">Aparência</string>
+    <string name="kb_cat_typing">Digitação</string>
+    <string name="kb_cat_tools">Ferramentas e barra</string>
+    <string name="news_all_28">Teclado: configurações em categorias (cada uma abre numa tela), carrossel de layouts com brilho neon no escolhido, ao segurar a letra vem o á e depois o ã, calculadora fixada volta direto ao teclado, microfone corrige com IA para quem usa, arrastar atalhos passa por vários de uma vez e sugestões reforçadas.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">Teclado: Layout, Tamanho e Aparência em menus separados, telas do teclado com a animação das configurações, números ao segurar sem corte, teclas mais suaves ao digitar e acento é sempre o primeiro.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku (opcional)</string>
+    <string name="perm_shizuku_install">Opcional: com o Shizuku, todas as permissões abaixo são ativadas de uma vez. Toque em Instalar.</string>
+    <string name="perm_shizuku_start">O Shizuku está instalado, mas parado. Abra o app dele e inicie o serviço.</string>
+    <string name="perm_shizuku_auth">Autorize o TecladoIA no Shizuku. Depois disso tudo é ativado sozinho.</string>
+    <string name="perm_shizuku_ready">Pronto: toque em Ativar tudo para ligar todas as permissões de uma vez.</string>
+    <string name="perm_shizuku_done">Todas as permissões foram ativadas de uma vez (microfone, notificações, bateria, acessibilidade e teclado).</string>
+    <string name="perm_shizuku_act_install">Instalar</string>
+    <string name="perm_shizuku_act_auth">Autorizar</string>
+    <string name="perm_shizuku_act_all">Ativar tudo</string>
+    <string name="news_all_30">Permissões: Shizuku opcional no topo da lista, que ativa de uma vez microfone, notificações, bateria, acessibilidade e o teclado.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">Corrigindo o texto com IA…</string>
+    <string name="kb_tool_adjust">Ajustar</string>
+    <string name="kb_tool_size">Tamanho</string>
+    <string name="kb_tool_look">Aparência</string>
+    <string name="kb_tool_buttons">Botões</string>
+    <string name="kb_adj_key_height">Altura das teclas</string>
+    <string name="kb_adj_side">Margem lateral</string>
+    <string name="kb_adj_bottom">Margem inferior</string>
+    <string name="kb_adj_row_gap">Espaço entre fileiras</string>
+    <string name="kb_adj_key_gap">Espaço entre teclas</string>
+    <string name="kb_adj_font">Tamanho da letra</string>
+    <string name="kb_adj_transparency">Transparência</string>
+    <string name="kb_adj_refraction">Brilho do vidro</string>
+    <string name="kb_adj_number_row">Fileira de números</string>
+    <string name="kb_adj_on">Ligada</string>
+    <string name="kb_adj_off">Desligada</string>
+    <string name="kb_adj_reset">Redefinir</string>
+    <string name="kb_adj_done">Concluído</string>
+    <string name="kb_btn_create">Criar botão</string>
+    <string name="kb_btn_none">Nenhum botão ainda. Crie o seu Pix, e-mail ou texto pronto: toque no botão para inserir ou digite o atalho (ex.: ?pix) e dê espaço.</string>
+    <string name="kb_btn_name">Nome</string>
+    <string name="kb_btn_shortcut">Atalho</string>
+    <string name="kb_btn_text">Texto</string>
+    <string name="kb_btn_name_hint">Nome do botão (ex.: Pix)</string>
+    <string name="kb_btn_shortcut_hint">Atalho (ex.: ?pix)</string>
+    <string name="kb_btn_text_hint">Texto que será inserido</string>
+    <string name="kb_btn_save">Salvar</string>
+    <string name="kb_btn_delete">Excluir</string>
+    <string name="kb_btn_invalid">Preencha o nome e o texto do botão.</string>
+    <string name="kb_btn_hold_edit">Segure um botão para editar</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">Teclado: ao falar no microfone com IA o texto sai corrigido (sem repetir palavra); segurar o E, I, O, U e A já escreve o acento agudo; segurar o ponto abre os símbolos do Gboard; segurar o Enter e a ferramenta Ajustar/Tamanho/Aparência mudam o teclado ali mesmo; novo criador de botões de texto pronto (Pix, e-mail...) com atalho ?nome.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">Claro e arejado, e você escolhe a cor de tudo: fundo, teclas, letras, Enter e botões.</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">Vidro líquido com moldura RGB que corre em volta e luz colorida embaixo de cada tecla.</string>
+    <string name="kb_solid_note">Este layout tem teclas sólidas, sem vidro. Aqui você ajusta só a transparência (0 = opaco). Cada layout guarda o seu próprio tamanho e aparência.</string>
+    <string name="news_all_32">Dois layouts novos: Gboard Claro (visual claro e arejado) e RGB (moldura colorida que corre e luz embaixo de cada tecla). Segurar o Enter agora redimensiona arrastando as bordas, como no Gboard.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">Mudar aparência</string>
+    <string name="kb_cb_colors_title">Cores do ColorBoard</string>
+    <string name="kb_cb_bg">Fundo do teclado</string>
+    <string name="kb_cb_key">Teclas de letra</string>
+    <string name="kb_cb_special">Teclas especiais (shift, apagar…)</string>
+    <string name="kb_cb_enter">Tecla Enter</string>
+    <string name="kb_cb_text">Letras e ícones</string>
+    <string name="kb_cb_chip">Botões da barra de cima</string>
+    <string name="kb_cb_accent">Destaque (selecionado)</string>
+    <string name="kb_cb_reset">Restaurar cores</string>
+    <string name="kb_cb_hue">Cor</string>
+    <string name="kb_cb_sat">Intensidade</string>
+    <string name="kb_cb_bri">Brilho</string>
+    <string name="news_all_33">Microfone com IA agora vai escrevendo enquanto você fala e corrige a cada pausa. O layout RGB virou vidro líquido (mais fácil de ler). Gboard Claro virou ColorBoard: você escolhe a cor de tudo em Aparência. Ajustar pelo Enter ficou preciso, sem pular.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">Mostrar caracteres nas teclas</string>
+    <string name="kb_show_hints_sub">Mostra no canto da tecla o primeiro caractere de quando você segura (ex.: á, ã, ! @ #).</string>
+    <string name="news_all_34">O teclado lembra onde você estava na rolagem de cada menu ao voltar. Ao segurar os números saem os símbolos do teclado de computador (1!, 2@, 3#…). Em Acentos, novo botão para mostrar os caracteres nas teclas.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">As sugestões de palavras agora funcionam em qualquer app (Instagram, YouTube e outros que bloqueavam). O ó agora tem o acento agudo em primeiro ao segurar.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">Verificar vírus</string>
+    <string name="kb_virus_title">Verificador de vírus</string>
+    <string name="kb_virus_desc">Verifica links e arquivos pelo VirusTotal, direto no teclado (Ferramentas → Verificar vírus). Para usar você precisa de uma conta no VirusTotal. A conta e a chave (API) são grátis.</string>
+    <string name="kb_virus_steps">1) Crie uma conta grátis no VirusTotal. 2) Abra o seu perfil e copie a API key. 3) Cole aqui embaixo.</string>
+    <string name="kb_virus_site_signup">Criar conta grátis</string>
+    <string name="kb_virus_site_key">Pegar minha API key</string>
+    <string name="kb_virus_key_label">API key do VirusTotal</string>
+    <string name="kb_virus_save">Salvar chave</string>
+    <string name="kb_virus_remove">Remover chave</string>
+    <string name="kb_virus_saved">Chave salva:</string>
+    <string name="kb_virus_need_key">Para verificar links e arquivos você precisa da chave (API) do VirusTotal. É grátis, mas precisa de uma conta. Toque em Configurar API.</string>
+    <string name="kb_virus_config">Configurar API</string>
+    <string name="kb_virus_get_key">Pegar chave grátis</string>
+    <string name="kb_virus_paste">Colar link</string>
+    <string name="kb_virus_type">Digitar link</string>
+    <string name="kb_virus_file">Escolher arquivo</string>
+    <string name="kb_virus_scan">Verificar link</string>
+    <string name="kb_virus_type_hint">Digite o link e aperte Enter</string>
+    <string name="kb_virus_idle">Cole ou digite um link, ou escolha um arquivo para verificar.</string>
+    <string name="kb_virus_working">Verificando… %1$d%%. Pode levar até 1 minuto.</string>
+    <string name="kb_virus_clean">Seguro: nenhum dos %1$d antivírus achou problema.</string>
+    <string name="kb_virus_warn">Cuidado: %1$d de %2$d antivírus acharam suspeito.</string>
+    <string name="kb_virus_bad">PERIGO: %1$d de %2$d antivírus detectaram ameaça. Não abra!</string>
+    <string name="kb_virus_report">Ver relatório completo</string>
+    <string name="kb_virus_err_key">O VirusTotal recusou a chave. Confira a API key no app.</string>
+    <string name="kb_virus_err_limit">Limite grátis atingido (4 por minuto, 500 por dia). Tente de novo daqui a pouco.</string>
+    <string name="kb_virus_err_big">Arquivo maior que 650 MB: o VirusTotal não aceita.</string>
+    <string name="kb_virus_err_net">Sem conexão ou o VirusTotal não respondeu.</string>
+    <string name="kb_virus_err_other">Não deu para verificar agora. Tente de novo.</string>
+    <string name="news_all_36">Novo em Ferramentas: Verificar vírus. Confira links e arquivos pelo VirusTotal direto no teclado (você coloca sua API grátis em Teclado → Verificador de vírus). Ao segurar o O, o ó vem primeiro e o ô ao lado.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">Testar chave</string>
+    <string name="kb_virus_test_running">Testando…</string>
+    <string name="kb_virus_test_ok">Funcionando! A chave é válida.</string>
+    <string name="kb_virus_test_bad">O VirusTotal recusou essa chave. Confira se copiou inteira.</string>
+    <string name="kb_virus_test_net">Sem conexão com o VirusTotal. Verifique a internet.</string>
+    <string name="kb_virus_test_other">Resposta inesperada do VirusTotal. Tente de novo (pode ser o limite grátis).</string>
+    <string name="kb_virus_undetected">Nada detectado</string>
+    <string name="kb_virus_noanswer">Sem resposta</string>
+    <string name="kb_tools_pin_hint">Dica: segure uma ferramenta para fixar na barra do teclado.</string>
+    <string name="news_all_37">Verificar vírus agora mostra a lista de todos os antivírus (quem achou algo em vermelho) direto no teclado, tem botão Testar chave no app e colar link verifica na hora. Em Ferramentas, uma dica avisa que segurar um atalho fixa na barra.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">Apagar tudo</string>
+    <string name="news_all_38">Verificar vírus: barra de progresso enquanto verifica, botão ✕ para apagar o link e começar outra verificação, e o painel volta certo depois de escolher um arquivo. Ao digitar, um botão apaga tudo de uma vez.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">Enviando o arquivo ao VirusTotal… %1$d%%</string>
+    <string name="kb_virus_err_slow">O VirusTotal ainda está analisando. O arquivo já foi enviado: escolha ele de novo em 1 minuto para ver o resultado.</string>
+    <string name="news_all_39">Verificar vírus agora aceita arquivos grandes (APK, APKM, ZIP, RAR, EXE, PDF, Word, Excel, MP3… até 650 MB), mostra o nome do arquivo, a fase (enviando/analisando) e o motivo se der erro.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">Corrigido: ao escolher um arquivo no Verificar vírus, a verificação agora começa de verdade (antes o seletor fechava sem enviar o resultado).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">Oferecer print novo para colar</string>
+    <string name="kb_shot_offer_sub">Ao tirar um print, ele aparece na barra do teclado com uma miniatura para colar. Precisa de permissão para ver as fotos.</string>
+    <string name="kb_tool_keycfg">Personalizar tecla</string>
+    <string name="kb_keycfg_emoji">Tecla do emoji</string>
+    <string name="kb_keycfg_period">Tecla do ponto</string>
+    <string name="kb_keycfg_swap">Trocar de lugar</string>
+    <string name="kb_keycfg_reset">Padrão</string>
+    <string name="kb_keycfg_switch_ime">Trocar de teclado</string>
+    <string name="news_all_41">Transparência desligada em todos os layouts. No teclado, segure a tecla do emoji para escolher qualquer atalho (VirusTotal, captura de tela, relógio, seus botões) e troque de lugar com o ponto. Backup agora salva tudo, inclusive as chaves de API. Prints novos aparecem na barra para colar. Botão de voltar ao digitar um link e chave do VirusTotal conferida na hora.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">Toque numa das duas teclas destacadas, ao lado da barra de espaço, para escolher o atalho dela.</string>
+    <string name="kb_keycfg_left">Tecla da esquerda (ao lado da vírgula)</string>
+    <string name="kb_keycfg_right">Tecla da direita (ao lado do enter)</string>
+    <string name="news_all_42">Personalizar tecla ficou mais simples: o teclado aparece com só as duas teclas ao lado do espaço ativas, toque numa para escolher o atalho. Recortar ou copiar texto, link e print agora aparece na barra para colar, e recortar não deixa mais sugestão velha. Ativar o teclado volta direto para a tela certa.</string>
 </resources>

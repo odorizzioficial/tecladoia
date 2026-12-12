@@ -48,6 +48,12 @@ import com.odorizzioficial.tecladoia.service.AccessibilityStatus
 import com.odorizzioficial.tecladoia.service.KeyboardOverlayService
 import android.os.Build
 import androidx.compose.material.icons.rounded.Notifications
+import androidx.compose.material.icons.rounded.Bolt
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.rememberCoroutineScope
+import com.odorizzioficial.tecladoia.shizuku.ShizukuManager
+import com.odorizzioficial.tecladoia.shizuku.ShizukuState
+import kotlinx.coroutines.launch
 
 /**
  * Bloco de permissoes reutilizado na aba Assistente e no menu Ajustes >
@@ -84,6 +90,41 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
     var battery by remember { mutableStateOf(batteryFree()) }
     val accessibility by KeyboardOverlayService.connected.collectAsStateWithLifecycle()
 
+    // Shizuku (opcional): ativa todas as permissoes de uma vez.
+    val scope = rememberCoroutineScope()
+    val shizuku = remember { ShizukuManager(context.applicationContext) }
+    val shizukuState by shizuku.state.collectAsStateWithLifecycle()
+    var shizukuBusy by remember { mutableStateOf(false) }
+    var shizukuDone by remember { mutableStateOf(false) }
+    DisposableEffect(shizuku) {
+        runCatching { shizuku.register() }
+        onDispose { runCatching { shizuku.unregister() } }
+    }
+
+    fun refreshAll() {
+        mic = micGranted()
+        notifications = notificationsGranted()
+        battery = batteryFree()
+        enabledSetting = enabledInSettings()
+    }
+
+    fun grantAll() {
+        if (shizukuBusy) return
+        shizukuBusy = true
+        scope.launch {
+            val ok = runCatching { shizuku.grantEverything() }.getOrDefault(false)
+            shizukuDone = ok
+            kotlinx.coroutines.delay(600)
+            refreshAll()
+            shizukuBusy = false
+        }
+    }
+
+    // Assim que o Shizuku fica pronto, concede tudo sozinho (uma vez por abertura da tela).
+    LaunchedEffect(shizukuState) {
+        if (shizukuState == ShizukuState.READY && !shizukuDone) grantAll()
+    }
+
     // Voltando das telas do sistema, os estados sao relidos.
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
@@ -92,6 +133,7 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
                 notifications = notificationsGranted()
                 battery = batteryFree()
                 enabledSetting = enabledInSettings()
+                runCatching { shizuku.refresh() }
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
@@ -108,6 +150,46 @@ fun PermissionsCard(modifier: Modifier = Modifier) {
 
     AppCard(modifier = modifier) {
         Column {
+            PermissionRow(
+                icon = Icons.Rounded.Bolt,
+                title = stringResource(R.string.perm_shizuku),
+                detail = stringResource(
+                    when (shizukuState) {
+                        ShizukuState.NOT_INSTALLED -> R.string.perm_shizuku_install
+                        ShizukuState.NOT_RUNNING -> R.string.perm_shizuku_start
+                        ShizukuState.PERMISSION_REQUIRED -> R.string.perm_shizuku_auth
+                        ShizukuState.READY -> if (shizukuDone) R.string.perm_shizuku_done else R.string.perm_shizuku_ready
+                    }
+                ),
+                granted = shizukuState == ShizukuState.READY && shizukuDone,
+                actionLabel = stringResource(
+                    when (shizukuState) {
+                        ShizukuState.NOT_INSTALLED -> R.string.perm_shizuku_act_install
+                        ShizukuState.NOT_RUNNING -> R.string.common_open
+                        ShizukuState.PERMISSION_REQUIRED -> R.string.perm_shizuku_act_auth
+                        ShizukuState.READY -> R.string.perm_shizuku_act_all
+                    }
+                ),
+                onAction = {
+                    when (shizukuState) {
+                        ShizukuState.NOT_INSTALLED -> runCatching {
+                            context.startActivity(
+                                Intent(Intent.ACTION_VIEW, Uri.parse("https://shizuku.rikka.app/"))
+                                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            )
+                        }
+                        ShizukuState.NOT_RUNNING -> {
+                            val launch = shizuku.installedManagerPackage()
+                                ?.let { context.packageManager.getLaunchIntentForPackage(it) }
+                                ?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            if (launch != null) runCatching { context.startActivity(launch) }
+                        }
+                        ShizukuState.PERMISSION_REQUIRED -> shizuku.requestPermission()
+                        ShizukuState.READY -> grantAll()
+                    }
+                }
+            )
+            RowDivider()
             PermissionRow(
                 icon = Icons.Rounded.Accessibility,
                 title = stringResource(R.string.perm_accessibility),

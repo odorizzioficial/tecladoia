@@ -16,12 +16,15 @@ import javax.crypto.spec.GCMParameterSpec
  * Android Keystore (nao sai do dispositivo e nao e legivel pelo app); apenas o
  * texto cifrado fica em SharedPreferences privadas.
  */
-class SecureKeyStore(context: Context) {
+class SecureKeyStore(context: Context, slot: String = "") {
+
+    private val ctKey = KEY_CIPHERTEXT + slot
+    private val ivKey = KEY_IV_LENGTH + slot
 
     private val prefs = context.applicationContext
         .getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
-    fun hasApiKey(): Boolean = !prefs.getString(KEY_CIPHERTEXT, null).isNullOrBlank()
+    fun hasApiKey(): Boolean = !prefs.getString(ctKey, null).isNullOrBlank()
 
     fun saveApiKey(rawKey: String) {
         val trimmed = rawKey.trim()
@@ -38,8 +41,8 @@ class SecureKeyStore(context: Context) {
             System.arraycopy(iv, 0, payload, 0, iv.size)
             System.arraycopy(encrypted, 0, payload, iv.size, encrypted.size)
             prefs.edit()
-                .putString(KEY_CIPHERTEXT, Base64.encodeToString(payload, Base64.NO_WRAP))
-                .putInt(KEY_IV_LENGTH, iv.size)
+                .putString(ctKey, Base64.encodeToString(payload, Base64.NO_WRAP))
+                .putInt(ivKey, iv.size)
                 .apply()
         } catch (t: Throwable) {
             Log.e(TAG, "Falha ao cifrar a API key", t)
@@ -49,8 +52,8 @@ class SecureKeyStore(context: Context) {
 
     /** Retorna a chave em claro ou string vazia quando nao houver chave utilizavel. */
     fun readApiKey(): String {
-        val stored = prefs.getString(KEY_CIPHERTEXT, null) ?: return ""
-        val ivLength = prefs.getInt(KEY_IV_LENGTH, GCM_IV_LENGTH)
+        val stored = prefs.getString(ctKey, null) ?: return ""
+        val ivLength = prefs.getInt(ivKey, GCM_IV_LENGTH)
         return try {
             val payload = Base64.decode(stored, Base64.NO_WRAP)
             if (payload.size <= ivLength) return ""
@@ -66,7 +69,7 @@ class SecureKeyStore(context: Context) {
     }
 
     fun clearApiKey() {
-        prefs.edit().remove(KEY_CIPHERTEXT).remove(KEY_IV_LENGTH).apply()
+        prefs.edit().remove(ctKey).remove(ivKey).apply()
     }
 
     /** Mostra apenas os ultimos caracteres, para a interface nunca exibir a chave toda. */

@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">Permisiunile aplicației</string>
     <string name="settings_permissions_row_sub">Accesibilitate, microfon și baterie</string>
     <string name="settings_backup_section">Backup</string>
-    <string name="settings_backup_row">Backup pentru funcții</string>
-    <string name="settings_backup_row_sub">Salvează sau restaurează funcțiile tale personalizate</string>
+    <string name="settings_backup_row">Backup complet</string>
+    <string name="settings_backup_row_sub">Salvează toate setările, cheile API și funcțiile (prompturile)</string>
     <string name="settings_about_section">Despre</string>
     <string name="settings_about_row">Despre aplicație</string>
     <string name="settings_about_row_sub">Rezumat, permisiuni, confidențialitate și blocaje Android</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">Backup</string>
     <string name="backup_export_title">Salvează backup</string>
-    <string name="backup_export_sub">%1$d funcții salvate în aplicație. Exportă un fișier în folderul Descărcări al telefonului.</string>
+    <string name="backup_export_sub">Salvează TOT: toate setările aplicației și tastaturii, cheile API și cele %1$d funcții (prompturi). Atenție: fișierul conține cheile tale, păstrează-l în siguranță.</string>
     <string name="backup_export_button">Salvează backup în Descărcări</string>
     <string name="backup_import_title">Restaurează backup</string>
-    <string name="backup_import_sub">Alege un fișier de backup salvat anterior. Funcțiile curente vor fi înlocuite.</string>
+    <string name="backup_import_sub">Alege un backup salvat înainte. Setările, cheile și funcțiile actuale vor fi înlocuite cu cele din fișier.</string>
     <string name="backup_import_button">Alege fișier</string>
     <string name="backup_import_confirm_title">Restaurezi backupul?</string>
-    <string name="backup_import_confirm_message">Funcțiile curente vor fi înlocuite cu cele din fișierul ales. Acțiunea nu poate fi anulată.</string>
+    <string name="backup_import_confirm_message">Totul (setări, chei API și funcții) va fi înlocuit cu ce e în fișier. Acțiunea nu poate fi anulată.</string>
     <string name="backup_import_confirm_button">Restaurează</string>
-    <string name="backup_export_success">Backup salvat în Descărcări/%1$s (%2$d funcții).</string>
+    <string name="backup_export_success">Backup complet salvat în Downloads/%1$s (setări, chei și %2$d funcții).</string>
     <string name="backup_export_error">Backupul nu a putut fi salvat. Încearcă din nou.</string>
-    <string name="backup_import_success">%1$d funcții restaurate cu succes.</string>
+    <string name="backup_import_success">Backup restaurat: setări, chei și %1$d funcții. Închide și redeschide aplicația pentru a aplica tot.</string>
     <string name="backup_import_error">Acest fișier de backup nu a putut fi citit.</string>
 
     <string name="appearance_animation">Animații</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">Confirmă în fereastra Android, dacă apare, și așteaptă. Aplicația se va închide și se va redeschide singură.</string>
     <string name="update_install_retry">Încearcă din nou</string>
     <string name="news_all_18">Actualizare în aplicație cu ecran de așteptare în timpul instalării, fără a oferi reinstalarea cât timp aceasta se desfășoară.</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">Tastatură</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">Tastatură</string>
+    <string name="kb_intro">O tastatură din sticlă lichidă cu IA și unelte încorporate, fără bară plutitoare.</string>
+    <string name="kb_step_enable">1. Activați tastatura</string>
+    <string name="kb_step_enable_sub">Deschide setările Android: activați TecladoIA în listă.</string>
+    <string name="kb_step_select">2. Folosiți ca tastatură</string>
+    <string name="kb_step_select_sub">Alegeți TecladoIA din lista care se deschide.</string>
+    <string name="kb_choose">Alegeți</string>
+    <string name="kb_test_field">Atingeți aici pentru a testa tastatura</string>
+    <string name="kb_layouts_title">Aranjament</string>
+    <string name="kb_layout_pixel">Sticlă Lichidă</string>
+    <string name="kb_layout_pixel_sub">Taste asemănătoare tastaturii Google, din sticlă.</string>
+    <string name="kb_layout_soon">Mai multe aranjamente în curând</string>
+    <string name="kb_layout_soon_sub">Veți putea alege aici.</string>
+    <string name="kb_accents_title">Accente</string>
+    <string name="kb_accents_auto">Automat</string>
+    <string name="kb_accents_auto_sub">Urmează limbile telefonului. Ç, ã, õ și ~ sunt la îndemână fără a activa accentele tuturor limbilor.</string>
+    <string name="kb_accents_order">Ordinea accentelor</string>
+    <string name="kb_accents_order_sub">Limba de sus apare prima când țineți apăsată o literă. Activați doar limbile folosite.</string>
+    <string name="kb_accents_order_auto">Dezactivați modul automat pentru a alege limbile și ordinea.</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Tastă Ç automată</string>
+    <string name="kb_cedilla_auto_sub">Afișează Ç lângă L când portugheza este printre limbi.</string>
+    <string name="kb_cedilla_key">Afișează tasta Ç</string>
+    <string name="kb_cedilla_key_sub">O tastă dedicată lângă L.</string>
+    <string name="kb_tilde_note">~ este mereu la ?123 apoi =\\&lt; , cu orice limbă sau aranjament.</string>
+    <string name="kb_inside_title">În tastatură</string>
+    <string name="kb_ai_bar">Bară IA în tastatură</string>
+    <string name="kb_ai_bar_sub">Corectați, îmbunătățiți, traduceți și funcțiile dvs., chiar deasupra tastelor.</string>
+    <string name="kb_tools">Unelte</string>
+    <string name="kb_tools_toggle_sub">Calculator, captură de ecran, ceas mondial, temporizator, calendar și mementouri.</string>
+    <string name="kb_look_title">Aspect</string>
+    <string name="kb_refraction">Refracția sticlei</string>
+    <string name="kb_transparency">Transparență</string>
+    <string name="kb_key_height">Înălțimea tastelor</string>
+    <string name="kb_number_row">Rând de cifre</string>
+    <string name="kb_number_row_sub">Fără ea, cifrele apar la apăsarea lungă a literelor de sus.</string>
+    <string name="kb_haptics">Vibrație la tastare</string>
+    <string name="kb_haptics_sub">O atingere ușoară la fiecare tastă.</string>
+    <string name="kb_glass_note">Lentila lichidă completă necesită Android 13 sau mai nou; înainte, sticla este mată. Estomparea aplicației din fundal necesită Android 12 sau mai nou.</string>
+    <string name="kb_tool_calculator">Calculator</string>
+    <string name="kb_tool_screenshot">Captură de ecran</string>
+    <string name="kb_tool_world_clock">Ceas mondial</string>
+    <string name="kb_tool_timer">Temporizator</string>
+    <string name="kb_tool_calendar">Calendar</string>
+    <string name="kb_insert">Inserați</string>
+    <string name="kb_clock_tab_clocks">Ceasuri</string>
+    <string name="kb_clock_tab_alarms">Alarme</string>
+    <string name="kb_clock_add">Adăugați oraș</string>
+    <string name="kb_alarm_set">Setați</string>
+    <string name="kb_alarm_none">Nicio alarmă încă.</string>
+    <string name="kb_alarm_title">Alarmă</string>
+    <string name="kb_alarm_ring">Alarma dvs. sună.</string>
+    <string name="kb_timer_start">Pornire</string>
+    <string name="kb_timer_cancel">Anulare</string>
+    <string name="kb_timer_notif_title">Timpul a expirat</string>
+    <string name="kb_timer_notif_text">Temporizatorul s-a terminat.</string>
+    <string name="kb_notif_channel">Alarme și temporizator</string>
+    <string name="kb_screenshot_no_service">Pentru captură de ecran, activați serviciul de accesibilitate TecladoIA în Setări.</string>
+    <string name="kb_ai_no_text">Scrieți sau selectați mai întâi un text.</string>
+    <string name="news_all_19">Meniu nou Tastatură: o tastatură din sticlă lichidă (stil tastatura Google) cu bara IA și uneltele încorporate.</string>
+    <string name="news_all_20">Unelte în tastatură: calculator, captură de ecran, ceas mondial cu alarmă, temporizator și calendar lunar. Accente automate (Ç, ã, õ și ~ fără a activa toate limbile) și ordinea accentelor la alegere.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">Setările tastaturii</string>
+    <string name="kb_preview">Previzualizare</string>
+    <string name="kb_layout_swipe">Glisați lateral pentru a vedea aranjamentele.</string>
+    <string name="kb_layout_inuse">Folosit</string>
+    <string name="kb_size_title">Dimensiunea tastaturii</string>
+    <string name="kb_size_note">Valorile implicite copiază înălțimea și spațierea din Gboard. Ajustați cum doriți și urmăriți previzualizarea.</string>
+    <string name="kb_row_gap">Spațiu între rânduri</string>
+    <string name="kb_key_gap">Spațiu între taste</string>
+    <string name="kb_side_margin">Margine laterală</string>
+    <string name="kb_bottom_margin">Margine inferioară</string>
+    <string name="kb_font_size">Dimensiunea literelor</string>
+    <string name="kb_size_reset">Revino la dimensiunea Gboard</string>
+    <string name="kb_typing_title">Tastare</string>
+    <string name="kb_suggestions">Sugestii de cuvinte</string>
+    <string name="kb_suggestions_sub">Afișează cuvinte deasupra tastelor în timp ce tastați.</string>
+    <string name="kb_autocorrect">Corectare automată</string>
+    <string name="kb_autocorrect_sub">Corectează cuvântul, cu diacritice, la spațiu sau punctuație. Ștergerea imediată anulează.</string>
+    <string name="kb_longpress">Țineți apăsată o tastă pentru caractere</string>
+    <string name="kb_longpress_sub">Accentele, cifrele și simbolurile apar când țineți litera.</string>
+    <string name="kb_longpress_time">Timp de apăsare</string>
+    <string name="kb_typing_note">Sugestiile și corectarea folosesc dicționarul aplicației, în limbile alese la Accente (funcționează offline). Nu funcționează la parole, e-mailuri, adrese și aplicații bancare.</string>
+    <string name="kb_gestures_title">Mod gesturi</string>
+    <string name="kb_gestures_switch">Activați modul gesturi</string>
+    <string name="kb_gestures_sub">Tastați glisând degetul peste litere, glisați pe bara de spațiu pentru a muta cursorul și pe ștergere pentru a șterge cuvânt cu cuvânt.</string>
+    <string name="kb_gestures_note">Activat implicit. Tastarea prin glisare folosește dicționarul limbilor alese la Accente.</string>
+    <string name="kb_strip_title">Bara de sus</string>
+    <string name="kb_strip_hint">Pe tastatură, țineți apăsat un element și trageți pentru a reordona. În meniul de unelte, țineți apăsat o unealtă pentru a o pune pe bară. Puteți organiza și aici.</string>
+    <string name="kb_strip_add">Adăugați pe bară</string>
+    <string name="kb_strip_reset">Restabiliți implicitul</string>
+    <string name="kb_strip_added">Adăugat pe bara de sus.</string>
+    <string name="kb_strip_removed">Scos de pe bara de sus.</string>
+    <string name="kb_timer_sound_title">Sunetul temporizatorului</string>
+    <string name="kb_timer_sound_pick">Alegeți un sunet din telefon</string>
+    <string name="kb_timer_sound_default">Sunet de alarmă implicit</string>
+    <string name="kb_timer_sound_note">Comutatoarele de sunet și vibrație sunt în temporizator și vin dezactivate.</string>
+    <string name="kb_timer_sound">Sunet</string>
+    <string name="kb_timer_vibration">Vibrație</string>
+    <string name="kb_tool_reminders">Mementouri</string>
+    <string name="kb_reminder_new">Memento nou</string>
+    <string name="kb_reminder_none">Niciun memento încă.</string>
+    <string name="kb_reminder_note_hint">Scrieți nota…</string>
+    <string name="kb_reminder_day">Zi</string>
+    <string name="kb_reminder_month">Lună</string>
+    <string name="kb_reminder_year">An</string>
+    <string name="kb_reminder_hour">Oră</string>
+    <string name="kb_reminder_minute">Min</string>
+    <string name="kb_reminder_save">Salvați mementoul</string>
+    <string name="kb_reminder_invalid">Scrieți nota și alegeți o dată viitoare.</string>
+    <string name="kb_reminder_notif_title">Memento</string>
+    <string name="kb_clock_search">Căutați țară sau oraș…</string>
+    <string name="kb_emoji_title">Emoji</string>
+    <string name="kb_emoji_no_recent">Emoji-urile folosite vor apărea aici.</string>
+    <string name="news_all_21">Tastatură: dimensiune ca Gboard (reglabilă, cu previzualizare), mod gesturi, sugestii și corectare automată cu diacritice, emoji, bară de sus pe care o reordonați trăgând și carusel de aranjamente.</string>
+    <string name="news_all_22">Unelte: mementouri cu dată și oră, ceas mondial cu orice țară și oraș, și temporizator cu sunet din telefon și vibrație (comutatoare dezactivate implicit).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">Microfon</string>
+    <string name="kb_voice_stop">Oprește dictarea</string>
+    <string name="kb_listening">Ascult…</string>
+    <string name="kb_voice_unavailable">Dictarea vocală nu este disponibilă pe acest dispozitiv.</string>
+    <string name="kb_voice_granted">Microfon permis. Atingeți din nou microfonul.</string>
+    <string name="kb_glide_none">Cuvânt nerecunoscut. Încercați din nou.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">Tastatură: tastare prin glisare, sugestii și corectare automată cu dicționar propriu (offline), microfon, ștergere mult mai rapidă, refracție și transparență funcționale și previzualizare fixă în setări.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">Clipboard</string>
+    <string name="kb_clip_select">Selectează</string>
+    <string name="kb_clip_cancel">Anulează</string>
+    <string name="kb_clip_delete_n">Șterge (%d)</string>
+    <string name="kb_clip_clear_all">Șterge tot</string>
+    <string name="kb_clip_confirm">Confirmi?</string>
+    <string name="kb_clip_empty">Nimic copiat încă. Copiați un text, un cod sau o fotografie și apare aici.</string>
+    <string name="kb_clip_off">Istoricul este oprit. Porniți-l din Tastatură › Clipboard.</string>
+    <string name="kb_clip_pin">Fixează</string>
+    <string name="kb_clip_unpin">Anulează fixarea</string>
+    <string name="kb_clip_image_copied">Fotografie copiată. Acest câmp nu primește imagini: lipiți-o unde doriți.</string>
+    <string name="kb_clip_title">Clipboard</string>
+    <string name="kb_clip_switch">Salvează ce copiez</string>
+    <string name="kb_clip_switch_sub">Textele, codurile și fotografiile rămân în istoricul tastaturii.</string>
+    <string name="kb_clip_auto_title">Șterge automat după</string>
+    <string name="kb_clip_ttl_never">Niciodată (păstrează mereu)</string>
+    <string name="kb_clip_ttl_1h">1 oră</string>
+    <string name="kb_clip_ttl_24h">24 de ore</string>
+    <string name="kb_clip_ttl_7d">7 zile</string>
+    <string name="kb_clip_ttl_30d">30 de zile</string>
+    <string name="kb_clip_note">Elementele fixate nu sunt șterse niciodată automat. Totul rămâne doar pe acest dispozitiv. Copiile marcate ca sensibile (de ex. din managerele de parole) nu sunt salvate.</string>
+    <string name="kb_clip_count">%d elemente salvate</string>
+    <string name="kb_clip_clear_everything">Șterge tot (inclusiv fixate)</string>
+    <string name="kb_calc_title">Calculator</string>
+    <string name="kb_sci_switch">Calculator științific</string>
+    <string name="kb_sci_sub">Adaugă sinus, cosinus, tangentă, log, radical, putere și factorial la calculator. Dezactivat implicit.</string>
+    <string name="kb_calc_error">Calcul invalid</string>
+    <string name="kb_layout_glass">Sticlă Lichidă</string>
+    <string name="kb_layout_glass_sub">Taste din sticlă lichidă, în stilul tastaturii Google.</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">Aspectul tastaturii ModBoard, cu taste solide și IA-ul dvs. în scurtături.</string>
+    <string name="kb_layout_use">Folosește acest aspect</string>
+    <string name="news_all_24">Tastatură: clipboard cu texte și fotografii (fixare, curățare automată opțională, ștergere pe rând sau tot), calculator științific opțional, aspect ModBoard, numele Sticlă Lichidă și animație nouă la reordonarea scurtăturilor.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">Scrieți aici: este tastatura reală și se schimbă pe măsură ce reglați.</string>
+    <string name="kb_dict_ok">Dicționar activ: %s cuvinte.</string>
+    <string name="kb_dict_none">Dicționarul nu este încă încărcat: deschideți tastatura într-un câmp de text.</string>
+    <string name="news_all_25">Tastatură: corectare automată cu diacritice (voce→você, nao→não), sugestii, calculator științific activat chiar din calculator, aspect ModBoard (stil Gboard) și reglaje de dimensiune și aspect cu tastatura reală dedesubt, în timp real.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">Științific: activat</string>
+    <string name="kb_sci_off">Științific: dezactivat</string>
+    <string name="kb_tools_edit">Personalizează</string>
+    <string name="kb_tools_done">Gata</string>
+    <string name="kb_tools_hint">Atingeți pentru a arăta/ascunde și folosiți săgețile pentru ordine.</string>
+    <string name="kb_tools_move_left">Mută la stânga</string>
+    <string name="kb_tools_move_right">Mută la dreapta</string>
+    <string name="kb_tools_hide">Ascunde</string>
+    <string name="kb_tools_show">Arată</string>
+    <string name="news_all_26">Tastatură: taste în aceeași poziție și dimensiune ca Gboard (fără zone moarte), corectare mai bună cu tastele vecine, sugestii la atingerea unui cuvânt greșit, meniu de unelte personalizabil și buton Științific în calculator.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">Fixează în bară</string>
+    <string name="kb_tools_unpin">Elimină din bară</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">Editezi: %1$s</string>
+    <string name="kb_modboard_note">ModBoard are taste solide, fără sticlă. Aici reglezi doar transparența (0 = opac). Fiecare aspect își păstrează dimensiunea și aspectul.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">Fotografie copiată</string>
+    <string name="news_all_27">Tastatură: sugestii în stil Gboard (apar în timp ce scrii, corectează greșelile și pun diacritice), dicționar nou și mai mare, buton pentru a lipi ce ai copiat, instrumente fixate în bară, previzualizare fixă a dimensiunii jos și ModBoard fără sticlă (doar transparență), cu dimensiune și aspect proprii.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">Aspect, dimensiune și înfățișare</string>
+    <string name="kb_cat_look">Aspect</string>
+    <string name="kb_cat_typing">Scriere</string>
+    <string name="kb_cat_tools">Instrumente și bară</string>
+    <string name="news_all_28">Tastatură: setări pe categorii (fiecare se deschide pe ecran propriu), carusel de aspecte cu strălucire neon pe cel ales, la apăsare lungă pe literă apare á apoi ã, calculatorul fixat revine direct la tastatură, microfonul corectează cu IA dacă o folosești, tragerea scurtăturilor sare peste mai multe deodată și sugestii îmbunătățite.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">Tastatură: Aspect, Dimensiune și Înfățișare în meniuri separate, ecrane cu animația setărilor, cifre fără tăiere la apăsare lungă, taste mai fluide și é mereu primul.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku (opțional)</string>
+    <string name="perm_shizuku_install">Opțional: cu Shizuku, toate permisiunile de mai jos se activează deodată. Atinge Instalează.</string>
+    <string name="perm_shizuku_start">Shizuku este instalat, dar oprit. Deschide-l și pornește serviciul.</string>
+    <string name="perm_shizuku_auth">Autorizează TecladoIA în Shizuku. Apoi totul se activează singur.</string>
+    <string name="perm_shizuku_ready">Gata: atinge Activează tot pentru a porni toate permisiunile deodată.</string>
+    <string name="perm_shizuku_done">Toate permisiunile au fost activate deodată (microfon, notificări, baterie, accesibilitate și tastatură).</string>
+    <string name="perm_shizuku_act_install">Instalează</string>
+    <string name="perm_shizuku_act_auth">Autorizează</string>
+    <string name="perm_shizuku_act_all">Activează tot</string>
+    <string name="news_all_30">Permisiuni: Shizuku opțional în capul listei, care activează deodată microfonul, notificările, bateria, accesibilitatea și tastatura.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">Se corectează textul cu IA…</string>
+    <string name="kb_tool_adjust">Ajustează</string>
+    <string name="kb_tool_size">Dimensiune</string>
+    <string name="kb_tool_look">Aspect</string>
+    <string name="kb_tool_buttons">Butoane</string>
+    <string name="kb_adj_key_height">Înălțimea tastelor</string>
+    <string name="kb_adj_side">Margine laterală</string>
+    <string name="kb_adj_bottom">Margine inferioară</string>
+    <string name="kb_adj_row_gap">Spațiu între rânduri</string>
+    <string name="kb_adj_key_gap">Spațiu între taste</string>
+    <string name="kb_adj_font">Mărimea literelor</string>
+    <string name="kb_adj_transparency">Transparență</string>
+    <string name="kb_adj_refraction">Strălucirea sticlei</string>
+    <string name="kb_adj_number_row">Rândul de cifre</string>
+    <string name="kb_adj_on">Activat</string>
+    <string name="kb_adj_off">Dezactivat</string>
+    <string name="kb_adj_reset">Resetează</string>
+    <string name="kb_adj_done">Gata</string>
+    <string name="kb_btn_create">Creează buton</string>
+    <string name="kb_btn_none">Niciun buton încă. Creează Pix, e-mail sau text gata făcut: atinge butonul pentru a-l insera sau scrie scurtătura (ex.: ?pix) și apasă spațiu.</string>
+    <string name="kb_btn_name">Nume</string>
+    <string name="kb_btn_shortcut">Scurtătură</string>
+    <string name="kb_btn_text">Text</string>
+    <string name="kb_btn_name_hint">Numele butonului (ex.: Pix)</string>
+    <string name="kb_btn_shortcut_hint">Scurtătură (ex.: ?pix)</string>
+    <string name="kb_btn_text_hint">Textul de inserat</string>
+    <string name="kb_btn_save">Salvează</string>
+    <string name="kb_btn_delete">Șterge</string>
+    <string name="kb_btn_invalid">Completează numele și textul butonului.</string>
+    <string name="kb_btn_hold_edit">Ține apăsat un buton pentru a-l edita</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">Tastatură: dictarea cu IA iese corectată (fără cuvânt repetat); ținând apăsat E, I, O, U și A apare întâi accentul ascuțit; ținând apăsat punctul se deschid simbolurile Gboard; ținând apăsat Enter și uneltele Ajustează/Dimensiune/Aspect schimbă tastatura pe loc; butoane noi de text gata făcut (Pix, e-mail...) cu scurtătura ?nume.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">Luminos și aerisit, iar tu alegi culoarea pentru tot: fundal, taste, litere, Enter și butoane.</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">Sticlă lichidă cu cadru RGB în mișcare și lumină colorată sub fiecare tastă.</string>
+    <string name="kb_solid_note">Acest aspect are taste pline, fără sticlă. Aici reglezi doar transparența (0 = opac). Fiecare aspect își păstrează dimensiunea și aspectul.</string>
+    <string name="news_all_32">Două aspecte noi: Gboard deschis (aspect luminos și aerisit) și RGB (cadru colorat în mișcare și lumină sub fiecare tastă). Ținând apăsat Enter redimensionezi trăgând de margini, ca în Gboard.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">Schimbă aspectul</string>
+    <string name="kb_cb_colors_title">Culorile ColorBoard</string>
+    <string name="kb_cb_bg">Fundalul tastaturii</string>
+    <string name="kb_cb_key">Taste cu litere</string>
+    <string name="kb_cb_special">Taste speciale (shift, șterge…)</string>
+    <string name="kb_cb_enter">Tasta Enter</string>
+    <string name="kb_cb_text">Litere și pictograme</string>
+    <string name="kb_cb_chip">Butoanele barei de sus</string>
+    <string name="kb_cb_accent">Evidențiere (selectat)</string>
+    <string name="kb_cb_reset">Restabilește culorile</string>
+    <string name="kb_cb_hue">Nuanță</string>
+    <string name="kb_cb_sat">Saturație</string>
+    <string name="kb_cb_bri">Luminozitate</string>
+    <string name="news_all_33">Microfonul cu IA scrie acum în timp ce vorbești și corectează la fiecare pauză. Aspectul RGB a devenit sticlă lichidă (mai ușor de citit). Gboard deschis a devenit ColorBoard: alegi culoarea pentru tot în Aspect. Ajustarea cu Enter e precisă, fără salturi.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">Arată caracterele pe taste</string>
+    <string name="kb_show_hints_sub">Arată în colțul tastei primul caracter obținut la apăsare lungă (ex.: á, ã, ! @ #).</string>
+    <string name="news_all_34">Tastatura ține minte unde erai în fiecare meniu la întoarcere. Apăsarea lungă pe cifre dă simbolurile tastaturii de PC (1!, 2@, 3#…). La Accente, buton nou pentru a arăta caracterele pe taste.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">Sugestiile de cuvinte funcționează acum în orice aplicație (Instagram, YouTube și altele care le blocau). La apăsare lungă pe o apare întâi ó.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">Verifică viruși</string>
+    <string name="kb_virus_title">Verificator de viruși</string>
+    <string name="kb_virus_desc">Verifică linkuri și fișiere cu VirusTotal, direct din tastatură (Instrumente → Verifică viruși). Ai nevoie de un cont VirusTotal. Contul și cheia (API) sunt gratuite.</string>
+    <string name="kb_virus_steps">1) Creează un cont VirusTotal gratuit. 2) Deschide profilul și copiază cheia API. 3) Lipește-o mai jos.</string>
+    <string name="kb_virus_site_signup">Creează cont gratuit</string>
+    <string name="kb_virus_site_key">Obține cheia mea API</string>
+    <string name="kb_virus_key_label">Cheie API VirusTotal</string>
+    <string name="kb_virus_save">Salvează cheia</string>
+    <string name="kb_virus_remove">Elimină cheia</string>
+    <string name="kb_virus_saved">Cheie salvată:</string>
+    <string name="kb_virus_need_key">Pentru a verifica linkuri și fișiere ai nevoie de cheia API VirusTotal. Este gratuită, dar ai nevoie de cont. Atinge Configurează API.</string>
+    <string name="kb_virus_config">Configurează API</string>
+    <string name="kb_virus_get_key">Obține cheie gratuită</string>
+    <string name="kb_virus_paste">Lipește link</string>
+    <string name="kb_virus_type">Scrie link</string>
+    <string name="kb_virus_file">Alege fișier</string>
+    <string name="kb_virus_scan">Verifică linkul</string>
+    <string name="kb_virus_type_hint">Scrie linkul și apasă Enter</string>
+    <string name="kb_virus_idle">Lipește sau scrie un link, sau alege un fișier de verificat.</string>
+    <string name="kb_virus_working">Se verifică… %1$d%%. Poate dura până la 1 minut.</string>
+    <string name="kb_virus_clean">Sigur: niciunul dintre cei %1$d antivirusuri nu a găsit probleme.</string>
+    <string name="kb_virus_warn">Atenție: %1$d din %2$d antivirusuri îl consideră suspect.</string>
+    <string name="kb_virus_bad">PERICOL: %1$d din %2$d antivirusuri au detectat o amenințare. Nu deschide!</string>
+    <string name="kb_virus_report">Vezi raportul complet</string>
+    <string name="kb_virus_err_key">VirusTotal a refuzat cheia. Verifică cheia API în aplicație.</string>
+    <string name="kb_virus_err_limit">Limita gratuită a fost atinsă (4 pe minut, 500 pe zi). Încearcă din nou în curând.</string>
+    <string name="kb_virus_err_big">Fișier de peste 650 MB: VirusTotal nu îl acceptă.</string>
+    <string name="kb_virus_err_net">Fără conexiune sau VirusTotal nu a răspuns.</string>
+    <string name="kb_virus_err_other">Nu s-a putut verifica acum. Încearcă din nou.</string>
+    <string name="news_all_36">Nou în Instrumente: Verifică viruși. Verifică linkuri și fișiere cu VirusTotal din tastatură (adaugă cheia API gratuită în Tastatură → Verificator de viruși). La apăsare lungă pe O apare întâi ó, apoi ô.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">Testează cheia</string>
+    <string name="kb_virus_test_running">Se testează…</string>
+    <string name="kb_virus_test_ok">Funcționează! Cheia este validă.</string>
+    <string name="kb_virus_test_bad">VirusTotal a refuzat cheia. Verifică dacă ai copiat-o complet.</string>
+    <string name="kb_virus_test_net">Nu se poate conecta la VirusTotal. Verifică internetul.</string>
+    <string name="kb_virus_test_other">Răspuns neașteptat de la VirusTotal. Încearcă din nou (poate fi limita gratuită).</string>
+    <string name="kb_virus_undetected">Nimic detectat</string>
+    <string name="kb_virus_noanswer">Fără răspuns</string>
+    <string name="kb_tools_pin_hint">Sfat: ține apăsat pe un instrument pentru a-l fixa în bara tastaturii.</string>
+    <string name="news_all_37">Verificarea de viruși arată acum lista tuturor antivirusurilor (cele care au găsit ceva, cu roșu) în tastatură, aplicația are buton Testează cheia, iar lipirea unui link îl verifică imediat. În Instrumente, un sfat spune că apăsarea lungă fixează în bară.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">Șterge tot</string>
+    <string name="news_all_38">Verificare viruși: bară de progres în timpul verificării, buton ✕ pentru a șterge linkul și a începe alta, iar panoul revine corect după alegerea unui fișier. La scriere, un buton șterge tot dintr-o dată.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">Se trimite fișierul la VirusTotal… %1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotal încă analizează. Fișierul a fost deja trimis: alege-l din nou peste 1 minut pentru rezultat.</string>
+    <string name="news_all_39">Verificarea de viruși acceptă acum fișiere mari (APK, APKM, ZIP, RAR, EXE, PDF, Word, Excel, MP3… până la 650 MB), arată numele fișierului, etapa (trimitere/analiză) și motivul în caz de eroare.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">Corectat: alegerea unui fișier în Verifică viruși pornește acum cu adevărat verificarea (înainte, selectorul se închidea fără să transmită fișierul).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">Oferă capturile noi pentru lipire</string>
+    <string name="kb_shot_offer_sub">Când faci o captură, apare în bara tastaturii cu o miniatură pentru lipire. Necesită permisiunea de a vedea pozele.</string>
+    <string name="kb_tool_keycfg">Personalizează tasta</string>
+    <string name="kb_keycfg_emoji">Tasta emoji</string>
+    <string name="kb_keycfg_period">Tasta punct</string>
+    <string name="kb_keycfg_swap">Schimbă locurile</string>
+    <string name="kb_keycfg_reset">Implicit</string>
+    <string name="kb_keycfg_switch_ime">Schimbă tastatura</string>
+    <string name="news_all_41">Transparența este oprită în toate aspectele. Pe tastatură, ține apăsat pe tasta emoji pentru a alege orice scurtătură (VirusTotal, captură, ceas, butoanele tale) și schimb-o cu punctul. Backup-ul salvează acum tot, inclusiv cheile API. Capturile noi apar în bară pentru lipire. Buton înapoi la scrierea unui link, iar cheia VirusTotal e verificată imediat.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">Atinge una dintre cele două taste evidențiate de lângă bara de spațiu pentru a alege scurtătura.</string>
+    <string name="kb_keycfg_left">Tasta din stânga (lângă virgulă)</string>
+    <string name="kb_keycfg_right">Tasta din dreapta (lângă enter)</string>
+    <string name="news_all_42">Personalizarea tastei e mai simplă: tastatura apare cu doar cele două taste de lângă spațiu active, atinge una pentru a alege scurtătura. Tăierea sau copierea unui text, link sau capturi apare în bară pentru lipire, iar tăierea nu mai lasă o sugestie veche. Activarea tastaturii revine la ecranul potrivit.</string>
 </resources>

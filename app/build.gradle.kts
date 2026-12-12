@@ -38,8 +38,8 @@ android {
         applicationId = "com.odorizzioficial.tecladoia"
         minSdk = 26
         targetSdk = 35
-        versionCode = 17
-        versionName = "1.4.2"
+        versionCode = 40
+        versionName = "1.10.1"
         vectorDrawables.useSupportLibrary = true
     }
 
@@ -84,6 +84,7 @@ android {
 
     buildFeatures {
         compose = true
+        aidl = true
     }
 
     packaging {
@@ -125,6 +126,10 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
 
     implementation(libs.okhttp)
+
+    // Shizuku (opcional): concede todas as permissoes do app de uma vez.
+    implementation("dev.rikka.shizuku:api:13.1.5")
+    implementation("dev.rikka.shizuku:provider:13.1.5")
     implementation(libs.kotlinx.serialization.json)
 
     // Motor de IA que roda no aparelho (modo IA offline), da Google.

@@ -19,6 +19,7 @@ class MicPermissionActivity : ComponentActivity() {
         ActivityResultContracts.RequestPermission()
     ) { granted ->
         KeyboardOverlayService.instance?.onMicPermissionResult(granted)
+        com.odorizzioficial.tecladoia.keyboard.TecladoIaService.instance?.onMicPermissionResult(granted)
         finish()
     }
 
@@ -31,6 +32,7 @@ class MicPermissionActivity : ComponentActivity() {
 
         if (alreadyGranted) {
             KeyboardOverlayService.instance?.onMicPermissionResult(true)
+            com.odorizzioficial.tecladoia.keyboard.TecladoIaService.instance?.onMicPermissionResult(true)
             finish()
         } else {
             requestPermission.launch(Manifest.permission.RECORD_AUDIO)

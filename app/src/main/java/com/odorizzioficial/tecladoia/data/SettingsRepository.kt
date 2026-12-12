@@ -68,6 +68,51 @@ class SettingsRepository(context: Context) {
         store.edit { it[Keys.API_KEY_STAMP] = System.currentTimeMillis().toString() }
     }
 
+    // --- Backup completo -----------------------------------------------
+
+    /** Todas as preferencias do app (DataStore) como JSON tipado, para o backup. */
+    suspend fun dumpPrefs(): org.json.JSONObject {
+        val out = org.json.JSONObject()
+        store.data.first().asMap().forEach { (k, v) ->
+            val o = org.json.JSONObject()
+            when (v) {
+                is Boolean -> o.put("t", "b").put("v", v)
+                is Int -> o.put("t", "i").put("v", v)
+                is Long -> o.put("t", "l").put("v", v)
+                is Float -> o.put("t", "f").put("v", v.toDouble())
+                is Double -> o.put("t", "d").put("v", v)
+                is String -> o.put("t", "s").put("v", v)
+                is Set<*> -> o.put("t", "ss").put("v", org.json.JSONArray(v.map { it.toString() }))
+                else -> return@forEach
+            }
+            out.put(k.name, o)
+        }
+        return out
+    }
+
+    suspend fun restorePrefs(obj: org.json.JSONObject) {
+        store.edit { prefs ->
+            obj.keys().forEach { name ->
+                val o = obj.optJSONObject(name) ?: return@forEach
+                runCatching {
+                    when (o.getString("t")) {
+                        "b" -> prefs[booleanPreferencesKey(name)] = o.getBoolean("v")
+                        "i" -> prefs[intPreferencesKey(name)] = o.getInt("v")
+                        "l" -> prefs[longPreferencesKey(name)] = o.getLong("v")
+                        "f" -> prefs[floatPreferencesKey(name)] = o.getDouble("v").toFloat()
+                        "d" -> prefs[androidx.datastore.preferences.core.doublePreferencesKey(name)] = o.getDouble("v")
+                        "s" -> prefs[stringPreferencesKey(name)] = o.getString("v")
+                        "ss" -> {
+                            val a = o.getJSONArray("v")
+                            prefs[stringSetPreferencesKey(name)] = (0 until a.length()).map { a.getString(it) }.toSet()
+                        }
+                    }
+                }
+            }
+        }
+        cachedKey = null
+    }
+
     // --- Preferencias ----------------------------------------------------
 
     suspend fun setModel(model: String) = store.edit {

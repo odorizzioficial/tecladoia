@@ -15,3 +15,9 @@
 
 # AccessibilityService entry point
 -keep class com.odorizzioficial.tecladoia.service.** { *; }
+
+# Shizuku (opcional): servico executado em outro processo.
+-keep class com.odorizzioficial.tecladoia.shizuku.** { *; }
+-keep interface com.odorizzioficial.tecladoia.shizuku.IUserService { *; }
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**

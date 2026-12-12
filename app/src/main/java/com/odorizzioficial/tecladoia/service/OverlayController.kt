@@ -193,6 +193,8 @@ class OverlayController(
         val shouldShow = when {
             protectedApp -> false
             !settings.autoBar -> false
+            // Com o teclado proprio do TecladoIA em uso a IA ja esta dentro dele.
+            com.odorizzioficial.tecladoia.keyboard.TecladoIaService.isSelected(service) -> false
             // Teclado na tela basta: alguns apps (busca, WebView, campos em
             // Compose) nao expoem um no editavel, e antes a barra nem aparecia.
             keyboard.visible -> true

@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">应用权限</string>
     <string name="settings_permissions_row_sub">无障碍、麦克风与电池</string>
     <string name="settings_backup_section">备份</string>
-    <string name="settings_backup_row">功能备份</string>
-    <string name="settings_backup_row_sub">保存或恢复您的自定义功能</string>
+    <string name="settings_backup_row">完整备份</string>
+    <string name="settings_backup_row_sub">保存所有设置、API 密钥和自定义功能（提示词）</string>
     <string name="settings_about_section">关于</string>
     <string name="settings_about_row">关于此应用</string>
     <string name="settings_about_row_sub">概览、权限、隐私与 Android 限制</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">备份</string>
     <string name="backup_export_title">保存备份</string>
-    <string name="backup_export_sub">应用中已保存 %1$d 个功能。将文件导出到设备的下载文件夹。</string>
+    <string name="backup_export_sub">保存全部内容：应用和键盘的所有设置、API 密钥以及 %1$d 个功能（提示词）。注意：文件包含您的密钥，请妥善保管。</string>
     <string name="backup_export_button">保存备份到下载文件夹</string>
     <string name="backup_import_title">恢复备份</string>
-    <string name="backup_import_sub">选择之前保存的备份文件。当前功能将被替换。</string>
+    <string name="backup_import_sub">选择之前保存的备份。当前的设置、密钥和功能将被文件中的内容替换。</string>
     <string name="backup_import_button">选择文件</string>
     <string name="backup_import_confirm_title">恢复备份？</string>
-    <string name="backup_import_confirm_message">当前功能将被所选文件中的功能替换。此操作无法撤销。</string>
+    <string name="backup_import_confirm_message">全部内容（设置、API 密钥和功能）将被文件内容替换，此操作无法撤销。</string>
     <string name="backup_import_confirm_button">恢复</string>
-    <string name="backup_export_success">备份已保存到 下载/%1$s（%2$d 个功能）。</string>
+    <string name="backup_export_success">完整备份已保存到 Downloads/%1$s（设置、密钥和 %2$d 个功能）。</string>
     <string name="backup_export_error">无法保存备份，请重试。</string>
-    <string name="backup_import_success">已成功恢复 %1$d 个功能。</string>
+    <string name="backup_import_success">备份已恢复：设置、密钥和 %1$d 个功能。请关闭并重新打开应用以全部生效。</string>
     <string name="backup_import_error">无法读取该备份文件。</string>
 
     <string name="appearance_animation">动画</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">如果出现 Android 窗口，请在其中确认，然后稍等。应用会关闭并自动重新打开。</string>
     <string name="update_install_retry">重试</string>
     <string name="news_all_18">应用内更新在安装期间显示等待界面，安装进行时不再提供重复安装的选项。</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">键盘</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">键盘</string>
+    <string name="kb_intro">液态玻璃键盘，AI 和工具内置其中，无需悬浮栏。</string>
+    <string name="kb_step_enable">1. 启用键盘</string>
+    <string name="kb_step_enable_sub">打开 Android 设置，在列表中打开 TecladoIA。</string>
+    <string name="kb_step_select">2. 设为当前键盘</string>
+    <string name="kb_step_select_sub">在打开的列表中选择 TecladoIA。</string>
+    <string name="kb_choose">选择</string>
+    <string name="kb_test_field">点击此处试用键盘</string>
+    <string name="kb_layouts_title">布局</string>
+    <string name="kb_layout_pixel">液态玻璃</string>
+    <string name="kb_layout_pixel_sub">与 Google 键盘相似的按键，玻璃质感。</string>
+    <string name="kb_layout_soon">更多布局即将推出</string>
+    <string name="kb_layout_soon_sub">届时可在此选择。</string>
+    <string name="kb_accents_title">重音</string>
+    <string name="kb_accents_auto">自动</string>
+    <string name="kb_accents_auto_sub">跟随手机语言。无需开启所有语言的重音，也能使用 Ç、ã、õ 和 ~。</string>
+    <string name="kb_accents_order">重音顺序</string>
+    <string name="kb_accents_order_sub">长按字母时，排在最上面的语言最先显示。只开启你用到的语言。</string>
+    <string name="kb_accents_order_auto">关闭自动模式即可选择语言及其顺序。</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">自动显示 Ç 键</string>
+    <string name="kb_cedilla_auto_sub">语言中包含葡萄牙语时，在 L 旁显示 Ç。</string>
+    <string name="kb_cedilla_key">显示 Ç 键</string>
+    <string name="kb_cedilla_key_sub">L 旁的专用按键。</string>
+    <string name="kb_tilde_note">无论哪种语言或布局，~ 始终在 ?123 然后 =\\&lt; 中。</string>
+    <string name="kb_inside_title">键盘内置功能</string>
+    <string name="kb_ai_bar">键盘内的 AI 栏</string>
+    <string name="kb_ai_bar_sub">纠正、改进、翻译以及你的自定义功能，就在按键上方。</string>
+    <string name="kb_tools">工具</string>
+    <string name="kb_tools_toggle_sub">计算器、截屏、世界时钟、计时器、日历和提醒。</string>
+    <string name="kb_look_title">外观</string>
+    <string name="kb_refraction">玻璃折射</string>
+    <string name="kb_transparency">透明度</string>
+    <string name="kb_key_height">按键高度</string>
+    <string name="kb_number_row">数字行</string>
+    <string name="kb_number_row_sub">关闭后，长按上排字母即可输入数字。</string>
+    <string name="kb_haptics">输入震动</string>
+    <string name="kb_haptics_sub">每次按键轻震一下。</string>
+    <string name="kb_glass_note">完整的液态镜头效果需要 Android 13 或更高版本，之前为磨砂玻璃；背景应用模糊需要 Android 12 或更高版本。</string>
+    <string name="kb_tool_calculator">计算器</string>
+    <string name="kb_tool_screenshot">截屏</string>
+    <string name="kb_tool_world_clock">世界时钟</string>
+    <string name="kb_tool_timer">计时器</string>
+    <string name="kb_tool_calendar">日历</string>
+    <string name="kb_insert">插入</string>
+    <string name="kb_clock_tab_clocks">时钟</string>
+    <string name="kb_clock_tab_alarms">闹钟</string>
+    <string name="kb_clock_add">添加城市</string>
+    <string name="kb_alarm_set">设置</string>
+    <string name="kb_alarm_none">还没有闹钟。</string>
+    <string name="kb_alarm_title">闹钟</string>
+    <string name="kb_alarm_ring">你的闹钟响了。</string>
+    <string name="kb_timer_start">开始</string>
+    <string name="kb_timer_cancel">取消</string>
+    <string name="kb_timer_notif_title">时间到</string>
+    <string name="kb_timer_notif_text">计时器已结束。</string>
+    <string name="kb_notif_channel">闹钟和计时器</string>
+    <string name="kb_screenshot_no_service">要截屏，请在“设置”中开启 TecladoIA 的无障碍服务。</string>
+    <string name="kb_ai_no_text">请先输入或选择一段文字。</string>
+    <string name="news_all_19">新增“键盘”菜单：液态玻璃键盘（Google 键盘风格），内置 AI 栏和工具。</string>
+    <string name="news_all_20">键盘工具：计算器、截屏、带闹钟的世界时钟、计时器和月历。自动重音（无需开启所有语言即可使用 Ç、ã、õ 和 ~），并可自定义重音顺序。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">键盘设置</string>
+    <string name="kb_preview">预览</string>
+    <string name="kb_layout_swipe">左右滑动查看布局。</string>
+    <string name="kb_layout_inuse">使用中</string>
+    <string name="kb_size_title">键盘大小</string>
+    <string name="kb_size_note">默认值与 Gboard 的高度和间距一致。可随意调整，并在预览中查看。</string>
+    <string name="kb_row_gap">行间距</string>
+    <string name="kb_key_gap">按键间距</string>
+    <string name="kb_side_margin">侧边距</string>
+    <string name="kb_bottom_margin">底部边距</string>
+    <string name="kb_font_size">字母大小</string>
+    <string name="kb_size_reset">恢复为 Gboard 大小</string>
+    <string name="kb_typing_title">输入</string>
+    <string name="kb_suggestions">单词建议</string>
+    <string name="kb_suggestions_sub">输入时在按键上方显示单词。</string>
+    <string name="kb_autocorrect">自动更正</string>
+    <string name="kb_autocorrect_sub">输入空格或标点时自动更正单词（含重音）。紧接着按删除可撤销。</string>
+    <string name="kb_longpress">长按按键显示字符</string>
+    <string name="kb_longpress_sub">长按字母会显示重音、数字和符号。</string>
+    <string name="kb_longpress_time">长按时间</string>
+    <string name="kb_typing_note">建议和更正使用应用自带词典，语言取自“重音”中的选择（可离线使用）。密码、邮箱、地址和银行类应用中不启用。</string>
+    <string name="kb_gestures_title">手势模式</string>
+    <string name="kb_gestures_switch">启用手势模式</string>
+    <string name="kb_gestures_sub">在字母上滑动手指即可输入；在空格键上滑动可移动光标；在删除键上滑动可逐词删除。</string>
+    <string name="kb_gestures_note">默认开启。滑行输入使用“重音”中所选语言的词典。</string>
+    <string name="kb_strip_title">顶部栏</string>
+    <string name="kb_strip_hint">在键盘上长按项目并拖动可重新排序；在工具菜单中长按工具即可放入此栏。也可以在这里整理。</string>
+    <string name="kb_strip_add">添加到栏</string>
+    <string name="kb_strip_reset">恢复默认</string>
+    <string name="kb_strip_added">已添加到顶部栏。</string>
+    <string name="kb_strip_removed">已从顶部栏移除。</string>
+    <string name="kb_timer_sound_title">计时器声音</string>
+    <string name="kb_timer_sound_pick">从手机中选择声音</string>
+    <string name="kb_timer_sound_default">默认闹钟声音</string>
+    <string name="kb_timer_sound_note">声音和振动开关位于计时器内，默认关闭。</string>
+    <string name="kb_timer_sound">声音</string>
+    <string name="kb_timer_vibration">振动</string>
+    <string name="kb_tool_reminders">提醒</string>
+    <string name="kb_reminder_new">新建提醒</string>
+    <string name="kb_reminder_none">还没有提醒。</string>
+    <string name="kb_reminder_note_hint">写下备注…</string>
+    <string name="kb_reminder_day">日</string>
+    <string name="kb_reminder_month">月</string>
+    <string name="kb_reminder_year">年</string>
+    <string name="kb_reminder_hour">时</string>
+    <string name="kb_reminder_minute">分</string>
+    <string name="kb_reminder_save">保存提醒</string>
+    <string name="kb_reminder_invalid">请写下备注并选择未来的日期。</string>
+    <string name="kb_reminder_notif_title">提醒</string>
+    <string name="kb_clock_search">搜索国家或城市…</string>
+    <string name="kb_emoji_title">表情符号</string>
+    <string name="kb_emoji_no_recent">您使用过的表情符号会显示在这里。</string>
+    <string name="news_all_21">键盘：与 Gboard 相同的尺寸（可调并带预览）、手势模式、带重音的建议与自动更正、表情符号、可拖动重新排序的顶部栏，以及布局轮播。</string>
+    <string name="news_all_22">工具：带日期和时间的提醒、可选任意国家和城市的世界时钟，以及使用手机铃声和振动的计时器（开关默认关闭）。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">麦克风</string>
+    <string name="kb_voice_stop">停止听写</string>
+    <string name="kb_listening">正在聆听…</string>
+    <string name="kb_voice_unavailable">此设备不支持语音听写。</string>
+    <string name="kb_voice_granted">已允许使用麦克风。请再次点按麦克风。</string>
+    <string name="kb_glide_none">无法识别该单词，请重试。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">键盘：滑行输入、内置离线词典的建议与自动更正、麦克风、更快的删除、可用的玻璃折射与透明度，以及设置中固定显示的预览。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">剪贴板</string>
+    <string name="kb_clip_select">选择</string>
+    <string name="kb_clip_cancel">取消</string>
+    <string name="kb_clip_delete_n">删除（%d）</string>
+    <string name="kb_clip_clear_all">全部清除</string>
+    <string name="kb_clip_confirm">确认？</string>
+    <string name="kb_clip_empty">还没有复制内容。复制文字、验证码或图片后会显示在这里。</string>
+    <string name="kb_clip_off">历史记录已关闭。请在“键盘 › 剪贴板”中开启。</string>
+    <string name="kb_clip_pin">固定</string>
+    <string name="kb_clip_unpin">取消固定</string>
+    <string name="kb_clip_image_copied">图片已复制。此输入框不支持图片，请粘贴到别处。</string>
+    <string name="kb_clip_title">剪贴板</string>
+    <string name="kb_clip_switch">保存我复制的内容</string>
+    <string name="kb_clip_switch_sub">文字、验证码和图片会保存在键盘历史中。</string>
+    <string name="kb_clip_auto_title">自动删除时间</string>
+    <string name="kb_clip_ttl_never">从不（一直保存）</string>
+    <string name="kb_clip_ttl_1h">1 小时</string>
+    <string name="kb_clip_ttl_24h">24 小时</string>
+    <string name="kb_clip_ttl_7d">7 天</string>
+    <string name="kb_clip_ttl_30d">30 天</string>
+    <string name="kb_clip_note">已固定的项目不会被自动删除。所有内容仅保存在本设备上。被标记为敏感的复制内容（如密码管理器）不会保存。</string>
+    <string name="kb_clip_count">已保存 %d 项</string>
+    <string name="kb_clip_clear_everything">全部删除（含已固定）</string>
+    <string name="kb_calc_title">计算器</string>
+    <string name="kb_sci_switch">科学计算器</string>
+    <string name="kb_sci_sub">在计算器中加入正弦、余弦、正切、对数、开方、乘方和阶乘。默认关闭。</string>
+    <string name="kb_calc_error">算式无效</string>
+    <string name="kb_layout_glass">液态玻璃</string>
+    <string name="kb_layout_glass_sub">液态玻璃按键，仿谷歌键盘风格。</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">ModBoard 键盘外观：实心按键，快捷栏中是你的 AI。</string>
+    <string name="kb_layout_use">使用此布局</string>
+    <string name="news_all_24">键盘：支持文字和图片的剪贴板（固定、可选自动清理、逐个或全部删除）、可选科学计算器、ModBoard 布局、更名为“液态玻璃”，以及重新排序快捷项的新动画。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">在此输入：这是真实键盘，调整时会实时变化。</string>
+    <string name="kb_dict_ok">词典已启用：%s 个词。</string>
+    <string name="kb_dict_none">词典尚未加载：请在文本框中打开键盘。</string>
+    <string name="news_all_25">键盘：带重音的自动更正（voce→você、nao→não）、建议、可直接在计算器中开启的科学计算器、ModBoard 布局（Gboard 风格），以及下方显示真实键盘、实时变化的大小与外观设置。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">科学模式：开</string>
+    <string name="kb_sci_off">科学模式：关</string>
+    <string name="kb_tools_edit">自定义</string>
+    <string name="kb_tools_done">完成</string>
+    <string name="kb_tools_hint">点按可显示/隐藏，用箭头调整顺序。</string>
+    <string name="kb_tools_move_left">左移</string>
+    <string name="kb_tools_move_right">右移</string>
+    <string name="kb_tools_hide">隐藏</string>
+    <string name="kb_tools_show">显示</string>
+    <string name="news_all_26">键盘：按键位置和大小与 Gboard 相同（无触控死区）、利用相邻按键的更好更正、点按拼错的单词即可看到建议、可自定义的工具菜单，以及计算器内的“科学”按钮。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">固定到栏</string>
+    <string name="kb_tools_unpin">从栏中移除</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">正在编辑：%1$s</string>
+    <string name="kb_modboard_note">ModBoard 使用实色按键，没有玻璃效果。这里只能调整透明度（0 = 不透明）。每种布局各自保存大小和外观。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">已复制的照片</string>
+    <string name="news_all_27">键盘：类似 Gboard 的建议（边输入边显示，纠错并补重音），全新更大的词典，可一键粘贴刚复制的内容，可把工具固定到栏上，底部固定的大小预览，ModBoard 去掉玻璃效果（仅透明度）并拥有独立的大小和外观。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">布局、大小与外观</string>
+    <string name="kb_cat_look">外观</string>
+    <string name="kb_cat_typing">输入</string>
+    <string name="kb_cat_tools">工具和栏</string>
+    <string name="news_all_28">键盘：设置按类别分页（每类打开独立页面），布局轮播并为所选布局加上霓虹光晕，长按字母先显示 á 再显示 ã，固定的计算器直接返回键盘，使用 AI 时麦克风自动纠正文字，拖动快捷方式可一次跨过多个，建议功能更强。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">键盘：布局、大小和外观分成独立菜单，键盘页面采用设置的动画，长按数字不再被截断，按键更顺滑，é 始终排第一。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku（可选）</string>
+    <string name="perm_shizuku_install">可选：使用 Shizuku 可一次性开启下面所有权限。点按“安装”。</string>
+    <string name="perm_shizuku_start">Shizuku 已安装但未运行。打开它并启动服务。</string>
+    <string name="perm_shizuku_auth">在 Shizuku 中授权 TecladoIA，之后所有权限会自动开启。</string>
+    <string name="perm_shizuku_ready">已就绪：点按“全部开启”一次性开启所有权限。</string>
+    <string name="perm_shizuku_done">已一次性开启所有权限（麦克风、通知、电池、无障碍和键盘）。</string>
+    <string name="perm_shizuku_act_install">安装</string>
+    <string name="perm_shizuku_act_auth">授权</string>
+    <string name="perm_shizuku_act_all">全部开启</string>
+    <string name="news_all_30">权限：列表顶部新增可选的 Shizuku，可一次性开启麦克风、通知、电池、无障碍和键盘。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">正在用 AI 修正文本…</string>
+    <string name="kb_tool_adjust">调整</string>
+    <string name="kb_tool_size">大小</string>
+    <string name="kb_tool_look">外观</string>
+    <string name="kb_tool_buttons">按钮</string>
+    <string name="kb_adj_key_height">按键高度</string>
+    <string name="kb_adj_side">左右边距</string>
+    <string name="kb_adj_bottom">底部边距</string>
+    <string name="kb_adj_row_gap">行间距</string>
+    <string name="kb_adj_key_gap">按键间距</string>
+    <string name="kb_adj_font">字母大小</string>
+    <string name="kb_adj_transparency">透明度</string>
+    <string name="kb_adj_refraction">玻璃光泽</string>
+    <string name="kb_adj_number_row">数字行</string>
+    <string name="kb_adj_on">开</string>
+    <string name="kb_adj_off">关</string>
+    <string name="kb_adj_reset">重置</string>
+    <string name="kb_adj_done">完成</string>
+    <string name="kb_btn_create">创建按钮</string>
+    <string name="kb_btn_none">还没有按钮。创建你的 Pix、邮箱或现成文本：点按按钮即可插入，或输入快捷词（如 ?pix）后按空格。</string>
+    <string name="kb_btn_name">名称</string>
+    <string name="kb_btn_shortcut">快捷词</string>
+    <string name="kb_btn_text">文本</string>
+    <string name="kb_btn_name_hint">按钮名称（如 Pix）</string>
+    <string name="kb_btn_shortcut_hint">快捷词（如 ?pix）</string>
+    <string name="kb_btn_text_hint">要插入的文本</string>
+    <string name="kb_btn_save">保存</string>
+    <string name="kb_btn_delete">删除</string>
+    <string name="kb_btn_invalid">请填写按钮名称和文本。</string>
+    <string name="kb_btn_hold_edit">长按按钮可编辑</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">键盘：使用 AI 的语音输入现在会修正文本（不再重复第一个词）；长按 E、I、O、U、A 先出锐音符；长按句号打开 Gboard 符号；长按回车以及“调整/大小/外观”工具可直接在键盘上修改；新增现成文本按钮（Pix、邮箱…），快捷词 ?名称。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">明亮通透，一切颜色由你决定：背景、按键、字母、回车和按钮。</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">液态玻璃，RGB 边框流动，每个按键下方有彩色灯光。</string>
+    <string name="kb_solid_note">此布局的按键为实心，没有玻璃效果。这里只能调整透明度（0 = 不透明）。每个布局各自保存大小和外观。</string>
+    <string name="news_all_32">新增两种布局：Gboard 浅色（明亮通透）和 RGB（流动彩色边框及每个按键下的灯光）。长按回车现在可拖动边缘调整大小，和 Gboard 一样。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">更改外观</string>
+    <string name="kb_cb_colors_title">ColorBoard 颜色</string>
+    <string name="kb_cb_bg">键盘背景</string>
+    <string name="kb_cb_key">字母键</string>
+    <string name="kb_cb_special">特殊键（Shift、删除…）</string>
+    <string name="kb_cb_enter">回车键</string>
+    <string name="kb_cb_text">字母和图标</string>
+    <string name="kb_cb_chip">顶部栏按钮</string>
+    <string name="kb_cb_accent">高亮（选中）</string>
+    <string name="kb_cb_reset">恢复颜色</string>
+    <string name="kb_cb_hue">色相</string>
+    <string name="kb_cb_sat">饱和度</string>
+    <string name="kb_cb_bri">亮度</string>
+    <string name="news_all_33">带 AI 的麦克风现在边说边写，并在每次停顿时修正。RGB 布局改为液态玻璃（更易读）。Gboard 浅色变为 ColorBoard：可在“外观”中自选所有颜色。用回车调整现在精准不跳动。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">在按键上显示字符</string>
+    <string name="kb_show_hints_sub">在按键角落显示长按时的第一个字符（如 á、ã、! @ #）。</string>
+    <string name="news_all_34">键盘会记住每个菜单的滚动位置。长按数字可输入电脑键盘符号（1!、2@、3#…）。在“重音”中新增在按键上显示字符的开关。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">单词建议现在可在任何应用中使用（包括之前被屏蔽的 Instagram、YouTube）。长按 o 时先显示重音 ó。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">病毒检测</string>
+    <string name="kb_virus_title">病毒检测器</string>
+    <string name="kb_virus_desc">通过 VirusTotal 直接在键盘里检测链接和文件（工具 → 病毒检测）。需要一个 VirusTotal 账号，账号和 API 密钥都是免费的。</string>
+    <string name="kb_virus_steps">1）免费注册 VirusTotal 账号。2）打开个人资料并复制 API 密钥。3）粘贴到下方。</string>
+    <string name="kb_virus_site_signup">免费注册</string>
+    <string name="kb_virus_site_key">获取我的 API 密钥</string>
+    <string name="kb_virus_key_label">VirusTotal API 密钥</string>
+    <string name="kb_virus_save">保存密钥</string>
+    <string name="kb_virus_remove">移除密钥</string>
+    <string name="kb_virus_saved">已保存密钥：</string>
+    <string name="kb_virus_need_key">检测链接和文件需要 VirusTotal API 密钥。它是免费的，但需要账号。点按“设置 API”。</string>
+    <string name="kb_virus_config">设置 API</string>
+    <string name="kb_virus_get_key">获取免费密钥</string>
+    <string name="kb_virus_paste">粘贴链接</string>
+    <string name="kb_virus_type">输入链接</string>
+    <string name="kb_virus_file">选择文件</string>
+    <string name="kb_virus_scan">检测链接</string>
+    <string name="kb_virus_type_hint">输入链接后按回车</string>
+    <string name="kb_virus_idle">粘贴或输入链接，或选择要检测的文件。</string>
+    <string name="kb_virus_working">检测中…%1$d%%。最多需要 1 分钟。</string>
+    <string name="kb_virus_clean">安全：%1$d 个杀毒引擎均未发现问题。</string>
+    <string name="kb_virus_warn">注意：%2$d 个引擎中有 %1$d 个标记为可疑。</string>
+    <string name="kb_virus_bad">危险：%2$d 个引擎中有 %1$d 个检测到威胁。请勿打开！</string>
+    <string name="kb_virus_report">查看完整报告</string>
+    <string name="kb_virus_err_key">VirusTotal 拒绝了该密钥，请在应用里检查 API 密钥。</string>
+    <string name="kb_virus_err_limit">已达免费额度上限（每分钟 4 次，每天 500 次），请稍后再试。</string>
+    <string name="kb_virus_err_big">文件超过 650 MB，VirusTotal 不接受。</string>
+    <string name="kb_virus_err_net">无网络连接或 VirusTotal 无响应。</string>
+    <string name="kb_virus_err_other">暂时无法检测，请重试。</string>
+    <string name="news_all_36">工具新增“病毒检测”：直接在键盘里用 VirusTotal 检测链接和文件（在 键盘 → 病毒检测器 中填入免费 API 密钥）。长按 O 时先显示 ó，旁边是 ô。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">测试密钥</string>
+    <string name="kb_virus_test_running">测试中…</string>
+    <string name="kb_virus_test_ok">可用！密钥有效。</string>
+    <string name="kb_virus_test_bad">VirusTotal 拒绝了此密钥，请确认已完整复制。</string>
+    <string name="kb_virus_test_net">无法连接 VirusTotal，请检查网络。</string>
+    <string name="kb_virus_test_other">VirusTotal 返回异常，请重试（可能是免费额度限制）。</string>
+    <string name="kb_virus_undetected">未检出</string>
+    <string name="kb_virus_noanswer">无响应</string>
+    <string name="kb_tools_pin_hint">提示：长按工具可固定到键盘栏。</string>
+    <string name="news_all_37">病毒检测现在直接在键盘里显示所有杀毒引擎列表（检出的标红），应用里有“测试密钥”按钮，粘贴链接即刻检测。工具里新增提示：长按工具可固定到栏。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">全部清除</string>
+    <string name="news_all_38">病毒检测：检测时显示进度条，✕ 按钮可清除链接并重新检测，选择文件后面板能正确返回。输入时有一键清空按钮。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">正在上传文件到 VirusTotal…%1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotal 仍在分析。文件已上传：1 分钟后再次选择它即可查看结果。</string>
+    <string name="news_all_39">病毒检测现在支持大文件（APK、APKM、ZIP、RAR、EXE、PDF、Word、Excel、MP3…最大 650 MB），显示文件名、阶段（上传/分析）以及失败原因。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">已修复：在“病毒检测”中选择文件后现在会真正开始检测（之前选择器关闭后没有传递文件）。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">提供新截图以便粘贴</string>
+    <string name="kb_shot_offer_sub">截屏后会在键盘栏显示缩略图以便粘贴。需要照片访问权限。</string>
+    <string name="kb_tool_keycfg">自定义按键</string>
+    <string name="kb_keycfg_emoji">表情键</string>
+    <string name="kb_keycfg_period">句号键</string>
+    <string name="kb_keycfg_swap">互换位置</string>
+    <string name="kb_keycfg_reset">默认</string>
+    <string name="kb_keycfg_switch_ime">切换键盘</string>
+    <string name="news_all_41">所有布局的透明度默认关闭。在键盘上长按表情键可选择任意快捷方式（VirusTotal、截屏、时钟、你的按钮），并可与句号键互换。备份现在保存全部内容，包括 API 密钥。新截图会出现在键盘栏供粘贴。输入链接时有返回按钮，VirusTotal 密钥保存后立即验证。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">点按空格键两侧高亮的两个按键之一，选择它的快捷方式。</string>
+    <string name="kb_keycfg_left">左侧按键（逗号旁）</string>
+    <string name="kb_keycfg_right">右侧按键（回车旁）</string>
+    <string name="news_all_42">自定义按键更简单：键盘只启用空格两侧的两个按键，点按其一即可选择快捷方式。剪切或复制文字、链接和截图都会出现在键盘栏供粘贴，剪切后不再残留旧建议。启用键盘后会回到正确的界面。</string>
 </resources>

@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Keyboard
 import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material.icons.rounded.ViewAgenda
@@ -47,6 +48,7 @@ import com.odorizzioficial.tecladoia.data.LocaleHelper
 import com.odorizzioficial.tecladoia.domain.AnimationStyle
 import com.odorizzioficial.tecladoia.domain.Changelog
 import com.odorizzioficial.tecladoia.ui.screens.AssistantScreen
+import com.odorizzioficial.tecladoia.ui.screens.KeyboardScreen
 import com.odorizzioficial.tecladoia.ui.screens.OnboardingScreen
 import com.odorizzioficial.tecladoia.ui.screens.PromptsScreen
 import com.odorizzioficial.tecladoia.ui.screens.SettingsScreen
@@ -74,6 +76,7 @@ class MainActivity : ComponentActivity() {
         val initialTab = when (intent?.getStringExtra(EXTRA_OPEN_TAB)) {
             TAB_PROMPTS -> Tab.PROMPTS
             TAB_SETTINGS -> Tab.SETTINGS
+            TAB_KEYBOARD -> Tab.KEYBOARD
             else -> Tab.ASSISTANT
         }
         if (intent?.getBooleanExtra(EXTRA_OPEN_UPDATE, false) == true) {
@@ -124,6 +127,7 @@ class MainActivity : ComponentActivity() {
         const val EXTRA_OPEN_UPDATE = "open_update"
         const val TAB_PROMPTS = "prompts"
         const val TAB_SETTINGS = "settings"
+        const val TAB_KEYBOARD = "keyboard"
     }
 }
 
@@ -146,8 +150,9 @@ private const val STEP_NEWS = "news"
 private const val STEP_APP = "app"
 
 private enum class Tab(@androidx.annotation.StringRes val labelRes: Int, val icon: ImageVector) {
-    ASSISTANT(R.string.tab_assistant, Icons.Rounded.Keyboard),
+    ASSISTANT(R.string.tab_assistant, Icons.Rounded.AutoAwesome),
     PROMPTS(R.string.tab_prompts, Icons.Rounded.ViewAgenda),
+    KEYBOARD(R.string.tab_keyboard, Icons.Rounded.Keyboard),
     SETTINGS(R.string.tab_settings, Icons.Rounded.Tune)
 }
 
@@ -237,6 +242,7 @@ private fun AppShell(viewModel: MainViewModel, initialTab: Tab = Tab.ASSISTANT) 
                 when (tab) {
                     Tab.ASSISTANT -> AssistantScreen(viewModel = viewModel)
                     Tab.PROMPTS -> PromptsScreen(viewModel = viewModel)
+                    Tab.KEYBOARD -> KeyboardScreen()
                     Tab.SETTINGS -> SettingsScreen(viewModel = viewModel)
                 }
             }

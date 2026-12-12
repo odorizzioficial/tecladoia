@@ -20,7 +20,7 @@ data class ReleaseNotes(
 object Changelog {
 
     /** Versao atual: comparada com a ultima vista para abrir as novidades. */
-    const val CURRENT = "1.4.2"
+    const val CURRENT = "1.10.1"
 
     /** Primeira versao coberta pela lista de novidades. */
     const val SINCE = "1.2.1"
@@ -48,7 +48,31 @@ object Changelog {
                 R.string.news_all_15,
                 R.string.news_all_16,
                 R.string.news_all_17,
-                R.string.news_all_18
+                R.string.news_all_18,
+                R.string.news_all_19,
+                R.string.news_all_20,
+                R.string.news_all_21,
+                R.string.news_all_22,
+                R.string.news_all_23,
+                R.string.news_all_24,
+                R.string.news_all_25,
+                R.string.news_all_26,
+                R.string.news_all_27,
+                R.string.news_all_28,
+                R.string.news_all_29,
+                R.string.news_all_30,
+                R.string.news_all_31,
+                R.string.news_all_32,
+                R.string.news_all_33,
+                R.string.news_all_34,
+                R.string.news_all_35,
+                R.string.news_all_36,
+                R.string.news_all_37,
+                R.string.news_all_38,
+                R.string.news_all_39,
+                R.string.news_all_40,
+                R.string.news_all_41,
+                R.string.news_all_42
             )
         )
     )

@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">App permissions</string>
     <string name="settings_permissions_row_sub">Accessibility, microphone and battery</string>
     <string name="settings_backup_section">Backup</string>
-    <string name="settings_backup_row">Backup functions</string>
-    <string name="settings_backup_row_sub">Save or restore your custom functions</string>
+    <string name="settings_backup_row">Full backup</string>
+    <string name="settings_backup_row_sub">Saves all settings, API keys and your functions (prompts)</string>
     <string name="settings_about_section">About</string>
     <string name="settings_about_row">About the app</string>
     <string name="settings_about_row_sub">Overview, permissions, privacy and Android blocks</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">Backup</string>
     <string name="backup_export_title">Save backup</string>
-    <string name="backup_export_sub">%1$d functions saved in the app. Export a file to the device\'s Downloads folder.</string>
+    <string name="backup_export_sub">Saves EVERYTHING: all app and keyboard settings, API keys and your %1$d functions (prompts). Careful: the file contains your keys, keep it safe.</string>
     <string name="backup_export_button">Save backup to Downloads</string>
     <string name="backup_import_title">Restore backup</string>
-    <string name="backup_import_sub">Choose a previously saved backup file. Current functions will be replaced.</string>
+    <string name="backup_import_sub">Choose a backup saved earlier. Current settings, keys and functions will be replaced by the file\'s.</string>
     <string name="backup_import_button">Choose file</string>
     <string name="backup_import_confirm_title">Restore backup?</string>
-    <string name="backup_import_confirm_message">Current functions will be replaced with the ones from the chosen file. This can\'t be undone.</string>
+    <string name="backup_import_confirm_message">Everything (settings, API keys and functions) will be replaced by what\'s in the file. This can\'t be undone.</string>
     <string name="backup_import_confirm_button">Restore</string>
-    <string name="backup_export_success">Backup saved to Downloads/%1$s (%2$d functions).</string>
+    <string name="backup_export_success">Full backup saved to Downloads/%1$s (settings, keys and %2$d functions).</string>
     <string name="backup_export_error">Couldn\'t save the backup. Please try again.</string>
-    <string name="backup_import_success">%1$d functions restored successfully.</string>
+    <string name="backup_import_success">Backup restored: settings, keys and %1$d functions. Close and reopen the app to apply everything.</string>
     <string name="backup_import_error">Couldn\'t read that backup file.</string>
 
     <string name="appearance_animation">Animations</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">Confirm in the Android window, if it appears, and wait. The app will close and open again by itself.</string>
     <string name="update_install_retry">Try again</string>
     <string name="news_all_18">In-app update with a waiting screen during installation, and no option to install again while it is happening.</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">Keyboard</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">Keyboard</string>
+    <string name="kb_intro">A liquid glass keyboard with AI and tools built in, no floating bar.</string>
+    <string name="kb_step_enable">1. Turn on the keyboard</string>
+    <string name="kb_step_enable_sub">Opens Android settings: switch TecladoIA on in the list.</string>
+    <string name="kb_step_select">2. Use as keyboard</string>
+    <string name="kb_step_select_sub">Choose TecladoIA in the list that opens.</string>
+    <string name="kb_choose">Choose</string>
+    <string name="kb_test_field">Tap here to try the keyboard</string>
+    <string name="kb_layouts_title">Layout</string>
+    <string name="kb_layout_pixel">Liquid Glass</string>
+    <string name="kb_layout_pixel_sub">Keys similar to Google’s keyboard, in glass.</string>
+    <string name="kb_layout_soon">More layouts soon</string>
+    <string name="kb_layout_soon_sub">You will be able to choose here.</string>
+    <string name="kb_accents_title">Accents</string>
+    <string name="kb_accents_auto">Automatic</string>
+    <string name="kb_accents_auto_sub">Follows your phone’s languages. Ç, ã, õ and ~ are at hand without turning on every language’s accents.</string>
+    <string name="kb_accents_order">Accent order</string>
+    <string name="kb_accents_order_sub">The top language shows first when you hold a letter. Turn on only the languages you use.</string>
+    <string name="kb_accents_order_auto">Turn off automatic to choose the languages and their order.</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Automatic Ç key</string>
+    <string name="kb_cedilla_auto_sub">Shows Ç next to L when Portuguese is among the languages.</string>
+    <string name="kb_cedilla_key">Show Ç key</string>
+    <string name="kb_cedilla_key_sub">A dedicated key next to L.</string>
+    <string name="kb_tilde_note">The ~ is always under ?123 then =\\&lt; , with any language or layout.</string>
+    <string name="kb_inside_title">Inside the keyboard</string>
+    <string name="kb_ai_bar">AI bar in the keyboard</string>
+    <string name="kb_ai_bar_sub">Fix, improve, translate and your own functions, right above the keys.</string>
+    <string name="kb_tools">Tools</string>
+    <string name="kb_tools_toggle_sub">Calculator, screenshot, world clock, timer, calendar and reminders.</string>
+    <string name="kb_look_title">Appearance</string>
+    <string name="kb_refraction">Glass refraction</string>
+    <string name="kb_transparency">Transparency</string>
+    <string name="kb_key_height">Key height</string>
+    <string name="kb_number_row">Number row</string>
+    <string name="kb_number_row_sub">Without it, numbers are on long-press of the top letters.</string>
+    <string name="kb_haptics">Typing vibration</string>
+    <string name="kb_haptics_sub">A light tap on every key.</string>
+    <string name="kb_glass_note">The full liquid lens needs Android 13 or newer; before that the glass is frosted. Blurring the app behind needs Android 12 or newer.</string>
+    <string name="kb_tool_calculator">Calculator</string>
+    <string name="kb_tool_screenshot">Screenshot</string>
+    <string name="kb_tool_world_clock">World clock</string>
+    <string name="kb_tool_timer">Timer</string>
+    <string name="kb_tool_calendar">Calendar</string>
+    <string name="kb_insert">Insert</string>
+    <string name="kb_clock_tab_clocks">Clocks</string>
+    <string name="kb_clock_tab_alarms">Alarms</string>
+    <string name="kb_clock_add">Add city</string>
+    <string name="kb_alarm_set">Set</string>
+    <string name="kb_alarm_none">No alarms yet.</string>
+    <string name="kb_alarm_title">Alarm</string>
+    <string name="kb_alarm_ring">Your alarm is ringing.</string>
+    <string name="kb_timer_start">Start</string>
+    <string name="kb_timer_cancel">Cancel</string>
+    <string name="kb_timer_notif_title">Time is up</string>
+    <string name="kb_timer_notif_text">The timer has finished.</string>
+    <string name="kb_notif_channel">Alarms and timer</string>
+    <string name="kb_screenshot_no_service">To take a screenshot, turn on TecladoIA’s accessibility service in Settings.</string>
+    <string name="kb_ai_no_text">Type or select some text first.</string>
+    <string name="news_all_19">New Keyboard menu: a liquid glass keyboard (Google keyboard style) with the AI bar and tools built in.</string>
+    <string name="news_all_20">Keyboard tools: calculator, screenshot, world clock with alarm, timer and monthly calendar. Automatic accents (Ç, ã, õ and ~ without enabling every language) and your own accent order.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">Keyboard settings</string>
+    <string name="kb_preview">Preview</string>
+    <string name="kb_layout_swipe">Swipe sideways to see the layouts.</string>
+    <string name="kb_layout_inuse">In use</string>
+    <string name="kb_size_title">Keyboard size</string>
+    <string name="kb_size_note">The default copies the height and spacing of Gboard. Adjust as you like and watch the preview.</string>
+    <string name="kb_row_gap">Row spacing</string>
+    <string name="kb_key_gap">Key spacing</string>
+    <string name="kb_side_margin">Side margin</string>
+    <string name="kb_bottom_margin">Bottom margin</string>
+    <string name="kb_font_size">Letter size</string>
+    <string name="kb_size_reset">Reset to Gboard size</string>
+    <string name="kb_typing_title">Typing</string>
+    <string name="kb_suggestions">Word suggestions</string>
+    <string name="kb_suggestions_sub">Shows words above the keys while you type.</string>
+    <string name="kb_autocorrect">Auto-correction</string>
+    <string name="kb_autocorrect_sub">Fixes the word, accents included, when you type a space or punctuation. Backspace right after undoes it.</string>
+    <string name="kb_longpress">Hold a key to show characters</string>
+    <string name="kb_longpress_sub">Accents, numbers and symbols appear when you hold a letter.</string>
+    <string name="kb_longpress_time">Hold time</string>
+    <string name="kb_typing_note">Suggestions and correction use the app’s own dictionary, in the languages chosen in Accents (works offline). They are off in passwords, emails, addresses and banking apps.</string>
+    <string name="kb_gestures_title">Gesture mode</string>
+    <string name="kb_gestures_switch">Turn on gesture mode</string>
+    <string name="kb_gestures_sub">Type by gliding your finger across the letters, slide on the space bar to move the cursor and on backspace to delete word by word.</string>
+    <string name="kb_gestures_note">On by default. Glide typing uses the dictionary of the languages chosen in Accents.</string>
+    <string name="kb_strip_title">Top bar</string>
+    <string name="kb_strip_hint">On the keyboard, hold an item and drag to reorder. In the tools menu, hold a tool to put it on the bar. You can also organize it here.</string>
+    <string name="kb_strip_add">Add to the bar</string>
+    <string name="kb_strip_reset">Restore default</string>
+    <string name="kb_strip_added">Added to the top bar.</string>
+    <string name="kb_strip_removed">Removed from the top bar.</string>
+    <string name="kb_timer_sound_title">Timer sound</string>
+    <string name="kb_timer_sound_pick">Choose a sound from your phone</string>
+    <string name="kb_timer_sound_default">Default alarm sound</string>
+    <string name="kb_timer_sound_note">The sound and vibration switches are inside the timer and come off by default.</string>
+    <string name="kb_timer_sound">Sound</string>
+    <string name="kb_timer_vibration">Vibration</string>
+    <string name="kb_tool_reminders">Reminders</string>
+    <string name="kb_reminder_new">New reminder</string>
+    <string name="kb_reminder_none">No reminders yet.</string>
+    <string name="kb_reminder_note_hint">Write the note…</string>
+    <string name="kb_reminder_day">Day</string>
+    <string name="kb_reminder_month">Month</string>
+    <string name="kb_reminder_year">Year</string>
+    <string name="kb_reminder_hour">Hour</string>
+    <string name="kb_reminder_minute">Min</string>
+    <string name="kb_reminder_save">Save reminder</string>
+    <string name="kb_reminder_invalid">Write the note and pick a future date.</string>
+    <string name="kb_reminder_notif_title">Reminder</string>
+    <string name="kb_clock_search">Search country or city…</string>
+    <string name="kb_emoji_title">Emoji</string>
+    <string name="kb_emoji_no_recent">Emoji you use will show up here.</string>
+    <string name="news_all_21">Keyboard: Gboard-sized keys (adjustable, with preview), gesture mode, suggestions and auto-correction with accents, emoji, a top bar you rearrange by dragging, and a layout carousel.</string>
+    <string name="news_all_22">Tools: reminders with date and time, a world clock with any country and city, and a timer with a sound from your phone and vibration (switches off by default).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">Microphone</string>
+    <string name="kb_voice_stop">Stop dictation</string>
+    <string name="kb_listening">Listening…</string>
+    <string name="kb_voice_unavailable">Voice dictation isn’t available on this device.</string>
+    <string name="kb_voice_granted">Microphone allowed. Tap the microphone again.</string>
+    <string name="kb_glide_none">Couldn’t recognize the word. Try again.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">Keyboard: glide typing, suggestions and auto-correction with a built-in offline dictionary, microphone, much faster backspace, glass refraction and transparency now working, and a pinned preview in settings.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">Clipboard</string>
+    <string name="kb_clip_select">Select</string>
+    <string name="kb_clip_cancel">Cancel</string>
+    <string name="kb_clip_delete_n">Delete (%d)</string>
+    <string name="kb_clip_clear_all">Clear all</string>
+    <string name="kb_clip_confirm">Confirm?</string>
+    <string name="kb_clip_empty">Nothing copied yet. Copy a text, code or photo and it shows up here.</string>
+    <string name="kb_clip_off">History is off. Turn it on in Keyboard › Clipboard.</string>
+    <string name="kb_clip_pin">Pin</string>
+    <string name="kb_clip_unpin">Unpin</string>
+    <string name="kb_clip_image_copied">Photo copied. This field doesn’t accept images: paste it wherever you like.</string>
+    <string name="kb_clip_title">Clipboard</string>
+    <string name="kb_clip_switch">Save what I copy</string>
+    <string name="kb_clip_switch_sub">Texts, codes and photos stay in the keyboard history.</string>
+    <string name="kb_clip_auto_title">Delete automatically after</string>
+    <string name="kb_clip_ttl_never">Never (keep forever)</string>
+    <string name="kb_clip_ttl_1h">1 hour</string>
+    <string name="kb_clip_ttl_24h">24 hours</string>
+    <string name="kb_clip_ttl_7d">7 days</string>
+    <string name="kb_clip_ttl_30d">30 days</string>
+    <string name="kb_clip_note">Pinned items are never deleted automatically. Everything stays on this device only. Copies marked as sensitive (like password manager entries) are not saved.</string>
+    <string name="kb_clip_count">%d items saved</string>
+    <string name="kb_clip_clear_everything">Delete everything (including pinned)</string>
+    <string name="kb_calc_title">Calculator</string>
+    <string name="kb_sci_switch">Scientific calculator</string>
+    <string name="kb_sci_sub">Adds sine, cosine, tangent, log, roots, powers and factorial to the calculator. Off by default.</string>
+    <string name="kb_calc_error">Invalid expression</string>
+    <string name="kb_layout_glass">Liquid Glass</string>
+    <string name="kb_layout_glass_sub">Liquid-glass keys in the style of Google’s keyboard.</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">The ModBoard keyboard look, with solid keys and your AI in the shortcuts.</string>
+    <string name="kb_layout_use">Use this layout</string>
+    <string name="news_all_24">Keyboard: clipboard with texts and photos (pin, optional auto-clean, delete one by one or all), optional scientific calculator, ModBoard layout, Liquid Glass name and a new animation when reordering shortcuts.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">Type here: this is the real keyboard, it changes as you adjust.</string>
+    <string name="kb_dict_ok">Dictionary active: %s words.</string>
+    <string name="kb_dict_none">Dictionary not loaded yet: open the keyboard in a text field.</string>
+    <string name="news_all_25">Keyboard: auto-correction with accents (voce→você, nao→não), suggestions, scientific calculator switched on from the calculator itself, ModBoard layout (Gboard style), and size and appearance settings with the real keyboard below, updating live.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">Scientific: on</string>
+    <string name="kb_sci_off">Scientific: off</string>
+    <string name="kb_tools_edit">Customize</string>
+    <string name="kb_tools_done">Done</string>
+    <string name="kb_tools_hint">Tap to show/hide and use the arrows to change the order.</string>
+    <string name="kb_tools_move_left">Move left</string>
+    <string name="kb_tools_move_right">Move right</string>
+    <string name="kb_tools_hide">Hide</string>
+    <string name="kb_tools_show">Show</string>
+    <string name="news_all_26">Keyboard: keys in the same position and size as Gboard (no dead touch zones), better correction using neighbouring keys, suggestions when tapping a misspelled word, customizable tools menu and a Scientific button inside the calculator.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">Pin to bar</string>
+    <string name="kb_tools_unpin">Unpin from bar</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">Editing: %1$s</string>
+    <string name="kb_modboard_note">ModBoard has solid keys, no glass. Here you only adjust transparency (0 = opaque). Each layout keeps its own size and look.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">Copied photo</string>
+    <string name="news_all_27">Keyboard: Gboard-style suggestions (shown as you type, fixing typos and adding accents, like olá), a new bigger dictionary, a paste button for what you just copied, pin tools to the bar, a fixed size preview at the bottom, and ModBoard without glass (transparency only) with its own size and look.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">Layout, size and look</string>
+    <string name="kb_cat_look">Look</string>
+    <string name="kb_cat_typing">Typing</string>
+    <string name="kb_cat_tools">Tools and bar</string>
+    <string name="news_all_28">Keyboard: settings in categories (each opens its own screen), layout carousel with a neon glow on the selected one, long-press a letter for á then ã, a pinned calculator returns straight to the keyboard, the mic fixes your text with AI if you use it, dragging shortcuts skips past several at once, and stronger suggestions.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">Keyboard: Layout, Size and Look in separate menus, keyboard screens with the settings animation, long-press numbers no longer cut off, smoother key presses and é always first.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku (optional)</string>
+    <string name="perm_shizuku_install">Optional: with Shizuku, all the permissions below are turned on at once. Tap Install.</string>
+    <string name="perm_shizuku_start">Shizuku is installed but not running. Open it and start the service.</string>
+    <string name="perm_shizuku_auth">Authorize TecladoIA in Shizuku. After that everything is turned on automatically.</string>
+    <string name="perm_shizuku_ready">Ready: tap Turn on all to enable every permission at once.</string>
+    <string name="perm_shizuku_done">All permissions were turned on at once (microphone, notifications, battery, accessibility and keyboard).</string>
+    <string name="perm_shizuku_act_install">Install</string>
+    <string name="perm_shizuku_act_auth">Authorize</string>
+    <string name="perm_shizuku_act_all">Turn on all</string>
+    <string name="news_all_30">Permissions: optional Shizuku at the top of the list, turning on microphone, notifications, battery, accessibility and the keyboard at once.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">Fixing the text with AI…</string>
+    <string name="kb_tool_adjust">Adjust</string>
+    <string name="kb_tool_size">Size</string>
+    <string name="kb_tool_look">Appearance</string>
+    <string name="kb_tool_buttons">Buttons</string>
+    <string name="kb_adj_key_height">Key height</string>
+    <string name="kb_adj_side">Side margin</string>
+    <string name="kb_adj_bottom">Bottom margin</string>
+    <string name="kb_adj_row_gap">Row spacing</string>
+    <string name="kb_adj_key_gap">Key spacing</string>
+    <string name="kb_adj_font">Letter size</string>
+    <string name="kb_adj_transparency">Transparency</string>
+    <string name="kb_adj_refraction">Glass shine</string>
+    <string name="kb_adj_number_row">Number row</string>
+    <string name="kb_adj_on">On</string>
+    <string name="kb_adj_off">Off</string>
+    <string name="kb_adj_reset">Reset</string>
+    <string name="kb_adj_done">Done</string>
+    <string name="kb_btn_create">Create button</string>
+    <string name="kb_btn_none">No buttons yet. Create your Pix key, email or ready-made text: tap the button to insert it, or type the shortcut (e.g. ?pix) and press space.</string>
+    <string name="kb_btn_name">Name</string>
+    <string name="kb_btn_shortcut">Shortcut</string>
+    <string name="kb_btn_text">Text</string>
+    <string name="kb_btn_name_hint">Button name (e.g. Pix)</string>
+    <string name="kb_btn_shortcut_hint">Shortcut (e.g. ?pix)</string>
+    <string name="kb_btn_text_hint">Text to insert</string>
+    <string name="kb_btn_save">Save</string>
+    <string name="kb_btn_delete">Delete</string>
+    <string name="kb_btn_invalid">Fill in the button name and text.</string>
+    <string name="kb_btn_hold_edit">Hold a button to edit it</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">Keyboard: dictation with AI now comes out corrected (no repeated word); holding E, I, O, U and A gives the acute accent first; holding the period opens the Gboard symbols; holding Enter and the Adjust/Size/Appearance tools change the keyboard in place; new ready-made text buttons (Pix, email...) with a ?name shortcut.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">Light and airy, and you pick the color of everything: background, keys, letters, Enter and buttons.</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">Liquid glass with a flowing RGB frame and colored light under every key.</string>
+    <string name="kb_solid_note">This layout has solid keys, no glass. Here you only adjust transparency (0 = opaque). Each layout keeps its own size and appearance.</string>
+    <string name="news_all_32">Two new layouts: Gboard Light (airy light look) and RGB (flowing colored frame and light under every key). Holding Enter now resizes by dragging the edges, like Gboard.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">Change appearance</string>
+    <string name="kb_cb_colors_title">ColorBoard colors</string>
+    <string name="kb_cb_bg">Keyboard background</string>
+    <string name="kb_cb_key">Letter keys</string>
+    <string name="kb_cb_special">Special keys (shift, delete…)</string>
+    <string name="kb_cb_enter">Enter key</string>
+    <string name="kb_cb_text">Letters and icons</string>
+    <string name="kb_cb_chip">Top bar buttons</string>
+    <string name="kb_cb_accent">Highlight (selected)</string>
+    <string name="kb_cb_reset">Restore colors</string>
+    <string name="kb_cb_hue">Hue</string>
+    <string name="kb_cb_sat">Saturation</string>
+    <string name="kb_cb_bri">Brightness</string>
+    <string name="news_all_33">Microphone with AI now writes as you speak and corrects at each pause. The RGB layout is now liquid glass (easier to read). Gboard Light became ColorBoard: pick the color of everything in Appearance. Adjusting with Enter is now precise, no jumping.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">Show characters on keys</string>
+    <string name="kb_show_hints_sub">Shows in the key corner the first character you get when holding it (e.g. á, ã, ! @ #).</string>
+    <string name="news_all_34">The keyboard remembers your scroll position in every menu when you go back. Holding numbers gives computer-keyboard symbols (1!, 2@, 3#…). In Accents, a new switch shows characters on the keys.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">Word suggestions now work in any app (Instagram, YouTube and others that blocked them). Holding o now shows the acute ó first.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">Scan for viruses</string>
+    <string name="kb_virus_title">Virus scanner</string>
+    <string name="kb_virus_desc">Checks links and files with VirusTotal, right from the keyboard (Tools → Scan for viruses). You need a VirusTotal account. The account and the API key are free.</string>
+    <string name="kb_virus_steps">1) Create a free VirusTotal account. 2) Open your profile and copy the API key. 3) Paste it below.</string>
+    <string name="kb_virus_site_signup">Create free account</string>
+    <string name="kb_virus_site_key">Get my API key</string>
+    <string name="kb_virus_key_label">VirusTotal API key</string>
+    <string name="kb_virus_save">Save key</string>
+    <string name="kb_virus_remove">Remove key</string>
+    <string name="kb_virus_saved">Key saved:</string>
+    <string name="kb_virus_need_key">To scan links and files you need a VirusTotal API key. It\'s free, but you need an account. Tap Set up API.</string>
+    <string name="kb_virus_config">Set up API</string>
+    <string name="kb_virus_get_key">Get free key</string>
+    <string name="kb_virus_paste">Paste link</string>
+    <string name="kb_virus_type">Type link</string>
+    <string name="kb_virus_file">Pick file</string>
+    <string name="kb_virus_scan">Scan link</string>
+    <string name="kb_virus_type_hint">Type the link and press Enter</string>
+    <string name="kb_virus_idle">Paste or type a link, or pick a file to scan.</string>
+    <string name="kb_virus_working">Scanning… %1$d%%. This can take up to 1 minute.</string>
+    <string name="kb_virus_clean">Safe: none of the %1$d antivirus engines found a problem.</string>
+    <string name="kb_virus_warn">Careful: %1$d of %2$d antivirus engines flagged it as suspicious.</string>
+    <string name="kb_virus_bad">DANGER: %1$d of %2$d antivirus engines detected a threat. Don\'t open it!</string>
+    <string name="kb_virus_report">View full report</string>
+    <string name="kb_virus_err_key">VirusTotal rejected the key. Check the API key in the app.</string>
+    <string name="kb_virus_err_limit">Free limit reached (4 per minute, 500 per day). Try again shortly.</string>
+    <string name="kb_virus_err_big">File is over 650 MB: VirusTotal doesn\'t accept it.</string>
+    <string name="kb_virus_err_net">No connection, or VirusTotal didn\'t respond.</string>
+    <string name="kb_virus_err_other">Couldn\'t scan right now. Try again.</string>
+    <string name="news_all_36">New in Tools: Scan for viruses. Check links and files with VirusTotal right from the keyboard (add your free API key in Keyboard → Virus scanner). Holding O now shows ó first, with ô beside it.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">Test key</string>
+    <string name="kb_virus_test_running">Testing…</string>
+    <string name="kb_virus_test_ok">Working! The key is valid.</string>
+    <string name="kb_virus_test_bad">VirusTotal rejected this key. Check that you copied all of it.</string>
+    <string name="kb_virus_test_net">Couldn\'t reach VirusTotal. Check your internet.</string>
+    <string name="kb_virus_test_other">Unexpected VirusTotal response. Try again (it may be the free limit).</string>
+    <string name="kb_virus_undetected">Nothing detected</string>
+    <string name="kb_virus_noanswer">No response</string>
+    <string name="kb_tools_pin_hint">Tip: hold a tool to pin it to the keyboard bar.</string>
+    <string name="news_all_37">Scan for viruses now shows the full list of antivirus engines (flagged ones in red) right in the keyboard, the app has a Test key button, and pasting a link scans it instantly. In Tools, a tip says holding a tool pins it to the bar.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">Clear all</string>
+    <string name="news_all_38">Scan for viruses: progress bar while scanning, an ✕ button to clear the link and start another scan, and the panel now returns correctly after picking a file. While typing, a button clears everything at once.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">Uploading the file to VirusTotal… %1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotal is still analyzing. The file was already sent: pick it again in 1 minute to see the result.</string>
+    <string name="news_all_39">Scan for viruses now accepts large files (APK, APKM, ZIP, RAR, EXE, PDF, Word, Excel, MP3… up to 650 MB), shows the file name, the stage (uploading/analyzing) and the reason if something fails.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">Fixed: picking a file in Scan for viruses now actually starts the scan (before, the picker closed without passing the file on).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">Offer new screenshots to paste</string>
+    <string name="kb_shot_offer_sub">When you take a screenshot it shows in the keyboard bar with a thumbnail to paste. Needs permission to see photos.</string>
+    <string name="kb_tool_keycfg">Customize key</string>
+    <string name="kb_keycfg_emoji">Emoji key</string>
+    <string name="kb_keycfg_period">Period key</string>
+    <string name="kb_keycfg_swap">Swap places</string>
+    <string name="kb_keycfg_reset">Default</string>
+    <string name="kb_keycfg_switch_ime">Switch keyboard</string>
+    <string name="news_all_41">Transparency is off on every layout. On the keyboard, hold the emoji key to pick any shortcut (VirusTotal, screenshot, clock, your own buttons) and swap it with the period key. Backup now saves everything, API keys included. New screenshots show in the bar to paste. Back button while typing a link, and the VirusTotal key is checked right away.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">Tap one of the two highlighted keys next to the space bar to choose its shortcut.</string>
+    <string name="kb_keycfg_left">Left key (next to the comma)</string>
+    <string name="kb_keycfg_right">Right key (next to enter)</string>
+    <string name="news_all_42">Customize key is simpler: the keyboard shows with only the two keys next to the space bar active, tap one to pick its shortcut. Cutting or copying text, links and screenshots now shows in the bar to paste, and cutting no longer leaves a stale suggestion. Enabling the keyboard returns to the right screen.</string>
 </resources>

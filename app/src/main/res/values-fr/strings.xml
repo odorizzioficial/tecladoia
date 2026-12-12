@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">Autorisations de l\'app</string>
     <string name="settings_permissions_row_sub">Accessibilité, micro et batterie</string>
     <string name="settings_backup_section">Sauvegarde</string>
-    <string name="settings_backup_row">Sauvegarde des fonctions</string>
-    <string name="settings_backup_row_sub">Enregistrez ou restaurez vos fonctions personnalisées</string>
+    <string name="settings_backup_row">Sauvegarde complète</string>
+    <string name="settings_backup_row_sub">Enregistre tous les réglages, clés API et vos fonctions (prompts)</string>
     <string name="settings_about_section">À propos</string>
     <string name="settings_about_row">À propos de l\'app</string>
     <string name="settings_about_row_sub">Résumé, autorisations, confidentialité et blocages Android</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">Sauvegarde</string>
     <string name="backup_export_title">Enregistrer la sauvegarde</string>
-    <string name="backup_export_sub">%1$d fonctions enregistrées dans l\'app. Exportez un fichier vers le dossier Téléchargements de l\'appareil.</string>
+    <string name="backup_export_sub">Enregistre TOUT : tous les réglages de l\'app et du clavier, les clés API et vos %1$d fonctions (prompts). Attention : le fichier contient vos clés, gardez-le en lieu sûr.</string>
     <string name="backup_export_button">Enregistrer dans Téléchargements</string>
     <string name="backup_import_title">Restaurer une sauvegarde</string>
-    <string name="backup_import_sub">Choisissez un fichier de sauvegarde enregistré précédemment. Les fonctions actuelles seront remplacées.</string>
+    <string name="backup_import_sub">Choisissez une sauvegarde enregistrée avant. Les réglages, clés et fonctions actuels seront remplacés par ceux du fichier.</string>
     <string name="backup_import_button">Choisir un fichier</string>
     <string name="backup_import_confirm_title">Restaurer la sauvegarde ?</string>
-    <string name="backup_import_confirm_message">Les fonctions actuelles seront remplacées par celles du fichier choisi. Cette action est irréversible.</string>
+    <string name="backup_import_confirm_message">Tout (réglages, clés API et fonctions) sera remplacé par le contenu du fichier. Action irréversible.</string>
     <string name="backup_import_confirm_button">Restaurer</string>
-    <string name="backup_export_success">Sauvegarde enregistrée dans Téléchargements/%1$s (%2$d fonctions).</string>
+    <string name="backup_export_success">Sauvegarde complète enregistrée dans Downloads/%1$s (réglages, clés et %2$d fonctions).</string>
     <string name="backup_export_error">Impossible d\'enregistrer la sauvegarde. Réessayez.</string>
-    <string name="backup_import_success">%1$d fonctions restaurées avec succès.</string>
+    <string name="backup_import_success">Sauvegarde restaurée : réglages, clés et %1$d fonctions. Fermez et rouvrez l\'app pour tout appliquer.</string>
     <string name="backup_import_error">Impossible de lire ce fichier de sauvegarde.</string>
 
     <string name="appearance_animation">Animations</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">Confirmez dans la fenêtre d\'Android, si elle apparaît, et patientez. L\'app va se fermer et se rouvrir toute seule.</string>
     <string name="update_install_retry">Réessayer</string>
     <string name="news_all_18">Mise à jour dans l\'app avec un écran d\'attente pendant l\'installation, sans proposer de réinstaller pendant qu\'elle se déroule.</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">Clavier</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">Clavier</string>
+    <string name="kb_intro">Un clavier en verre liquide avec l’IA et les outils intégrés, sans barre flottante.</string>
+    <string name="kb_step_enable">1. Activer le clavier</string>
+    <string name="kb_step_enable_sub">Ouvre les réglages Android : activez TecladoIA dans la liste.</string>
+    <string name="kb_step_select">2. Utiliser comme clavier</string>
+    <string name="kb_step_select_sub">Choisissez TecladoIA dans la liste qui s’ouvre.</string>
+    <string name="kb_choose">Choisir</string>
+    <string name="kb_test_field">Touchez ici pour essayer le clavier</string>
+    <string name="kb_layouts_title">Disposition</string>
+    <string name="kb_layout_pixel">Verre Liquide</string>
+    <string name="kb_layout_pixel_sub">Touches proches du clavier Google, en verre.</string>
+    <string name="kb_layout_soon">Plus de dispositions bientôt</string>
+    <string name="kb_layout_soon_sub">Vous pourrez choisir ici.</string>
+    <string name="kb_accents_title">Accents</string>
+    <string name="kb_accents_auto">Automatique</string>
+    <string name="kb_accents_auto_sub">Suit les langues de l’appareil. Ç, ã, õ et ~ restent accessibles sans activer les accents de toutes les langues.</string>
+    <string name="kb_accents_order">Ordre des accents</string>
+    <string name="kb_accents_order_sub">La langue du haut apparaît en premier quand on maintient une lettre. N’activez que celles que vous utilisez.</string>
+    <string name="kb_accents_order_auto">Désactivez l’automatique pour choisir les langues et leur ordre.</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Touche Ç automatique</string>
+    <string name="kb_cedilla_auto_sub">Affiche Ç à côté de L quand le portugais fait partie des langues.</string>
+    <string name="kb_cedilla_key">Afficher la touche Ç</string>
+    <string name="kb_cedilla_key_sub">Une touche dédiée à côté de L.</string>
+    <string name="kb_tilde_note">Le ~ est toujours dans ?123 puis =\\&lt; , avec n’importe quelle langue ou disposition.</string>
+    <string name="kb_inside_title">Dans le clavier</string>
+    <string name="kb_ai_bar">Barre IA dans le clavier</string>
+    <string name="kb_ai_bar_sub">Corriger, améliorer, traduire et vos fonctions, juste au-dessus des touches.</string>
+    <string name="kb_tools">Outils</string>
+    <string name="kb_tools_toggle_sub">Calculatrice, capture d’écran, horloge mondiale, minuteur, calendrier et rappels.</string>
+    <string name="kb_look_title">Apparence</string>
+    <string name="kb_refraction">Réfraction du verre</string>
+    <string name="kb_transparency">Transparence</string>
+    <string name="kb_key_height">Hauteur des touches</string>
+    <string name="kb_number_row">Rangée de chiffres</string>
+    <string name="kb_number_row_sub">Sans elle, les chiffres sont en appui long sur les lettres du haut.</string>
+    <string name="kb_haptics">Vibration à la frappe</string>
+    <string name="kb_haptics_sub">Un léger retour à chaque touche.</string>
+    <string name="kb_glass_note">La lentille liquide complète demande Android 13 ou plus ; avant, le verre est dépoli. Le flou de l’appli en arrière-plan demande Android 12 ou plus.</string>
+    <string name="kb_tool_calculator">Calculatrice</string>
+    <string name="kb_tool_screenshot">Capture d’écran</string>
+    <string name="kb_tool_world_clock">Horloge mondiale</string>
+    <string name="kb_tool_timer">Minuteur</string>
+    <string name="kb_tool_calendar">Calendrier</string>
+    <string name="kb_insert">Insérer</string>
+    <string name="kb_clock_tab_clocks">Horloges</string>
+    <string name="kb_clock_tab_alarms">Alarmes</string>
+    <string name="kb_clock_add">Ajouter une ville</string>
+    <string name="kb_alarm_set">Régler</string>
+    <string name="kb_alarm_none">Aucune alarme pour l’instant.</string>
+    <string name="kb_alarm_title">Alarme</string>
+    <string name="kb_alarm_ring">Votre alarme sonne.</string>
+    <string name="kb_timer_start">Démarrer</string>
+    <string name="kb_timer_cancel">Annuler</string>
+    <string name="kb_timer_notif_title">Temps écoulé</string>
+    <string name="kb_timer_notif_text">Le minuteur est terminé.</string>
+    <string name="kb_notif_channel">Alarmes et minuteur</string>
+    <string name="kb_screenshot_no_service">Pour capturer l’écran, activez le service d’accessibilité de TecladoIA dans les Réglages.</string>
+    <string name="kb_ai_no_text">Saisissez ou sélectionnez d’abord un texte.</string>
+    <string name="news_all_19">Nouveau menu Clavier : un clavier en verre liquide (style clavier Google) avec la barre IA et les outils intégrés.</string>
+    <string name="news_all_20">Outils dans le clavier : calculatrice, capture d’écran, horloge mondiale avec alarme, minuteur et calendrier mensuel. Accents automatiques (Ç, ã, õ et ~ sans activer toutes les langues) et ordre des accents au choix.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">Réglages du clavier</string>
+    <string name="kb_preview">Aperçu</string>
+    <string name="kb_layout_swipe">Faites glisser sur le côté pour voir les dispositions.</string>
+    <string name="kb_layout_inuse">Utilisé</string>
+    <string name="kb_size_title">Taille du clavier</string>
+    <string name="kb_size_note">Le réglage par défaut reprend la hauteur et l’espacement de Gboard. Ajustez à votre goût et regardez l’aperçu.</string>
+    <string name="kb_row_gap">Espace entre les rangées</string>
+    <string name="kb_key_gap">Espace entre les touches</string>
+    <string name="kb_side_margin">Marge latérale</string>
+    <string name="kb_bottom_margin">Marge du bas</string>
+    <string name="kb_font_size">Taille des lettres</string>
+    <string name="kb_size_reset">Revenir à la taille de Gboard</string>
+    <string name="kb_typing_title">Saisie</string>
+    <string name="kb_suggestions">Suggestions de mots</string>
+    <string name="kb_suggestions_sub">Affiche des mots au-dessus des touches pendant la saisie.</string>
+    <string name="kb_autocorrect">Correction automatique</string>
+    <string name="kb_autocorrect_sub">Corrige le mot, accents compris, après une espace ou une ponctuation. Effacer juste après annule.</string>
+    <string name="kb_longpress">Maintenir une touche affiche des caractères</string>
+    <string name="kb_longpress_sub">Accents, chiffres et symboles apparaissent en maintenant la lettre.</string>
+    <string name="kb_longpress_time">Durée d’appui</string>
+    <string name="kb_typing_note">Les suggestions et la correction utilisent le dictionnaire de l’application, dans les langues choisies dans Accents (fonctionne hors ligne). Désactivées pour mots de passe, e-mails, adresses et apps bancaires.</string>
+    <string name="kb_gestures_title">Mode gestes</string>
+    <string name="kb_gestures_switch">Activer le mode gestes</string>
+    <string name="kb_gestures_sub">Saisissez en faisant glisser le doigt sur les lettres, glissez sur la barre d’espace pour déplacer le curseur et sur effacer pour supprimer mot par mot.</string>
+    <string name="kb_gestures_note">Activé par défaut. La saisie par glissement utilise le dictionnaire des langues choisies dans Accents.</string>
+    <string name="kb_strip_title">Barre du haut</string>
+    <string name="kb_strip_hint">Sur le clavier, maintenez un élément et glissez pour réordonner. Dans le menu des outils, maintenez un outil pour l’ajouter à la barre. Vous pouvez aussi l’organiser ici.</string>
+    <string name="kb_strip_add">Ajouter à la barre</string>
+    <string name="kb_strip_reset">Rétablir par défaut</string>
+    <string name="kb_strip_added">Ajouté à la barre du haut.</string>
+    <string name="kb_strip_removed">Retiré de la barre du haut.</string>
+    <string name="kb_timer_sound_title">Son du minuteur</string>
+    <string name="kb_timer_sound_pick">Choisir un son du téléphone</string>
+    <string name="kb_timer_sound_default">Son d’alarme par défaut</string>
+    <string name="kb_timer_sound_note">Les interrupteurs son et vibration sont dans le minuteur et désactivés par défaut.</string>
+    <string name="kb_timer_sound">Son</string>
+    <string name="kb_timer_vibration">Vibration</string>
+    <string name="kb_tool_reminders">Rappels</string>
+    <string name="kb_reminder_new">Nouveau rappel</string>
+    <string name="kb_reminder_none">Aucun rappel pour l’instant.</string>
+    <string name="kb_reminder_note_hint">Écrivez la note…</string>
+    <string name="kb_reminder_day">Jour</string>
+    <string name="kb_reminder_month">Mois</string>
+    <string name="kb_reminder_year">Année</string>
+    <string name="kb_reminder_hour">Heure</string>
+    <string name="kb_reminder_minute">Min</string>
+    <string name="kb_reminder_save">Enregistrer le rappel</string>
+    <string name="kb_reminder_invalid">Écrivez la note et choisissez une date future.</string>
+    <string name="kb_reminder_notif_title">Rappel</string>
+    <string name="kb_clock_search">Chercher un pays ou une ville…</string>
+    <string name="kb_emoji_title">Émojis</string>
+    <string name="kb_emoji_no_recent">Les émojis utilisés apparaîtront ici.</string>
+    <string name="news_all_21">Clavier : taille identique à Gboard (réglable, avec aperçu), mode gestes, suggestions et correction automatique avec accents, émojis, barre du haut réorganisable par glisser-déposer et carrousel de dispositions.</string>
+    <string name="news_all_22">Outils : rappels avec date et heure, horloge mondiale avec n’importe quel pays et ville, et minuteur avec un son du téléphone et vibration (interrupteurs désactivés par défaut).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">Microphone</string>
+    <string name="kb_voice_stop">Arrêter la dictée</string>
+    <string name="kb_listening">À l’écoute…</string>
+    <string name="kb_voice_unavailable">La dictée vocale n’est pas disponible sur cet appareil.</string>
+    <string name="kb_voice_granted">Micro autorisé. Touchez de nouveau le micro.</string>
+    <string name="kb_glide_none">Mot non reconnu. Réessayez.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">Clavier : saisie par glissement, suggestions et correction automatique avec dictionnaire intégré (hors ligne), micro, effacement bien plus rapide, réfraction et transparence du verre fonctionnelles et aperçu fixe dans les réglages.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">Presse-papiers</string>
+    <string name="kb_clip_select">Sélectionner</string>
+    <string name="kb_clip_cancel">Annuler</string>
+    <string name="kb_clip_delete_n">Supprimer (%d)</string>
+    <string name="kb_clip_clear_all">Tout effacer</string>
+    <string name="kb_clip_confirm">Confirmer ?</string>
+    <string name="kb_clip_empty">Rien de copié pour l’instant. Copiez un texte, un code ou une photo et il apparaîtra ici.</string>
+    <string name="kb_clip_off">L’historique est désactivé. Activez-le dans Clavier › Presse-papiers.</string>
+    <string name="kb_clip_pin">Épingler</string>
+    <string name="kb_clip_unpin">Désépingler</string>
+    <string name="kb_clip_image_copied">Photo copiée. Ce champ n’accepte pas les images : collez-la où vous voulez.</string>
+    <string name="kb_clip_title">Presse-papiers</string>
+    <string name="kb_clip_switch">Enregistrer ce que je copie</string>
+    <string name="kb_clip_switch_sub">Textes, codes et photos restent dans l’historique du clavier.</string>
+    <string name="kb_clip_auto_title">Effacer automatiquement après</string>
+    <string name="kb_clip_ttl_never">Jamais (garder toujours)</string>
+    <string name="kb_clip_ttl_1h">1 heure</string>
+    <string name="kb_clip_ttl_24h">24 heures</string>
+    <string name="kb_clip_ttl_7d">7 jours</string>
+    <string name="kb_clip_ttl_30d">30 jours</string>
+    <string name="kb_clip_note">Les éléments épinglés ne sont jamais effacés automatiquement. Tout reste uniquement sur cet appareil. Les copies marquées comme sensibles (gestionnaires de mots de passe) ne sont pas enregistrées.</string>
+    <string name="kb_clip_count">%d éléments enregistrés</string>
+    <string name="kb_clip_clear_everything">Tout supprimer (épinglés inclus)</string>
+    <string name="kb_calc_title">Calculatrice</string>
+    <string name="kb_sci_switch">Calculatrice scientifique</string>
+    <string name="kb_sci_sub">Ajoute sinus, cosinus, tangente, log, racine, puissance et factorielle à la calculatrice. Désactivée par défaut.</string>
+    <string name="kb_calc_error">Calcul invalide</string>
+    <string name="kb_layout_glass">Verre Liquide</string>
+    <string name="kb_layout_glass_sub">Touches en verre liquide, dans le style du clavier Google.</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">L’aspect du clavier ModBoard, avec des touches pleines et votre IA dans les raccourcis.</string>
+    <string name="kb_layout_use">Utiliser cette disposition</string>
+    <string name="news_all_24">Clavier : presse-papiers avec textes et photos (épingler, nettoyage automatique facultatif, suppression une à une ou totale), calculatrice scientifique facultative, disposition ModBoard, nom Verre Liquide et nouvelle animation pour réordonner les raccourcis.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">Écrivez ici : c’est le vrai clavier, il change pendant vos réglages.</string>
+    <string name="kb_dict_ok">Dictionnaire actif : %s mots.</string>
+    <string name="kb_dict_none">Dictionnaire pas encore chargé : ouvrez le clavier dans un champ de texte.</string>
+    <string name="news_all_25">Clavier : correction automatique avec accents (voce→você, nao→não), suggestions, calculatrice scientifique activable depuis la calculatrice, disposition ModBoard (style Gboard) et réglages de taille et d’apparence avec le vrai clavier en dessous, en direct.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">Scientifique : activée</string>
+    <string name="kb_sci_off">Scientifique : désactivée</string>
+    <string name="kb_tools_edit">Personnaliser</string>
+    <string name="kb_tools_done">Terminé</string>
+    <string name="kb_tools_hint">Touchez pour afficher/masquer et utilisez les flèches pour changer l’ordre.</string>
+    <string name="kb_tools_move_left">Déplacer à gauche</string>
+    <string name="kb_tools_move_right">Déplacer à droite</string>
+    <string name="kb_tools_hide">Masquer</string>
+    <string name="kb_tools_show">Afficher</string>
+    <string name="news_all_26">Clavier : touches à la même position et taille que Gboard (sans zones mortes), meilleure correction grâce aux touches voisines, suggestions en touchant un mot mal écrit, menu d’outils personnalisable et bouton Scientifique dans la calculatrice.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">Épingler à la barre</string>
+    <string name="kb_tools_unpin">Retirer de la barre</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">Modification : %1$s</string>
+    <string name="kb_modboard_note">ModBoard a des touches pleines, sans verre. Ici, vous réglez seulement la transparence (0 = opaque). Chaque disposition garde sa taille et son apparence.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">Photo copiée</string>
+    <string name="news_all_27">Clavier : suggestions façon Gboard (pendant la frappe, corrigent les fautes et ajoutent les accents), nouveau dictionnaire plus grand, bouton pour coller ce que vous venez de copier, outils épinglables dans la barre, aperçu de taille fixe en bas et ModBoard sans verre (transparence seulement) avec sa propre taille et apparence.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">Disposition, taille et apparence</string>
+    <string name="kb_cat_look">Apparence</string>
+    <string name="kb_cat_typing">Saisie</string>
+    <string name="kb_cat_tools">Outils et barre</string>
+    <string name="news_all_28">Clavier : réglages par catégories (chacune s\'ouvre sur son écran), carrousel de dispositions avec halo néon sur celle choisie, appui long sur une lettre pour á puis ã, la calculatrice épinglée revient au clavier, le micro corrige avec l\'IA si vous l\'utilisez, le glissement des raccourcis saute plusieurs éléments et suggestions renforcées.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">Clavier : Disposition, Taille et Apparence dans des menus séparés, écrans du clavier avec l\'animation des réglages, chiffres non coupés à l\'appui long, touches plus douces et é toujours en premier.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku (facultatif)</string>
+    <string name="perm_shizuku_install">Facultatif : avec Shizuku, toutes les autorisations ci-dessous s\'activent d\'un coup. Touchez Installer.</string>
+    <string name="perm_shizuku_start">Shizuku est installé mais arrêté. Ouvrez-le et démarrez le service.</string>
+    <string name="perm_shizuku_auth">Autorisez TecladoIA dans Shizuku. Ensuite tout s\'active tout seul.</string>
+    <string name="perm_shizuku_ready">Prêt : touchez Tout activer pour activer toutes les autorisations d\'un coup.</string>
+    <string name="perm_shizuku_done">Toutes les autorisations ont été activées d\'un coup (micro, notifications, batterie, accessibilité et clavier).</string>
+    <string name="perm_shizuku_act_install">Installer</string>
+    <string name="perm_shizuku_act_auth">Autoriser</string>
+    <string name="perm_shizuku_act_all">Tout activer</string>
+    <string name="news_all_30">Autorisations : Shizuku facultatif en haut de la liste, qui active d\'un coup micro, notifications, batterie, accessibilité et clavier.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">Correction du texte par l\'IA…</string>
+    <string name="kb_tool_adjust">Ajuster</string>
+    <string name="kb_tool_size">Taille</string>
+    <string name="kb_tool_look">Apparence</string>
+    <string name="kb_tool_buttons">Boutons</string>
+    <string name="kb_adj_key_height">Hauteur des touches</string>
+    <string name="kb_adj_side">Marge latérale</string>
+    <string name="kb_adj_bottom">Marge inférieure</string>
+    <string name="kb_adj_row_gap">Espace entre rangées</string>
+    <string name="kb_adj_key_gap">Espace entre touches</string>
+    <string name="kb_adj_font">Taille des lettres</string>
+    <string name="kb_adj_transparency">Transparence</string>
+    <string name="kb_adj_refraction">Éclat du verre</string>
+    <string name="kb_adj_number_row">Rangée de chiffres</string>
+    <string name="kb_adj_on">Activée</string>
+    <string name="kb_adj_off">Désactivée</string>
+    <string name="kb_adj_reset">Réinitialiser</string>
+    <string name="kb_adj_done">Terminé</string>
+    <string name="kb_btn_create">Créer un bouton</string>
+    <string name="kb_btn_none">Aucun bouton. Créez votre Pix, e-mail ou texte prêt : touchez le bouton pour l\'insérer ou tapez le raccourci (ex. ?pix) puis espace.</string>
+    <string name="kb_btn_name">Nom</string>
+    <string name="kb_btn_shortcut">Raccourci</string>
+    <string name="kb_btn_text">Texte</string>
+    <string name="kb_btn_name_hint">Nom du bouton (ex. Pix)</string>
+    <string name="kb_btn_shortcut_hint">Raccourci (ex. ?pix)</string>
+    <string name="kb_btn_text_hint">Texte à insérer</string>
+    <string name="kb_btn_save">Enregistrer</string>
+    <string name="kb_btn_delete">Supprimer</string>
+    <string name="kb_btn_invalid">Renseignez le nom et le texte du bouton.</string>
+    <string name="kb_btn_hold_edit">Maintenez un bouton pour le modifier</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">Clavier : la dictée avec l\'IA sort corrigée (sans mot répété) ; maintenir E, I, O, U et A donne d\'abord l\'accent aigu ; maintenir le point ouvre les symboles de Gboard ; maintenir Entrée et les outils Ajuster/Taille/Apparence changent le clavier sur place ; nouveaux boutons de texte prêt (Pix, e-mail...) avec raccourci ?nom.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">Clair et aéré, et vous choisissez la couleur de tout : fond, touches, lettres, Entrée et boutons.</string>
+    <string name="kb_layout_rgb">RVB</string>
+    <string name="kb_layout_rgb_sub">Verre liquide avec cadre RVB qui défile et lumière colorée sous chaque touche.</string>
+    <string name="kb_solid_note">Cette disposition a des touches pleines, sans verre. Ici, vous ne réglez que la transparence (0 = opaque). Chaque disposition garde sa taille et son apparence.</string>
+    <string name="news_all_32">Deux nouvelles dispositions : Gboard clair (look clair et aéré) et RVB (cadre coloré qui défile et lumière sous chaque touche). Maintenir Entrée redimensionne en faisant glisser les bords, comme Gboard.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">Changer l\'apparence</string>
+    <string name="kb_cb_colors_title">Couleurs du ColorBoard</string>
+    <string name="kb_cb_bg">Fond du clavier</string>
+    <string name="kb_cb_key">Touches de lettres</string>
+    <string name="kb_cb_special">Touches spéciales (maj, effacer…)</string>
+    <string name="kb_cb_enter">Touche Entrée</string>
+    <string name="kb_cb_text">Lettres et icônes</string>
+    <string name="kb_cb_chip">Boutons de la barre du haut</string>
+    <string name="kb_cb_accent">Surbrillance (sélection)</string>
+    <string name="kb_cb_reset">Rétablir les couleurs</string>
+    <string name="kb_cb_hue">Teinte</string>
+    <string name="kb_cb_sat">Saturation</string>
+    <string name="kb_cb_bri">Luminosité</string>
+    <string name="news_all_33">Le micro avec IA écrit maintenant pendant que vous parlez et corrige à chaque pause. La disposition RVB passe au verre liquide (plus lisible). Gboard clair devient ColorBoard : choisissez la couleur de tout dans Apparence. Ajuster avec Entrée est précis, sans sauts.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">Afficher les caractères sur les touches</string>
+    <string name="kb_show_hints_sub">Affiche dans le coin de la touche le premier caractère obtenu en maintenant appuyé (ex. : á, ã, ! @ #).</string>
+    <string name="news_all_34">Le clavier se souvient de votre position de défilement dans chaque menu. Un appui long sur les chiffres donne les symboles du clavier d\'ordinateur (1!, 2@, 3#…). Dans Accents, nouveau bouton pour afficher les caractères sur les touches.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">Les suggestions de mots fonctionnent maintenant dans toutes les apps (Instagram, YouTube et d\'autres qui les bloquaient). Un appui long sur o donne d\'abord ó.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">Analyser les virus</string>
+    <string name="kb_virus_title">Analyseur de virus</string>
+    <string name="kb_virus_desc">Vérifie les liens et fichiers avec VirusTotal, directement depuis le clavier (Outils → Analyser les virus). Il faut un compte VirusTotal. Le compte et la clé (API) sont gratuits.</string>
+    <string name="kb_virus_steps">1) Créez un compte VirusTotal gratuit. 2) Ouvrez votre profil et copiez la clé API. 3) Collez-la ci-dessous.</string>
+    <string name="kb_virus_site_signup">Créer un compte gratuit</string>
+    <string name="kb_virus_site_key">Obtenir ma clé API</string>
+    <string name="kb_virus_key_label">Clé API VirusTotal</string>
+    <string name="kb_virus_save">Enregistrer la clé</string>
+    <string name="kb_virus_remove">Supprimer la clé</string>
+    <string name="kb_virus_saved">Clé enregistrée :</string>
+    <string name="kb_virus_need_key">Pour analyser liens et fichiers, il faut la clé API VirusTotal. Elle est gratuite, mais il faut un compte. Touchez Configurer l\'API.</string>
+    <string name="kb_virus_config">Configurer l\'API</string>
+    <string name="kb_virus_get_key">Obtenir une clé gratuite</string>
+    <string name="kb_virus_paste">Coller le lien</string>
+    <string name="kb_virus_type">Saisir le lien</string>
+    <string name="kb_virus_file">Choisir fichier</string>
+    <string name="kb_virus_scan">Analyser le lien</string>
+    <string name="kb_virus_type_hint">Saisissez le lien puis Entrée</string>
+    <string name="kb_virus_idle">Collez ou saisissez un lien, ou choisissez un fichier à analyser.</string>
+    <string name="kb_virus_working">Analyse en cours… %1$d%%. Jusqu\'à 1 minute.</string>
+    <string name="kb_virus_clean">Sûr : aucun des %1$d antivirus n\'a trouvé de problème.</string>
+    <string name="kb_virus_warn">Attention : %1$d antivirus sur %2$d le jugent suspect.</string>
+    <string name="kb_virus_bad">DANGER : %1$d antivirus sur %2$d détectent une menace. Ne l\'ouvrez pas !</string>
+    <string name="kb_virus_report">Voir le rapport complet</string>
+    <string name="kb_virus_err_key">VirusTotal a refusé la clé. Vérifiez la clé API dans l\'app.</string>
+    <string name="kb_virus_err_limit">Limite gratuite atteinte (4 par minute, 500 par jour). Réessayez dans un instant.</string>
+    <string name="kb_virus_err_big">Fichier de plus de 650 Mo : VirusTotal ne l\'accepte pas.</string>
+    <string name="kb_virus_err_net">Pas de connexion ou VirusTotal n\'a pas répondu.</string>
+    <string name="kb_virus_err_other">Analyse impossible pour l\'instant. Réessayez.</string>
+    <string name="news_all_36">Nouveau dans Outils : Analyser les virus. Vérifiez liens et fichiers avec VirusTotal depuis le clavier (ajoutez votre clé API gratuite dans Clavier → Analyseur de virus). Un appui long sur O donne ó d\'abord, puis ô.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">Tester la clé</string>
+    <string name="kb_virus_test_running">Test en cours…</string>
+    <string name="kb_virus_test_ok">Ça marche ! La clé est valide.</string>
+    <string name="kb_virus_test_bad">VirusTotal a refusé cette clé. Vérifiez qu\'elle est copiée en entier.</string>
+    <string name="kb_virus_test_net">Pas de connexion à VirusTotal. Vérifiez Internet.</string>
+    <string name="kb_virus_test_other">Réponse inattendue de VirusTotal. Réessayez (peut-être la limite gratuite).</string>
+    <string name="kb_virus_undetected">Rien détecté</string>
+    <string name="kb_virus_noanswer">Pas de réponse</string>
+    <string name="kb_tools_pin_hint">Astuce : maintenez un outil pour l\'épingler dans la barre du clavier.</string>
+    <string name="news_all_37">L\'analyse de virus affiche maintenant la liste de tous les antivirus (en rouge ceux qui détectent) dans le clavier, l\'app a un bouton Tester la clé et coller un lien lance l\'analyse. Dans Outils, une astuce indique qu\'un appui long épingle dans la barre.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">Tout effacer</string>
+    <string name="news_all_38">Analyse de virus : barre de progression pendant l\'analyse, bouton ✕ pour effacer le lien et recommencer, et le panneau revient correctement après le choix d\'un fichier. En saisie, un bouton efface tout d\'un coup.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">Envoi du fichier à VirusTotal… %1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotal analyse encore. Le fichier a déjà été envoyé : choisissez-le à nouveau dans 1 minute.</string>
+    <string name="news_all_39">L\'analyse de virus accepte maintenant les gros fichiers (APK, APKM, ZIP, RAR, EXE, PDF, Word, Excel, MP3… jusqu\'à 650 Mo), affiche le nom du fichier, l\'étape (envoi/analyse) et la raison en cas d\'échec.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">Corrigé : choisir un fichier dans Analyser les virus lance maintenant vraiment l\'analyse (avant, le sélecteur se fermait sans transmettre le fichier).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">Proposer les nouvelles captures à coller</string>
+    <string name="kb_shot_offer_sub">Quand vous faites une capture, elle apparaît dans la barre du clavier avec une miniature à coller. Nécessite l\'autorisation d\'accéder aux photos.</string>
+    <string name="kb_tool_keycfg">Personnaliser la touche</string>
+    <string name="kb_keycfg_emoji">Touche emoji</string>
+    <string name="kb_keycfg_period">Touche point</string>
+    <string name="kb_keycfg_swap">Échanger</string>
+    <string name="kb_keycfg_reset">Par défaut</string>
+    <string name="kb_keycfg_switch_ime">Changer de clavier</string>
+    <string name="news_all_41">Transparence désactivée sur toutes les dispositions. Sur le clavier, maintenez la touche emoji pour choisir un raccourci (VirusTotal, capture, horloge, vos boutons) et échangez-la avec le point. La sauvegarde enregistre tout, clés API comprises. Les nouvelles captures apparaissent dans la barre pour coller. Bouton retour pendant la saisie d\'un lien, et la clé VirusTotal est vérifiée aussitôt.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">Touchez l\'une des deux touches en surbrillance à côté de la barre d\'espace pour choisir son raccourci.</string>
+    <string name="kb_keycfg_left">Touche de gauche (à côté de la virgule)</string>
+    <string name="kb_keycfg_right">Touche de droite (à côté d\'entrée)</string>
+    <string name="news_all_42">Personnaliser la touche est plus simple : le clavier n\'active que les deux touches à côté de l\'espace, touchez-en une pour choisir son raccourci. Couper ou copier un texte, un lien ou une capture s\'affiche dans la barre pour coller, et couper ne laisse plus de suggestion périmée. Activer le clavier revient à l\'écran voulu.</string>
 </resources>

@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">앱 권한</string>
     <string name="settings_permissions_row_sub">접근성, 마이크, 배터리</string>
     <string name="settings_backup_section">백업</string>
-    <string name="settings_backup_row">기능 백업</string>
-    <string name="settings_backup_row_sub">만든 기능을 저장하거나 복원하세요</string>
+    <string name="settings_backup_row">전체 백업</string>
+    <string name="settings_backup_row_sub">모든 설정, API 키, 기능(프롬프트)을 저장</string>
     <string name="settings_about_section">정보</string>
     <string name="settings_about_row">앱 정보</string>
     <string name="settings_about_row_sub">요약, 권한, 개인정보, Android 차단</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">백업</string>
     <string name="backup_export_title">백업 저장</string>
-    <string name="backup_export_sub">앱에 %1$d개의 기능이 저장되어 있습니다. 기기의 다운로드 폴더로 파일을 내보냅니다.</string>
+    <string name="backup_export_sub">모든 것을 저장합니다: 앱과 키보드의 모든 설정, API 키, %1$d개의 기능(프롬프트). 주의: 파일에 키가 들어 있으니 잘 보관하세요.</string>
     <string name="backup_export_button">다운로드에 백업 저장</string>
     <string name="backup_import_title">백업 복원</string>
-    <string name="backup_import_sub">이전에 저장한 백업 파일을 선택하세요. 현재 기능은 교체됩니다.</string>
+    <string name="backup_import_sub">이전에 저장한 백업을 고르세요. 현재 설정, 키, 기능이 파일의 내용으로 바뀝니다.</string>
     <string name="backup_import_button">파일 선택</string>
     <string name="backup_import_confirm_title">백업을 복원할까요?</string>
-    <string name="backup_import_confirm_message">현재 기능이 선택한 파일의 기능으로 교체됩니다. 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="backup_import_confirm_message">모든 것(설정, API 키, 기능)이 파일 내용으로 바뀝니다. 되돌릴 수 없습니다.</string>
     <string name="backup_import_confirm_button">복원</string>
-    <string name="backup_export_success">다운로드/%1$s에 저장됨 (%2$d개 기능).</string>
+    <string name="backup_export_success">전체 백업을 Downloads/%1$s에 저장했습니다(설정, 키, 기능 %2$d개).</string>
     <string name="backup_export_error">백업을 저장하지 못했습니다. 다시 시도해 주세요.</string>
-    <string name="backup_import_success">%1$d개의 기능을 복원했습니다.</string>
+    <string name="backup_import_success">백업을 복원했습니다: 설정, 키, 기능 %1$d개. 앱을 닫았다 다시 열면 모두 적용됩니다.</string>
     <string name="backup_import_error">이 백업 파일을 읽을 수 없습니다.</string>
 
     <string name="appearance_animation">애니메이션</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">Android 창이 나타나면 확인하고 기다려 주세요. 앱이 닫혔다가 저절로 다시 열립니다.</string>
     <string name="update_install_retry">다시 시도</string>
     <string name="news_all_18">앱 안 업데이트에 설치 중 대기 화면을 추가했으며, 설치가 진행되는 동안에는 다시 설치하라는 선택지를 보여주지 않습니다.</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">키보드</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">키보드</string>
+    <string name="kb_intro">AI와 도구가 내장된 리퀴드 글래스 키보드입니다. 떠 있는 바가 필요 없습니다.</string>
+    <string name="kb_step_enable">1. 키보드 켜기</string>
+    <string name="kb_step_enable_sub">Android 설정이 열립니다. 목록에서 TecladoIA를 켜세요.</string>
+    <string name="kb_step_select">2. 키보드로 사용</string>
+    <string name="kb_step_select_sub">열리는 목록에서 TecladoIA를 선택하세요.</string>
+    <string name="kb_choose">선택</string>
+    <string name="kb_test_field">여기를 눌러 키보드를 사용해 보세요</string>
+    <string name="kb_layouts_title">레이아웃</string>
+    <string name="kb_layout_pixel">리퀴드 글래스</string>
+    <string name="kb_layout_pixel_sub">구글 키보드와 비슷한 키를 유리 질감으로 만들었습니다.</string>
+    <string name="kb_layout_soon">레이아웃이 곧 추가됩니다</string>
+    <string name="kb_layout_soon_sub">여기에서 선택할 수 있게 됩니다.</string>
+    <string name="kb_accents_title">악센트</string>
+    <string name="kb_accents_auto">자동</string>
+    <string name="kb_accents_auto_sub">기기 언어를 따릅니다. 모든 언어의 악센트를 켜지 않아도 Ç, ã, õ, ~를 쓸 수 있습니다.</string>
+    <string name="kb_accents_order">악센트 순서</string>
+    <string name="kb_accents_order_sub">글자를 길게 누르면 맨 위 언어가 먼저 나옵니다. 사용하는 언어만 켜세요.</string>
+    <string name="kb_accents_order_auto">자동을 끄면 언어와 순서를 고를 수 있습니다.</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Ç 키 자동 표시</string>
+    <string name="kb_cedilla_auto_sub">포르투갈어가 포함되면 L 옆에 Ç를 표시합니다.</string>
+    <string name="kb_cedilla_key">Ç 키 표시</string>
+    <string name="kb_cedilla_key_sub">L 옆에 전용 키를 둡니다.</string>
+    <string name="kb_tilde_note">어떤 언어나 레이아웃에서도 ~는 항상 ?123 다음 =\\&lt; 에 있습니다.</string>
+    <string name="kb_inside_title">키보드 내 기능</string>
+    <string name="kb_ai_bar">키보드 안의 AI 바</string>
+    <string name="kb_ai_bar_sub">고치기, 다듬기, 번역과 내 기능을 키 바로 위에서 사용합니다.</string>
+    <string name="kb_tools">도구</string>
+    <string name="kb_tools_toggle_sub">계산기, 화면 캡처, 세계 시계, 타이머, 달력, 알림.</string>
+    <string name="kb_look_title">모양</string>
+    <string name="kb_refraction">유리 굴절</string>
+    <string name="kb_transparency">투명도</string>
+    <string name="kb_key_height">키 높이</string>
+    <string name="kb_number_row">숫자 줄</string>
+    <string name="kb_number_row_sub">끄면 윗줄 글자를 길게 눌러 숫자를 입력합니다.</string>
+    <string name="kb_haptics">입력 진동</string>
+    <string name="kb_haptics_sub">키를 누를 때마다 가볍게 진동합니다.</string>
+    <string name="kb_glass_note">완전한 리퀴드 렌즈 효과는 Android 13 이상이 필요하며, 그 이전에는 불투명 유리로 표시됩니다. 뒤쪽 앱 흐림은 Android 12 이상입니다.</string>
+    <string name="kb_tool_calculator">계산기</string>
+    <string name="kb_tool_screenshot">화면 캡처</string>
+    <string name="kb_tool_world_clock">세계 시계</string>
+    <string name="kb_tool_timer">타이머</string>
+    <string name="kb_tool_calendar">달력</string>
+    <string name="kb_insert">삽입</string>
+    <string name="kb_clock_tab_clocks">시계</string>
+    <string name="kb_clock_tab_alarms">알람</string>
+    <string name="kb_clock_add">도시 추가</string>
+    <string name="kb_alarm_set">설정</string>
+    <string name="kb_alarm_none">아직 알람이 없습니다.</string>
+    <string name="kb_alarm_title">알람</string>
+    <string name="kb_alarm_ring">알람이 울리고 있습니다.</string>
+    <string name="kb_timer_start">시작</string>
+    <string name="kb_timer_cancel">취소</string>
+    <string name="kb_timer_notif_title">시간이 다 되었습니다</string>
+    <string name="kb_timer_notif_text">타이머가 끝났습니다.</string>
+    <string name="kb_notif_channel">알람 및 타이머</string>
+    <string name="kb_screenshot_no_service">화면을 캡처하려면 설정에서 TecladoIA 접근성 서비스를 켜세요.</string>
+    <string name="kb_ai_no_text">먼저 텍스트를 입력하거나 선택하세요.</string>
+    <string name="news_all_19">새로운 키보드 메뉴: AI 바와 도구가 내장된 리퀴드 글래스 키보드(구글 키보드 스타일).</string>
+    <string name="news_all_20">키보드 도구: 계산기, 화면 캡처, 알람이 있는 세계 시계, 타이머, 월간 달력. 자동 악센트(모든 언어를 켜지 않고도 Ç, ã, õ, ~ 사용)와 악센트 순서 설정.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">키보드 설정</string>
+    <string name="kb_preview">미리보기</string>
+    <string name="kb_layout_swipe">옆으로 밀어 레이아웃을 확인하세요.</string>
+    <string name="kb_layout_inuse">사용 중</string>
+    <string name="kb_size_title">키보드 크기</string>
+    <string name="kb_size_note">기본값은 Gboard의 높이와 간격을 그대로 따릅니다. 원하는 대로 조정하고 미리보기로 확인하세요.</string>
+    <string name="kb_row_gap">줄 간격</string>
+    <string name="kb_key_gap">키 간격</string>
+    <string name="kb_side_margin">좌우 여백</string>
+    <string name="kb_bottom_margin">하단 여백</string>
+    <string name="kb_font_size">글자 크기</string>
+    <string name="kb_size_reset">Gboard 크기로 되돌리기</string>
+    <string name="kb_typing_title">입력</string>
+    <string name="kb_suggestions">단어 추천</string>
+    <string name="kb_suggestions_sub">입력하는 동안 키 위에 단어를 표시합니다.</string>
+    <string name="kb_autocorrect">자동 수정</string>
+    <string name="kb_autocorrect_sub">띄어쓰기나 문장 부호를 입력하면 악센트까지 단어를 고칩니다. 바로 지우면 되돌립니다.</string>
+    <string name="kb_longpress">키를 길게 누르면 문자 표시</string>
+    <string name="kb_longpress_sub">글자를 길게 누르면 악센트, 숫자, 기호가 나타납니다.</string>
+    <string name="kb_longpress_time">길게 누르는 시간</string>
+    <string name="kb_typing_note">추천과 수정은 앱 자체 사전을 사용하며 언어는 ‘악센트’에서 고른 것입니다(오프라인 가능). 비밀번호, 이메일, 주소, 은행 앱에서는 꺼집니다.</string>
+    <string name="kb_gestures_title">제스처 모드</string>
+    <string name="kb_gestures_switch">제스처 모드 켜기</string>
+    <string name="kb_gestures_sub">글자 위를 쓸어 입력하고, 스페이스바를 밀면 커서가 이동하며, 지우기 키를 밀면 단어 단위로 지웁니다.</string>
+    <string name="kb_gestures_note">기본으로 켜져 있습니다. 쓸어 입력은 ‘악센트’에서 고른 언어의 사전을 사용합니다.</string>
+    <string name="kb_strip_title">상단 바</string>
+    <string name="kb_strip_hint">키보드에서 항목을 길게 누르고 끌어 순서를 바꾸고, 도구 메뉴에서 도구를 길게 누르면 바에 추가됩니다. 여기서도 정리할 수 있습니다.</string>
+    <string name="kb_strip_add">바에 추가</string>
+    <string name="kb_strip_reset">기본값 복원</string>
+    <string name="kb_strip_added">상단 바에 추가했습니다.</string>
+    <string name="kb_strip_removed">상단 바에서 제거했습니다.</string>
+    <string name="kb_timer_sound_title">타이머 소리</string>
+    <string name="kb_timer_sound_pick">휴대폰 소리 선택</string>
+    <string name="kb_timer_sound_default">기본 알람 소리</string>
+    <string name="kb_timer_sound_note">소리와 진동 스위치는 타이머 안에 있으며 기본으로 꺼져 있습니다.</string>
+    <string name="kb_timer_sound">소리</string>
+    <string name="kb_timer_vibration">진동</string>
+    <string name="kb_tool_reminders">알림</string>
+    <string name="kb_reminder_new">새 알림</string>
+    <string name="kb_reminder_none">아직 알림이 없습니다.</string>
+    <string name="kb_reminder_note_hint">메모를 입력하세요…</string>
+    <string name="kb_reminder_day">일</string>
+    <string name="kb_reminder_month">월</string>
+    <string name="kb_reminder_year">년</string>
+    <string name="kb_reminder_hour">시</string>
+    <string name="kb_reminder_minute">분</string>
+    <string name="kb_reminder_save">알림 저장</string>
+    <string name="kb_reminder_invalid">메모를 쓰고 미래 날짜를 선택하세요.</string>
+    <string name="kb_reminder_notif_title">알림</string>
+    <string name="kb_clock_search">국가 또는 도시 검색…</string>
+    <string name="kb_emoji_title">이모티콘</string>
+    <string name="kb_emoji_no_recent">사용한 이모티콘이 여기에 표시됩니다.</string>
+    <string name="news_all_21">키보드: Gboard와 같은 크기(조정 및 미리보기), 제스처 모드, 악센트를 지원하는 추천과 자동 수정, 이모티콘, 끌어서 순서를 바꾸는 상단 바, 레이아웃 캐러셀.</string>
+    <string name="news_all_22">도구: 날짜와 시간이 있는 알림, 모든 국가와 도시를 고를 수 있는 세계 시계, 휴대폰 소리와 진동이 있는 타이머(스위치는 기본으로 꺼짐).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">마이크</string>
+    <string name="kb_voice_stop">받아쓰기 중지</string>
+    <string name="kb_listening">듣는 중…</string>
+    <string name="kb_voice_unavailable">이 기기에서는 음성 받아쓰기를 사용할 수 없습니다.</string>
+    <string name="kb_voice_granted">마이크를 허용했습니다. 마이크를 다시 누르세요.</string>
+    <string name="kb_glide_none">단어를 인식하지 못했습니다. 다시 시도하세요.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">키보드: 쓸어 입력, 내장 오프라인 사전 기반 추천과 자동 수정, 마이크, 훨씬 빠른 지우기, 제대로 작동하는 유리 굴절과 투명도, 설정에 고정되는 미리보기.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">클립보드</string>
+    <string name="kb_clip_select">선택</string>
+    <string name="kb_clip_cancel">취소</string>
+    <string name="kb_clip_delete_n">삭제 (%d)</string>
+    <string name="kb_clip_clear_all">모두 지우기</string>
+    <string name="kb_clip_confirm">확인할까요?</string>
+    <string name="kb_clip_empty">아직 복사한 항목이 없습니다. 텍스트, 코드, 사진을 복사하면 여기에 표시됩니다.</string>
+    <string name="kb_clip_off">기록이 꺼져 있습니다. 키보드 › 클립보드에서 켜세요.</string>
+    <string name="kb_clip_pin">고정</string>
+    <string name="kb_clip_unpin">고정 해제</string>
+    <string name="kb_clip_image_copied">사진을 복사했습니다. 이 입력란은 이미지를 받지 않으니 원하는 곳에 붙여넣으세요.</string>
+    <string name="kb_clip_title">클립보드</string>
+    <string name="kb_clip_switch">복사한 내용 저장</string>
+    <string name="kb_clip_switch_sub">텍스트, 코드, 사진이 키보드 기록에 남습니다.</string>
+    <string name="kb_clip_auto_title">자동 삭제 시점</string>
+    <string name="kb_clip_ttl_never">안 함 (계속 보관)</string>
+    <string name="kb_clip_ttl_1h">1시간</string>
+    <string name="kb_clip_ttl_24h">24시간</string>
+    <string name="kb_clip_ttl_7d">7일</string>
+    <string name="kb_clip_ttl_30d">30일</string>
+    <string name="kb_clip_note">고정한 항목은 자동으로 삭제되지 않습니다. 모든 내용은 이 기기에만 저장됩니다. 민감 정보로 표시된 복사본(비밀번호 관리자 등)은 저장되지 않습니다.</string>
+    <string name="kb_clip_count">%d개 저장됨</string>
+    <string name="kb_clip_clear_everything">모두 삭제 (고정 포함)</string>
+    <string name="kb_calc_title">계산기</string>
+    <string name="kb_sci_switch">공학용 계산기</string>
+    <string name="kb_sci_sub">계산기에 사인, 코사인, 탄젠트, 로그, 제곱근, 거듭제곱, 팩토리얼을 추가합니다. 기본값은 꺼짐입니다.</string>
+    <string name="kb_calc_error">잘못된 수식</string>
+    <string name="kb_layout_glass">리퀴드 글래스</string>
+    <string name="kb_layout_glass_sub">구글 키보드 스타일의 리퀴드 글래스 키.</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">ModBoard 키보드 모양: 단색 키와 바로가기에 있는 내 AI.</string>
+    <string name="kb_layout_use">이 레이아웃 사용</string>
+    <string name="news_all_24">키보드: 텍스트와 사진을 지원하는 클립보드(고정, 선택적 자동 삭제, 개별 또는 전체 삭제), 선택형 공학용 계산기, ModBoard 레이아웃, ‘리퀴드 글래스’ 이름 변경, 바로가기 순서 변경의 새 애니메이션.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">여기에 입력하세요: 실제 키보드이며 조정하는 즉시 바뀝니다.</string>
+    <string name="kb_dict_ok">사전 사용 중: %s단어.</string>
+    <string name="kb_dict_none">사전이 아직 로드되지 않았습니다. 텍스트 입력란에서 키보드를 여세요.</string>
+    <string name="news_all_25">키보드: 악센트 자동 수정(voce→você, nao→não), 추천, 계산기에서 바로 켜는 공학용 계산기, ModBoard 레이아웃(Gboard 스타일), 실제 키보드를 아래에 띄워 실시간으로 바뀌는 크기·모양 설정.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">공학용: 켜짐</string>
+    <string name="kb_sci_off">공학용: 꺼짐</string>
+    <string name="kb_tools_edit">사용자 설정</string>
+    <string name="kb_tools_done">완료</string>
+    <string name="kb_tools_hint">탭하여 표시/숨김, 화살표로 순서를 바꿉니다.</string>
+    <string name="kb_tools_move_left">왼쪽으로 이동</string>
+    <string name="kb_tools_move_right">오른쪽으로 이동</string>
+    <string name="kb_tools_hide">숨기기</string>
+    <string name="kb_tools_show">표시</string>
+    <string name="news_all_26">키보드: Gboard와 같은 키 위치·크기(터치 사각지대 없음), 이웃 키를 고려한 더 나은 수정, 틀린 단어를 탭하면 추천, 사용자 설정 도구 메뉴, 계산기 안의 ‘공학용’ 버튼.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">바에 고정</string>
+    <string name="kb_tools_unpin">바에서 해제</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">편집 중: %1$s</string>
+    <string name="kb_modboard_note">ModBoard는 유리 효과 없는 단색 키입니다. 여기서는 투명도(0 = 불투명)만 조절합니다. 레이아웃마다 크기와 모양을 따로 저장합니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">복사한 사진</string>
+    <string name="news_all_27">키보드: Gboard 스타일 추천(입력하는 동안 표시, 오타 수정과 악센트 추가), 더 크고 새로운 사전, 복사한 내용 붙여넣기 버튼, 도구를 바에 고정, 하단 고정 크기 미리보기, 유리 효과 없는 ModBoard(투명도만)와 레이아웃별 크기·모양.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">레이아웃, 크기, 모양</string>
+    <string name="kb_cat_look">모양</string>
+    <string name="kb_cat_typing">입력</string>
+    <string name="kb_cat_tools">도구와 바</string>
+    <string name="news_all_28">키보드: 설정을 카테고리별 화면으로 분리, 선택한 레이아웃에 네온 빛이 나는 캐러셀, 글자를 길게 누르면 á 다음 ã, 고정한 계산기는 바로 키보드로 복귀, AI 사용자는 마이크 입력을 자동 교정, 바로가기 드래그가 여러 칸을 한 번에 이동, 추천 강화.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">키보드: 레이아웃·크기·모양을 별도 메뉴로, 설정과 같은 애니메이션, 숫자 길게 누를 때 잘림 해결, 더 부드러운 키 입력, é 항상 첫 번째.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku(선택)</string>
+    <string name="perm_shizuku_install">선택: Shizuku를 쓰면 아래 권한을 한 번에 모두 켤 수 있어요. 설치를 누르세요.</string>
+    <string name="perm_shizuku_start">Shizuku가 설치돼 있지만 꺼져 있어요. 앱을 열고 서비스를 시작하세요.</string>
+    <string name="perm_shizuku_auth">Shizuku에서 TecladoIA를 허용하세요. 그 뒤로는 모두 자동으로 켜져요.</string>
+    <string name="perm_shizuku_ready">준비 완료: 모두 켜기를 누르면 모든 권한이 한 번에 켜져요.</string>
+    <string name="perm_shizuku_done">모든 권한을 한 번에 켰어요(마이크, 알림, 배터리, 접근성, 키보드).</string>
+    <string name="perm_shizuku_act_install">설치</string>
+    <string name="perm_shizuku_act_auth">허용</string>
+    <string name="perm_shizuku_act_all">모두 켜기</string>
+    <string name="news_all_30">권한: 목록 맨 위에 선택 사항인 Shizuku를 추가해 마이크, 알림, 배터리, 접근성, 키보드를 한 번에 켭니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">AI로 텍스트를 고치는 중…</string>
+    <string name="kb_tool_adjust">조정</string>
+    <string name="kb_tool_size">크기</string>
+    <string name="kb_tool_look">모양</string>
+    <string name="kb_tool_buttons">버튼</string>
+    <string name="kb_adj_key_height">키 높이</string>
+    <string name="kb_adj_side">좌우 여백</string>
+    <string name="kb_adj_bottom">아래 여백</string>
+    <string name="kb_adj_row_gap">줄 간격</string>
+    <string name="kb_adj_key_gap">키 간격</string>
+    <string name="kb_adj_font">글자 크기</string>
+    <string name="kb_adj_transparency">투명도</string>
+    <string name="kb_adj_refraction">유리 광택</string>
+    <string name="kb_adj_number_row">숫자 줄</string>
+    <string name="kb_adj_on">켜짐</string>
+    <string name="kb_adj_off">꺼짐</string>
+    <string name="kb_adj_reset">초기화</string>
+    <string name="kb_adj_done">완료</string>
+    <string name="kb_btn_create">버튼 만들기</string>
+    <string name="kb_btn_none">아직 버튼이 없어요. Pix, 이메일, 자주 쓰는 문구를 만드세요. 버튼을 누르거나 단축어(예: ?pix) 입력 후 스페이스를 누르면 됩니다.</string>
+    <string name="kb_btn_name">이름</string>
+    <string name="kb_btn_shortcut">단축어</string>
+    <string name="kb_btn_text">텍스트</string>
+    <string name="kb_btn_name_hint">버튼 이름(예: Pix)</string>
+    <string name="kb_btn_shortcut_hint">단축어(예: ?pix)</string>
+    <string name="kb_btn_text_hint">삽입할 텍스트</string>
+    <string name="kb_btn_save">저장</string>
+    <string name="kb_btn_delete">삭제</string>
+    <string name="kb_btn_invalid">버튼 이름과 텍스트를 입력하세요.</string>
+    <string name="kb_btn_hold_edit">버튼을 길게 눌러 편집</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">키보드: AI를 쓰는 음성 입력이 교정된 상태로 들어갑니다(첫 단어 중복 없음). E, I, O, U, A를 길게 누르면 먼저 양음 부호가 나옵니다. 마침표를 길게 누르면 Gboard 기호가 열립니다. Enter 길게 누르기와 조정/크기/모양 도구로 그 자리에서 바꿉니다. 자주 쓰는 문구 버튼(Pix, 이메일…)과 ?이름 단축어가 추가되었습니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">밝고 산뜻하며 배경, 키, 글자, Enter, 버튼까지 모든 색을 직접 고릅니다.</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">리퀴드 글래스에 흐르는 RGB 테두리, 키마다 아래에서 빛나는 색 조명.</string>
+    <string name="kb_solid_note">이 레이아웃은 유리 없는 단색 키입니다. 여기서는 투명도만 조절합니다(0 = 불투명). 크기와 모양은 레이아웃마다 따로 저장됩니다.</string>
+    <string name="news_all_32">새 레이아웃 2개: Gboard 라이트(밝고 산뜻함)와 RGB(흐르는 색 테두리와 키 아래 조명). 이제 Enter를 길게 누르면 Gboard처럼 가장자리를 끌어 크기를 바꿀 수 있어요.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">모양 바꾸기</string>
+    <string name="kb_cb_colors_title">ColorBoard 색상</string>
+    <string name="kb_cb_bg">키보드 배경</string>
+    <string name="kb_cb_key">글자 키</string>
+    <string name="kb_cb_special">특수 키(시프트, 지우기…)</string>
+    <string name="kb_cb_enter">Enter 키</string>
+    <string name="kb_cb_text">글자와 아이콘</string>
+    <string name="kb_cb_chip">상단 바 버튼</string>
+    <string name="kb_cb_accent">강조(선택됨)</string>
+    <string name="kb_cb_reset">색상 초기화</string>
+    <string name="kb_cb_hue">색조</string>
+    <string name="kb_cb_sat">채도</string>
+    <string name="kb_cb_bri">밝기</string>
+    <string name="news_all_33">AI 마이크가 말하는 동안 바로 입력하고 쉴 때마다 교정합니다. RGB 레이아웃은 리퀴드 글래스로 바뀌어 읽기 쉬워졌습니다. Gboard 라이트는 모양에서 모든 색을 고르는 ColorBoard가 되었습니다. Enter 조정은 튀지 않고 정확합니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">키에 문자 표시</string>
+    <string name="kb_show_hints_sub">길게 누르면 처음 나오는 문자를 키 모서리에 표시합니다(예: á, ã, ! @ #).</string>
+    <string name="news_all_34">메뉴로 돌아와도 스크롤 위치를 기억합니다. 숫자를 길게 누르면 PC 키보드 기호(1!, 2@, 3#…)가 나옵니다. 악센트에 키에 문자 표시 스위치를 추가했습니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">단어 추천이 모든 앱에서 작동합니다(Instagram, YouTube 등). o를 길게 누르면 ó가 먼저 나옵니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">바이러스 검사</string>
+    <string name="kb_virus_title">바이러스 검사기</string>
+    <string name="kb_virus_desc">키보드에서 바로 VirusTotal로 링크와 파일을 검사합니다(도구 → 바이러스 검사). VirusTotal 계정이 필요하며 계정과 API 키는 무료입니다.</string>
+    <string name="kb_virus_steps">1) VirusTotal 무료 계정을 만듭니다. 2) 프로필에서 API 키를 복사합니다. 3) 아래에 붙여넣습니다.</string>
+    <string name="kb_virus_site_signup">무료 계정 만들기</string>
+    <string name="kb_virus_site_key">내 API 키 받기</string>
+    <string name="kb_virus_key_label">VirusTotal API 키</string>
+    <string name="kb_virus_save">키 저장</string>
+    <string name="kb_virus_remove">키 삭제</string>
+    <string name="kb_virus_saved">저장된 키:</string>
+    <string name="kb_virus_need_key">링크와 파일을 검사하려면 VirusTotal API 키가 필요합니다. 무료지만 계정이 필요합니다. \'API 설정\'을 누르세요.</string>
+    <string name="kb_virus_config">API 설정</string>
+    <string name="kb_virus_get_key">무료 키 받기</string>
+    <string name="kb_virus_paste">링크 붙여넣기</string>
+    <string name="kb_virus_type">링크 입력</string>
+    <string name="kb_virus_file">파일 선택</string>
+    <string name="kb_virus_scan">링크 검사</string>
+    <string name="kb_virus_type_hint">링크를 입력하고 Enter</string>
+    <string name="kb_virus_idle">링크를 붙여넣거나 입력하거나 검사할 파일을 고르세요.</string>
+    <string name="kb_virus_working">검사 중… %1$d%%. 최대 1분 걸립니다.</string>
+    <string name="kb_virus_clean">안전: %1$d개 엔진 모두 문제를 찾지 못했습니다.</string>
+    <string name="kb_virus_warn">주의: %2$d개 중 %1$d개 엔진이 의심스럽다고 표시했습니다.</string>
+    <string name="kb_virus_bad">위험: %2$d개 중 %1$d개 엔진이 위협을 탐지했습니다. 열지 마세요!</string>
+    <string name="kb_virus_report">전체 보고서 보기</string>
+    <string name="kb_virus_err_key">VirusTotal이 키를 거부했습니다. 앱에서 API 키를 확인하세요.</string>
+    <string name="kb_virus_err_limit">무료 한도에 도달했습니다(분당 4회, 하루 500회). 잠시 후 다시 시도하세요.</string>
+    <string name="kb_virus_err_big">650MB를 넘는 파일은 VirusTotal이 받지 않습니다.</string>
+    <string name="kb_virus_err_net">연결이 없거나 VirusTotal이 응답하지 않았습니다.</string>
+    <string name="kb_virus_err_other">지금은 검사할 수 없습니다. 다시 시도하세요.</string>
+    <string name="news_all_36">도구에 \'바이러스 검사\' 추가: 키보드에서 바로 VirusTotal로 링크와 파일을 검사합니다(키보드 → 바이러스 검사기에서 무료 API 키 입력). O를 길게 누르면 ó가 먼저, 옆에 ô가 나옵니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">키 테스트</string>
+    <string name="kb_virus_test_running">테스트 중…</string>
+    <string name="kb_virus_test_ok">작동합니다! 키가 유효합니다.</string>
+    <string name="kb_virus_test_bad">VirusTotal이 이 키를 거부했습니다. 전체를 복사했는지 확인하세요.</string>
+    <string name="kb_virus_test_net">VirusTotal에 연결할 수 없습니다. 인터넷을 확인하세요.</string>
+    <string name="kb_virus_test_other">VirusTotal의 응답이 예상과 다릅니다. 다시 시도하세요(무료 한도일 수 있음).</string>
+    <string name="kb_virus_undetected">탐지 없음</string>
+    <string name="kb_virus_noanswer">응답 없음</string>
+    <string name="kb_tools_pin_hint">팁: 도구를 길게 누르면 키보드 바에 고정됩니다.</string>
+    <string name="news_all_37">바이러스 검사가 키보드에서 모든 엔진 목록(탐지된 것은 빨간색)을 보여 주고, 앱에 키 테스트 버튼이 있으며 링크를 붙여넣으면 바로 검사합니다. 도구에는 길게 눌러 고정하라는 팁이 추가되었습니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">모두 지우기</string>
+    <string name="news_all_38">바이러스 검사: 검사 중 진행 막대, 링크를 지우고 다시 검사하는 ✕ 버튼, 파일 선택 후 패널로 올바르게 돌아옵니다. 입력 중에는 모두 지우기 버튼이 있습니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">VirusTotal로 파일 전송 중… %1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotal이 아직 분석 중입니다. 파일은 이미 전송됨: 1분 후 다시 선택하면 결과가 나옵니다.</string>
+    <string name="news_all_39">바이러스 검사가 큰 파일(APK, APKM, ZIP, RAR, EXE, PDF, Word, Excel, MP3… 최대 650MB)을 지원하고 파일 이름, 단계(전송/분석), 실패 이유를 보여 줍니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">수정: 바이러스 검사에서 파일을 고르면 이제 실제로 검사가 시작됩니다(이전에는 선택 창이 파일을 전달하지 않고 닫혔습니다).</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">새 스크린샷을 붙여넣기로 제안</string>
+    <string name="kb_shot_offer_sub">스크린샷을 찍으면 키보드 바에 미리보기와 함께 나타나 붙여넣을 수 있습니다. 사진 접근 권한이 필요합니다.</string>
+    <string name="kb_tool_keycfg">키 사용자 지정</string>
+    <string name="kb_keycfg_emoji">이모지 키</string>
+    <string name="kb_keycfg_period">마침표 키</string>
+    <string name="kb_keycfg_swap">자리 바꾸기</string>
+    <string name="kb_keycfg_reset">기본값</string>
+    <string name="kb_keycfg_switch_ime">키보드 전환</string>
+    <string name="news_all_41">모든 레이아웃에서 투명도가 꺼졌습니다. 키보드에서 이모지 키를 길게 눌러 원하는 단축(VirusTotal, 스크린샷, 시계, 내 버튼)을 고르고 마침표 키와 자리를 바꿀 수 있습니다. 백업이 API 키를 포함해 모두 저장합니다. 새 스크린샷이 바에 나타나 붙여넣을 수 있습니다. 링크 입력 중 뒤로 버튼, VirusTotal 키는 저장 즉시 확인합니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">스페이스바 옆의 강조된 두 키 중 하나를 눌러 단축 기능을 고르세요.</string>
+    <string name="kb_keycfg_left">왼쪽 키(쉼표 옆)</string>
+    <string name="kb_keycfg_right">오른쪽 키(Enter 옆)</string>
+    <string name="news_all_42">키 사용자 지정이 더 쉬워졌습니다: 스페이스 옆 두 키만 활성화되고 눌러서 단축 기능을 고릅니다. 텍스트·링크·스크린샷을 잘라내거나 복사하면 바에 나타나 붙여넣을 수 있고, 잘라낸 뒤 예전 추천이 남지 않습니다. 키보드 활성화 후 올바른 화면으로 돌아옵니다.</string>
 </resources>

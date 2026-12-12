@@ -31,6 +31,12 @@ class VoiceInputController(
         fun onFinalTranscript(text: String)
         fun onVoiceError(message: String)
         fun onRecordingStarted()
+
+        /** So o trecho que esta sendo falado agora (ainda sem fechar), para ir aparecendo no campo. */
+        fun onLivePartial(text: String) {}
+
+        /** Um trecho fechado (pausa na fala ou fim do ditado), uma unica vez. */
+        fun onChunk(text: String) {}
     }
 
     private val handler = Handler(Looper.getMainLooper())
@@ -174,6 +180,7 @@ class VoiceInputController(
         if (clean.isEmpty()) return
         if (transcript.isNotEmpty()) transcript.append(' ')
         transcript.append(clean)
+        callbacks.onChunk(clean)
     }
 
     private fun finishSession(fromFallback: Boolean = false) {
@@ -232,8 +239,10 @@ class VoiceInputController(
                 ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                 ?.firstOrNull()
                 .orEmpty()
+            // Alguns reconhecedores devolvem o final vazio: nesse caso vale o ultimo parcial.
+            val chunk = text.ifBlank { lastPartial }
             lastPartial = ""
-            appendChunk(text)
+            appendChunk(chunk)
             if (userStopped) {
                 finishSession()
             } else {
@@ -252,6 +261,7 @@ class VoiceInputController(
             lastPartial = text
             val prefix = if (transcript.isEmpty()) "" else "$transcript "
             callbacks.onPartialTranscript(prefix + text)
+            callbacks.onLivePartial(text)
         }
     }
 

@@ -12,6 +12,10 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!-- So para oferecer na barra do teclado o print que acabou de ser tirado (opcional, a pessoa liga no app). -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+
     <!--
       Lista completa de apps em Ajustes > Apps em geral (inclusive os do
       sistema e os sem icone). Distribuido fora da Play Store; se um dia for
@@ -43,8 +47,13 @@
          para o servico de acessibilidade nao ser encerrado em segundo plano. -->
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
+    <!-- Shizuku (opcional): ativa todas as permissoes de uma vez. -->
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+
     <!-- Reconhecimento de fala via app de IME/assistente instalado no aparelho -->
     <queries>
+        <package android:name="moe.shizuku.privileged.api" />
+        <package android:name="com.hamondev.shevery" />
         <intent>
             <action android:name="android.speech.RecognitionService" />
         </intent>
@@ -90,6 +99,13 @@
             android:noHistory="true"
             android:theme="@style/Theme.Transparent" />
 
+        <!-- Seletor de arquivos do verificador de virus (aberto pelo teclado). -->
+        <activity
+            android:name=".ui.VirusPickActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.Transparent" />
+
         <service
             android:name=".service.KeyboardOverlayService"
             android:exported="true"
@@ -102,6 +118,25 @@
                 android:name="android.accessibilityservice"
                 android:resource="@xml/accessibility_service_config" />
         </service>
+        <!-- Teclado proprio (liquid glass), com a IA e as ferramentas dentro dele. -->
+        <service
+            android:name=".keyboard.TecladoIaService"
+            android:exported="true"
+            android:label="@string/kb_ime_label"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+
+        <!-- Disparo dos alarmes e do temporizador das ferramentas do teclado. -->
+        <receiver
+            android:name=".keyboard.tools.AlarmReceiver"
+            android:exported="false" />
+
         <!-- Depois de atualizar por cima, o Android avisa a versao nova: o app tenta reabrir. -->
         <receiver
             android:name=".data.AppUpdatedReceiver"
@@ -115,5 +150,24 @@
         <receiver
             android:name=".data.UpdateInstallReceiver"
             android:exported="false" />
+
+        <!-- Entrega fotos do historico da area de transferencia ao app que esta recebendo. -->
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.clipfiles"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/clip_paths" />
+        </provider>
     </application>
 </manifest>

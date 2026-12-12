@@ -32,9 +32,9 @@ object PromptBackup {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; prettyPrint = true }
     private const val MIME_TYPE = "application/json"
 
-    private fun newFileName(): String {
+    private fun newFileName(prefix: String = "funcoes"): String {
         val stamp = SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date())
-        return "tecladoia-funcoes-$stamp.json"
+        return "tecladoia-$prefix-$stamp.json"
     }
 
     /**
@@ -42,9 +42,13 @@ object PromptBackup {
      * sem pedir permissao. Abaixo disso, escreve direto na pasta publica (o
      * chamador e responsavel por garantir WRITE_EXTERNAL_STORAGE ali).
      */
-    fun export(context: Context, prompts: List<CustomPrompt>): BackupResult {
-        val fileName = newFileName()
-        val content = json.encodeToString(prompts)
+    fun export(
+        context: Context,
+        prompts: List<CustomPrompt>,
+        content: String = json.encodeToString(prompts),
+        prefix: String = "funcoes"
+    ): BackupResult {
+        val fileName = newFileName(prefix)
         return try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 val resolver = context.contentResolver

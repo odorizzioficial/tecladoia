@@ -199,8 +199,8 @@
     <string name="settings_permissions_row">ऐप की अनुमतियाँ</string>
     <string name="settings_permissions_row_sub">सुलभता, माइक्रोफ़ोन और बैटरी</string>
     <string name="settings_backup_section">बैकअप</string>
-    <string name="settings_backup_row">फ़ंक्शन बैकअप</string>
-    <string name="settings_backup_row_sub">अपने कस्टम फ़ंक्शन सेव या रीस्टोर करें</string>
+    <string name="settings_backup_row">पूरा बैकअप</string>
+    <string name="settings_backup_row_sub">सभी सेटिंग्स, API कुंजियाँ और फ़ंक्शन (प्रॉम्प्ट) सहेजें</string>
     <string name="settings_about_section">जानकारी</string>
     <string name="settings_about_row">ऐप के बारे में</string>
     <string name="settings_about_row_sub">सारांश, अनुमतियाँ, निजता और Android की पाबंदियाँ</string>
@@ -333,17 +333,17 @@
     <!-- Modos de animacao -->
     <string name="backup_title">बैकअप</string>
     <string name="backup_export_title">बैकअप सेव करें</string>
-    <string name="backup_export_sub">ऐप में %1$d फ़ंक्शन सेव हैं। डिवाइस के डाउनलोड फ़ोल्डर में फ़ाइल एक्सपोर्ट करें।</string>
+    <string name="backup_export_sub">सब कुछ सहेजता है: ऐप और कीबोर्ड की सभी सेटिंग्स, API कुंजियाँ और %1$d फ़ंक्शन (प्रॉम्प्ट)। ध्यान दें: फ़ाइल में आपकी कुंजियाँ हैं, सुरक्षित रखें।</string>
     <string name="backup_export_button">डाउनलोड में बैकअप सेव करें</string>
     <string name="backup_import_title">बैकअप रीस्टोर करें</string>
-    <string name="backup_import_sub">पहले सेव की गई बैकअप फ़ाइल चुनें। मौजूदा फ़ंक्शन बदल दिए जाएंगे।</string>
+    <string name="backup_import_sub">पहले सहेजा हुआ बैकअप चुनें। मौजूदा सेटिंग्स, कुंजियाँ और फ़ंक्शन फ़ाइल वाले से बदल जाएँगे।</string>
     <string name="backup_import_button">फ़ाइल चुनें</string>
     <string name="backup_import_confirm_title">बैकअप रीस्टोर करें?</string>
-    <string name="backup_import_confirm_message">मौजूदा फ़ंक्शन चुनी गई फ़ाइल के फ़ंक्शन से बदल दिए जाएंगे। यह क्रिया पूर्ववत नहीं की जा सकती।</string>
+    <string name="backup_import_confirm_message">सब कुछ (सेटिंग्स, API कुंजियाँ और फ़ंक्शन) फ़ाइल की सामग्री से बदल जाएगा। इसे पूर्ववत नहीं किया जा सकता।</string>
     <string name="backup_import_confirm_button">रीस्टोर करें</string>
-    <string name="backup_export_success">डाउनलोड/%1$s में सेव हुआ (%2$d फ़ंक्शन)।</string>
+    <string name="backup_export_success">पूरा बैकअप Downloads/%1$s में सहेजा गया (सेटिंग्स, कुंजियाँ और %2$d फ़ंक्शन)।</string>
     <string name="backup_export_error">बैकअप सेव नहीं हो सका। फिर से कोशिश करें।</string>
-    <string name="backup_import_success">%1$d फ़ंक्शन सफलतापूर्वक रीस्टोर किए गए।</string>
+    <string name="backup_import_success">बैकअप बहाल हुआ: सेटिंग्स, कुंजियाँ और %1$d फ़ंक्शन। सब लागू करने के लिए ऐप बंद करके फिर खोलें।</string>
     <string name="backup_import_error">यह बैकअप फ़ाइल पढ़ी नहीं जा सकी।</string>
 
     <string name="appearance_animation">एनिमेशन</string>
@@ -551,4 +551,370 @@
     <string name="update_install_waiting_sub">अगर Android की विंडो दिखे तो पुष्टि करें और प्रतीक्षा करें। ऐप बंद होकर अपने आप फिर खुलेगा।</string>
     <string name="update_install_retry">फिर कोशिश करें</string>
     <string name="news_all_18">ऐप के अंदर अपडेट में इंस्टॉल के दौरान प्रतीक्षा स्क्रीन जुड़ी है, और इंस्टॉल चलते समय दोबारा इंस्टॉल का विकल्प नहीं दिखता।</string>
+
+    <!-- Teclado (liquid glass) -->
+    <string name="tab_keyboard">कीबोर्ड</string>
+    <string name="kb_ime_label">TecladoIA</string>
+    <string name="kb_title">कीबोर्ड</string>
+    <string name="kb_intro">AI और टूल्स के साथ लिक्विड ग्लास कीबोर्ड, तैरता हुआ बार नहीं।</string>
+    <string name="kb_step_enable">1. कीबोर्ड चालू करें</string>
+    <string name="kb_step_enable_sub">Android सेटिंग्स खुलेंगी: सूची में TecladoIA चालू करें।</string>
+    <string name="kb_step_select">2. कीबोर्ड के रूप में चुनें</string>
+    <string name="kb_step_select_sub">खुलने वाली सूची में TecladoIA चुनें।</string>
+    <string name="kb_choose">चुनें</string>
+    <string name="kb_test_field">कीबोर्ड आज़माने के लिए यहाँ टैप करें</string>
+    <string name="kb_layouts_title">लेआउट</string>
+    <string name="kb_layout_pixel">लिक्विड ग्लास</string>
+    <string name="kb_layout_pixel_sub">Google कीबोर्ड जैसी कुंजियाँ, ग्लास शैली में।</string>
+    <string name="kb_layout_soon">जल्द ही और लेआउट</string>
+    <string name="kb_layout_soon_sub">आप यहाँ से चुन सकेंगे।</string>
+    <string name="kb_accents_title">उच्चारण चिह्न</string>
+    <string name="kb_accents_auto">स्वचालित</string>
+    <string name="kb_accents_auto_sub">फ़ोन की भाषाओं का पालन करता है। सभी भाषाओं के उच्चारण चालू किए बिना Ç, ã, õ और ~ उपलब्ध हैं।</string>
+    <string name="kb_accents_order">उच्चारण का क्रम</string>
+    <string name="kb_accents_order_sub">किसी अक्षर को दबाए रखने पर सबसे ऊपर की भाषा पहले दिखती है। केवल अपनी भाषाएँ चालू करें।</string>
+    <string name="kb_accents_order_auto">भाषाएँ और क्रम चुनने के लिए स्वचालित बंद करें।</string>
+    <string name="kb_lang_pt">Português</string>
+    <string name="kb_lang_es">Español</string>
+    <string name="kb_lang_fr">Français</string>
+    <string name="kb_lang_de">Deutsch</string>
+    <string name="kb_lang_it">Italiano</string>
+    <string name="kb_lang_ro">Română</string>
+    <string name="kb_lang_en">English</string>
+    <string name="kb_cedilla_auto">Ç कुंजी स्वचालित</string>
+    <string name="kb_cedilla_auto_sub">पुर्तगाली शामिल होने पर L के बगल में Ç दिखाता है।</string>
+    <string name="kb_cedilla_key">Ç कुंजी दिखाएँ</string>
+    <string name="kb_cedilla_key_sub">L के बगल में अलग कुंजी।</string>
+    <string name="kb_tilde_note">किसी भी भाषा या लेआउट में ~ हमेशा ?123 और फिर =\\&lt; में रहता है।</string>
+    <string name="kb_inside_title">कीबोर्ड के अंदर</string>
+    <string name="kb_ai_bar">कीबोर्ड में AI बार</string>
+    <string name="kb_ai_bar_sub">सुधारें, बेहतर करें, अनुवाद करें और अपने फ़ंक्शन, कुंजियों के ठीक ऊपर।</string>
+    <string name="kb_tools">टूल्स</string>
+    <string name="kb_tools_toggle_sub">कैलकुलेटर, स्क्रीनशॉट, विश्व घड़ी, टाइमर, कैलेंडर और रिमाइंडर।</string>
+    <string name="kb_look_title">रूप-रंग</string>
+    <string name="kb_refraction">ग्लास अपवर्तन</string>
+    <string name="kb_transparency">पारदर्शिता</string>
+    <string name="kb_key_height">कुंजी की ऊँचाई</string>
+    <string name="kb_number_row">संख्या पंक्ति</string>
+    <string name="kb_number_row_sub">बंद होने पर ऊपर के अक्षरों को दबाए रखने से अंक मिलते हैं।</string>
+    <string name="kb_haptics">टाइप करते समय कंपन</string>
+    <string name="kb_haptics_sub">हर कुंजी पर हल्का कंपन।</string>
+    <string name="kb_glass_note">पूरा लिक्विड लेंस प्रभाव Android 13 या नए में चलता है; उससे पहले फ्रॉस्टेड ग्लास दिखता है। पीछे के ऐप का धुंधलापन Android 12 या नए में है।</string>
+    <string name="kb_tool_calculator">कैलकुलेटर</string>
+    <string name="kb_tool_screenshot">स्क्रीनशॉट</string>
+    <string name="kb_tool_world_clock">विश्व घड़ी</string>
+    <string name="kb_tool_timer">टाइमर</string>
+    <string name="kb_tool_calendar">कैलेंडर</string>
+    <string name="kb_insert">डालें</string>
+    <string name="kb_clock_tab_clocks">घड़ियाँ</string>
+    <string name="kb_clock_tab_alarms">अलार्म</string>
+    <string name="kb_clock_add">शहर जोड़ें</string>
+    <string name="kb_alarm_set">सेट करें</string>
+    <string name="kb_alarm_none">अभी कोई अलार्म नहीं।</string>
+    <string name="kb_alarm_title">अलार्म</string>
+    <string name="kb_alarm_ring">आपका अलार्म बज रहा है।</string>
+    <string name="kb_timer_start">शुरू करें</string>
+    <string name="kb_timer_cancel">रद्द करें</string>
+    <string name="kb_timer_notif_title">समय समाप्त</string>
+    <string name="kb_timer_notif_text">टाइमर पूरा हो गया।</string>
+    <string name="kb_notif_channel">अलार्म और टाइमर</string>
+    <string name="kb_screenshot_no_service">स्क्रीनशॉट लेने के लिए सेटिंग्स में TecladoIA की एक्सेसिबिलिटी सेवा चालू करें।</string>
+    <string name="kb_ai_no_text">पहले कुछ टेक्स्ट लिखें या चुनें।</string>
+    <string name="news_all_19">नया कीबोर्ड मेनू: AI बार और टूल्स के साथ लिक्विड ग्लास कीबोर्ड (Google कीबोर्ड शैली)।</string>
+    <string name="news_all_20">कीबोर्ड टूल्स: कैलकुलेटर, स्क्रीनशॉट, अलार्म वाली विश्व घड़ी, टाइमर और मासिक कैलेंडर। स्वचालित उच्चारण (सभी भाषाएँ चालू किए बिना Ç, ã, õ और ~) और उच्चारण का क्रम चुनें।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_open_settings">कीबोर्ड सेटिंग्स</string>
+    <string name="kb_preview">पूर्वावलोकन</string>
+    <string name="kb_layout_swipe">लेआउट देखने के लिए बगल में स्वाइप करें।</string>
+    <string name="kb_layout_inuse">उपयोग में</string>
+    <string name="kb_size_title">कीबोर्ड का आकार</string>
+    <string name="kb_size_note">डिफ़ॉल्ट Gboard की ऊँचाई और दूरी जैसा है। अपनी पसंद से बदलें और पूर्वावलोकन में देखें।</string>
+    <string name="kb_row_gap">पंक्तियों के बीच दूरी</string>
+    <string name="kb_key_gap">कुंजियों के बीच दूरी</string>
+    <string name="kb_side_margin">बगल का मार्जिन</string>
+    <string name="kb_bottom_margin">नीचे का मार्जिन</string>
+    <string name="kb_font_size">अक्षर का आकार</string>
+    <string name="kb_size_reset">Gboard के आकार पर लौटें</string>
+    <string name="kb_typing_title">टाइपिंग</string>
+    <string name="kb_suggestions">शब्द सुझाव</string>
+    <string name="kb_suggestions_sub">टाइप करते समय कुंजियों के ऊपर शब्द दिखाता है।</string>
+    <string name="kb_autocorrect">स्वचालित सुधार</string>
+    <string name="kb_autocorrect_sub">स्पेस या विराम चिह्न पर शब्द को उच्चारण सहित सुधारता है। तुरंत बैकस्पेस करने पर वापस हो जाता है।</string>
+    <string name="kb_longpress">कुंजी दबाए रखने पर वर्ण दिखें</string>
+    <string name="kb_longpress_sub">अक्षर दबाए रखने पर उच्चारण, अंक और प्रतीक दिखते हैं।</string>
+    <string name="kb_longpress_time">दबाए रखने का समय</string>
+    <string name="kb_typing_note">सुझाव और सुधार ऐप के अपने शब्दकोश से होते हैं, भाषाएँ ‘उच्चारण’ में चुनी हुई (ऑफ़लाइन चलता है)। पासवर्ड, ईमेल, पते और बैंक ऐप्स में बंद रहते हैं।</string>
+    <string name="kb_gestures_title">जेस्चर मोड</string>
+    <string name="kb_gestures_switch">जेस्चर मोड चालू करें</string>
+    <string name="kb_gestures_sub">अक्षरों पर उँगली सरकाकर टाइप करें, स्पेस बार पर स्लाइड करने से कर्सर चलता है और बैकस्पेस पर स्लाइड करने से शब्द-दर-शब्द मिटता है।</string>
+    <string name="kb_gestures_note">डिफ़ॉल्ट रूप से चालू। ग्लाइड टाइपिंग ‘उच्चारण’ में चुनी भाषाओं के शब्दकोश का उपयोग करती है।</string>
+    <string name="kb_strip_title">ऊपरी बार</string>
+    <string name="kb_strip_hint">कीबोर्ड पर आइटम को दबाकर खींचें और क्रम बदलें; टूल मेनू में टूल को दबाए रखें तो वह बार में जुड़ जाता है। आप यहाँ भी व्यवस्थित कर सकते हैं।</string>
+    <string name="kb_strip_add">बार में जोड़ें</string>
+    <string name="kb_strip_reset">डिफ़ॉल्ट बहाल करें</string>
+    <string name="kb_strip_added">ऊपरी बार में जोड़ा गया।</string>
+    <string name="kb_strip_removed">ऊपरी बार से हटाया गया।</string>
+    <string name="kb_timer_sound_title">टाइमर की ध्वनि</string>
+    <string name="kb_timer_sound_pick">फ़ोन से ध्वनि चुनें</string>
+    <string name="kb_timer_sound_default">डिफ़ॉल्ट अलार्म ध्वनि</string>
+    <string name="kb_timer_sound_note">ध्वनि और कंपन के स्विच टाइमर के अंदर हैं और डिफ़ॉल्ट रूप से बंद रहते हैं।</string>
+    <string name="kb_timer_sound">ध्वनि</string>
+    <string name="kb_timer_vibration">कंपन</string>
+    <string name="kb_tool_reminders">रिमाइंडर</string>
+    <string name="kb_reminder_new">नया रिमाइंडर</string>
+    <string name="kb_reminder_none">अभी कोई रिमाइंडर नहीं।</string>
+    <string name="kb_reminder_note_hint">नोट लिखें…</string>
+    <string name="kb_reminder_day">दिन</string>
+    <string name="kb_reminder_month">माह</string>
+    <string name="kb_reminder_year">वर्ष</string>
+    <string name="kb_reminder_hour">घंटा</string>
+    <string name="kb_reminder_minute">मिनट</string>
+    <string name="kb_reminder_save">रिमाइंडर सहेजें</string>
+    <string name="kb_reminder_invalid">नोट लिखें और भविष्य की तारीख चुनें।</string>
+    <string name="kb_reminder_notif_title">रिमाइंडर</string>
+    <string name="kb_clock_search">देश या शहर खोजें…</string>
+    <string name="kb_emoji_title">इमोजी</string>
+    <string name="kb_emoji_no_recent">आप जो इमोजी इस्तेमाल करेंगे वे यहाँ दिखेंगे।</string>
+    <string name="news_all_21">कीबोर्ड: Gboard जितना आकार (समायोज्य, पूर्वावलोकन सहित), जेस्चर मोड, उच्चारण वाले सुझाव और स्वचालित सुधार, इमोजी, खींचकर क्रम बदलने वाला ऊपरी बार और लेआउट कैरोसेल।</string>
+    <string name="news_all_22">टूल्स: तारीख और समय वाले रिमाइंडर, किसी भी देश और शहर वाली विश्व घड़ी, और फ़ोन की ध्वनि व कंपन वाला टाइमर (स्विच डिफ़ॉल्ट रूप से बंद)।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_mic">माइक्रोफ़ोन</string>
+    <string name="kb_voice_stop">डिक्टेशन रोकें</string>
+    <string name="kb_listening">सुन रहा है…</string>
+    <string name="kb_voice_unavailable">इस डिवाइस पर वॉइस डिक्टेशन उपलब्ध नहीं है।</string>
+    <string name="kb_voice_granted">माइक्रोफ़ोन की अनुमति मिल गई। माइक्रोफ़ोन पर फिर टैप करें।</string>
+    <string name="kb_glide_none">शब्द पहचाना नहीं गया। फिर कोशिश करें।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_23">कीबोर्ड: ग्लाइड टाइपिंग, अंतर्निहित ऑफ़लाइन शब्दकोश के साथ सुझाव और स्वचालित सुधार, माइक्रोफ़ोन, कहीं तेज़ बैकस्पेस, काम करते काँच के अपवर्तन व पारदर्शिता, और सेटिंग्स में स्थिर पूर्वावलोकन।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_clipboard">क्लिपबोर्ड</string>
+    <string name="kb_clip_select">चुनें</string>
+    <string name="kb_clip_cancel">रद्द करें</string>
+    <string name="kb_clip_delete_n">हटाएँ (%d)</string>
+    <string name="kb_clip_clear_all">सब साफ़ करें</string>
+    <string name="kb_clip_confirm">पक्का?</string>
+    <string name="kb_clip_empty">अभी कुछ कॉपी नहीं किया गया। टेक्स्ट, कोड या फ़ोटो कॉपी करें, वह यहाँ दिखेगा।</string>
+    <string name="kb_clip_off">इतिहास बंद है। कीबोर्ड › क्लिपबोर्ड में चालू करें।</string>
+    <string name="kb_clip_pin">पिन करें</string>
+    <string name="kb_clip_unpin">पिन हटाएँ</string>
+    <string name="kb_clip_image_copied">फ़ोटो कॉपी हो गई। यह फ़ील्ड इमेज नहीं लेता; जहाँ चाहें पेस्ट करें।</string>
+    <string name="kb_clip_title">क्लिपबोर्ड</string>
+    <string name="kb_clip_switch">मेरी कॉपी की चीज़ें सहेजें</string>
+    <string name="kb_clip_switch_sub">टेक्स्ट, कोड और फ़ोटो कीबोर्ड के इतिहास में रहते हैं।</string>
+    <string name="kb_clip_auto_title">इतने समय बाद अपने-आप हटाएँ</string>
+    <string name="kb_clip_ttl_never">कभी नहीं (हमेशा रखें)</string>
+    <string name="kb_clip_ttl_1h">1 घंटा</string>
+    <string name="kb_clip_ttl_24h">24 घंटे</string>
+    <string name="kb_clip_ttl_7d">7 दिन</string>
+    <string name="kb_clip_ttl_30d">30 दिन</string>
+    <string name="kb_clip_note">पिन किए गए आइटम अपने-आप कभी नहीं हटते। सब कुछ केवल इसी डिवाइस पर रहता है। संवेदनशील के रूप में चिह्नित कॉपी (जैसे पासवर्ड मैनेजर) सहेजी नहीं जाती।</string>
+    <string name="kb_clip_count">%d आइटम सहेजे गए</string>
+    <string name="kb_clip_clear_everything">सब हटाएँ (पिन किए हुए भी)</string>
+    <string name="kb_calc_title">कैलकुलेटर</string>
+    <string name="kb_sci_switch">वैज्ञानिक कैलकुलेटर</string>
+    <string name="kb_sci_sub">कैलकुलेटर में sin, cos, tan, log, वर्गमूल, घात और फैक्टोरियल जोड़ता है। डिफ़ॉल्ट रूप से बंद।</string>
+    <string name="kb_calc_error">अमान्य गणना</string>
+    <string name="kb_layout_glass">लिक्विड ग्लास</string>
+    <string name="kb_layout_glass_sub">Google कीबोर्ड जैसी लिक्विड ग्लास कुंजियाँ।</string>
+    <string name="kb_layout_modboard">ModBoard</string>
+    <string name="kb_layout_modboard_sub">ModBoard कीबोर्ड का रूप: ठोस कुंजियाँ और शॉर्टकट में आपका AI।</string>
+    <string name="kb_layout_use">यह लेआउट इस्तेमाल करें</string>
+    <string name="news_all_24">कीबोर्ड: टेक्स्ट और फ़ोटो वाला क्लिपबोर्ड (पिन, वैकल्पिक ऑटो-क्लीन, एक-एक करके या सब हटाएँ), वैकल्पिक वैज्ञानिक कैलकुलेटर, ModBoard लेआउट, नाम ‘लिक्विड ग्लास’ और शॉर्टकट बदलने का नया एनिमेशन।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_key">ƒx</string>
+    <string name="kb_live_hint">यहाँ टाइप करें: यह असली कीबोर्ड है और सेटिंग बदलते ही बदलता है।</string>
+    <string name="kb_dict_ok">शब्दकोश सक्रिय: %s शब्द।</string>
+    <string name="kb_dict_none">शब्दकोश अभी लोड नहीं हुआ: किसी टेक्स्ट फ़ील्ड में कीबोर्ड खोलें।</string>
+    <string name="news_all_25">कीबोर्ड: एक्सेंट के साथ ऑटो-करेक्शन (voce→você, nao→não), सुझाव, कैलकुलेटर से ही चालू होने वाला वैज्ञानिक कैलकुलेटर, ModBoard लेआउट (Gboard शैली), और नीचे असली कीबोर्ड के साथ लाइव बदलने वाली आकार व रूप सेटिंग।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_sci_on">वैज्ञानिक: चालू</string>
+    <string name="kb_sci_off">वैज्ञानिक: बंद</string>
+    <string name="kb_tools_edit">अनुकूलित करें</string>
+    <string name="kb_tools_done">हो गया</string>
+    <string name="kb_tools_hint">दिखाने/छिपाने के लिए टैप करें और क्रम बदलने के लिए तीर इस्तेमाल करें।</string>
+    <string name="kb_tools_move_left">बाएँ ले जाएँ</string>
+    <string name="kb_tools_move_right">दाएँ ले जाएँ</string>
+    <string name="kb_tools_hide">छिपाएँ</string>
+    <string name="kb_tools_show">दिखाएँ</string>
+    <string name="news_all_26">कीबोर्ड: Gboard जैसी कुंजी स्थिति और आकार (बिना डेड ज़ोन), पड़ोसी कुंजियों से बेहतर सुधार, गलत शब्द पर टैप करने पर सुझाव, अनुकूलन योग्य टूल मेनू और कैलकुलेटर में ‘वैज्ञानिक’ बटन।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tools_pin">बार में पिन करें</string>
+    <string name="kb_tools_unpin">बार से हटाएँ</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_editing_layout">संपादन: %1$s</string>
+    <string name="kb_modboard_note">ModBoard में ठोस कुंजियाँ हैं, काँच नहीं। यहाँ सिर्फ़ पारदर्शिता बदलें (0 = अपारदर्शी)। हर लेआउट अपना आकार और रूप अलग सहेजता है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clip_offer_image">कॉपी की गई फ़ोटो</string>
+    <string name="news_all_27">कीबोर्ड: Gboard जैसे सुझाव (टाइप करते समय दिखते हैं, गलतियाँ सुधारते और एक्सेंट जोड़ते हैं), नया बड़ा शब्दकोश, कॉपी की हुई चीज़ चिपकाने का बटन, टूल को बार में पिन करना, नीचे स्थिर आकार का प्रीव्यू और बिना काँच वाला ModBoard (सिर्फ़ पारदर्शिता), जिसका अपना आकार और रूप है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_design_title">लेआउट, आकार और रूप</string>
+    <string name="kb_cat_look">रूप</string>
+    <string name="kb_cat_typing">टाइपिंग</string>
+    <string name="kb_cat_tools">टूल और बार</string>
+    <string name="news_all_28">कीबोर्ड: सेटिंग श्रेणियों में (हर एक अलग स्क्रीन पर खुलती है), चुने हुए लेआउट पर नियॉन चमक वाला कैरोसेल, अक्षर दबाए रखने पर पहले á फिर ã, पिन किया कैलकुलेटर सीधे कीबोर्ड पर लौटता है, AI इस्तेमाल करने वालों के लिए माइक अपने आप सुधारता है, शॉर्टकट खींचने पर कई एक साथ पार होते हैं और सुझाव बेहतर।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_29">कीबोर्ड: लेआउट, आकार और रूप अलग मेनू में, सेटिंग जैसा एनिमेशन, नंबर दबाए रखने पर कटना बंद, टाइपिंग ज़्यादा स्मूद और é हमेशा पहले।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="perm_shizuku">Shizuku (वैकल्पिक)</string>
+    <string name="perm_shizuku_install">वैकल्पिक: Shizuku से नीचे की सभी अनुमतियाँ एक साथ चालू हो जाती हैं। इंस्टॉल दबाएँ।</string>
+    <string name="perm_shizuku_start">Shizuku इंस्टॉल है पर बंद है। उसे खोलकर सेवा शुरू करें।</string>
+    <string name="perm_shizuku_auth">Shizuku में TecladoIA को अनुमति दें। फिर सब अपने आप चालू हो जाएगा।</string>
+    <string name="perm_shizuku_ready">तैयार: सभी अनुमतियाँ एक साथ चालू करने के लिए सब चालू करें दबाएँ।</string>
+    <string name="perm_shizuku_done">सभी अनुमतियाँ एक साथ चालू हो गईं (माइक, सूचनाएँ, बैटरी, एक्सेसिबिलिटी और कीबोर्ड)।</string>
+    <string name="perm_shizuku_act_install">इंस्टॉल</string>
+    <string name="perm_shizuku_act_auth">अनुमति दें</string>
+    <string name="perm_shizuku_act_all">सब चालू करें</string>
+    <string name="news_all_30">अनुमतियाँ: सूची के ऊपर वैकल्पिक Shizuku, जो माइक, सूचनाएँ, बैटरी, एक्सेसिबिलिटी और कीबोर्ड एक साथ चालू करता है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_voice_polishing">AI से टेक्स्ट ठीक किया जा रहा है…</string>
+    <string name="kb_tool_adjust">समायोजित करें</string>
+    <string name="kb_tool_size">आकार</string>
+    <string name="kb_tool_look">रूप</string>
+    <string name="kb_tool_buttons">बटन</string>
+    <string name="kb_adj_key_height">कुंजी की ऊँचाई</string>
+    <string name="kb_adj_side">बगल का हाशिया</string>
+    <string name="kb_adj_bottom">नीचे का हाशिया</string>
+    <string name="kb_adj_row_gap">पंक्तियों के बीच दूरी</string>
+    <string name="kb_adj_key_gap">कुंजियों के बीच दूरी</string>
+    <string name="kb_adj_font">अक्षर का आकार</string>
+    <string name="kb_adj_transparency">पारदर्शिता</string>
+    <string name="kb_adj_refraction">काँच की चमक</string>
+    <string name="kb_adj_number_row">संख्या पंक्ति</string>
+    <string name="kb_adj_on">चालू</string>
+    <string name="kb_adj_off">बंद</string>
+    <string name="kb_adj_reset">रीसेट</string>
+    <string name="kb_adj_done">पूर्ण</string>
+    <string name="kb_btn_create">बटन बनाएँ</string>
+    <string name="kb_btn_none">अभी कोई बटन नहीं। अपना Pix, ईमेल या तैयार टेक्स्ट बनाएँ: बटन दबाएँ या शॉर्टकट (जैसे ?pix) लिखकर स्पेस दबाएँ।</string>
+    <string name="kb_btn_name">नाम</string>
+    <string name="kb_btn_shortcut">शॉर्टकट</string>
+    <string name="kb_btn_text">टेक्स्ट</string>
+    <string name="kb_btn_name_hint">बटन का नाम (जैसे Pix)</string>
+    <string name="kb_btn_shortcut_hint">शॉर्टकट (जैसे ?pix)</string>
+    <string name="kb_btn_text_hint">डाला जाने वाला टेक्स्ट</string>
+    <string name="kb_btn_save">सहेजें</string>
+    <string name="kb_btn_delete">हटाएँ</string>
+    <string name="kb_btn_invalid">बटन का नाम और टेक्स्ट भरें।</string>
+    <string name="kb_btn_hold_edit">संपादित करने के लिए बटन को दबाए रखें</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_31">कीबोर्ड: AI के साथ बोलकर लिखा टेक्स्ट अब सुधरा हुआ आता है (पहला शब्द दोहराया नहीं जाता); E, I, O, U, A दबाए रखने पर पहले तीव्र उच्चारण चिह्न आता है; बिंदु दबाए रखने पर Gboard के चिह्न खुलते हैं; Enter दबाए रखने और समायोजित/आकार/रूप टूल से कीबोर्ड वहीं बदलें; तैयार टेक्स्ट बटन (Pix, ईमेल…) और ?नाम शॉर्टकट जोड़े गए।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_gboard_light">ColorBoard</string>
+    <string name="kb_layout_gboard_light_sub">हल्का और खुला, और हर चीज़ का रंग आप चुनें: पृष्ठभूमि, कुंजियाँ, अक्षर, Enter और बटन।</string>
+    <string name="kb_layout_rgb">RGB</string>
+    <string name="kb_layout_rgb_sub">लिक्विड ग्लास, चलता RGB फ्रेम और हर कुंजी के नीचे रंगीन रोशनी।</string>
+    <string name="kb_solid_note">इस लेआउट में काँच नहीं, ठोस कुंजियाँ हैं। यहाँ केवल पारदर्शिता बदलें (0 = अपारदर्शी)। हर लेआउट अपना आकार और रूप अलग रखता है।</string>
+    <string name="news_all_32">दो नए लेआउट: Gboard लाइट (हल्का और खुला रूप) और RGB (चलता रंगीन फ्रेम और हर कुंजी के नीचे रोशनी)। Enter दबाए रखने पर अब Gboard की तरह किनारे खींचकर आकार बदल सकते हैं।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_layout_change_look">रूप बदलें</string>
+    <string name="kb_cb_colors_title">ColorBoard के रंग</string>
+    <string name="kb_cb_bg">कीबोर्ड की पृष्ठभूमि</string>
+    <string name="kb_cb_key">अक्षर कुंजियाँ</string>
+    <string name="kb_cb_special">विशेष कुंजियाँ (शिफ्ट, मिटाना…)</string>
+    <string name="kb_cb_enter">Enter कुंजी</string>
+    <string name="kb_cb_text">अक्षर और आइकन</string>
+    <string name="kb_cb_chip">ऊपरी बार के बटन</string>
+    <string name="kb_cb_accent">हाइलाइट (चयनित)</string>
+    <string name="kb_cb_reset">रंग रीसेट करें</string>
+    <string name="kb_cb_hue">रंगत</string>
+    <string name="kb_cb_sat">संतृप्ति</string>
+    <string name="kb_cb_bri">चमक</string>
+    <string name="news_all_33">AI माइक अब बोलते समय ही लिखता है और हर विराम पर सुधारता है। RGB लेआउट अब लिक्विड ग्लास है (पढ़ना आसान)। Gboard लाइट अब ColorBoard है: रूप में सब कुछ का रंग चुनें। Enter से समायोजन अब सटीक है, कूदता नहीं।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_show_hints">कुंजियों पर वर्ण दिखाएँ</string>
+    <string name="kb_show_hints_sub">दबाए रखने पर मिलने वाला पहला वर्ण कुंजी के कोने में दिखाता है (जैसे á, ã, ! @ #)।</string>
+    <string name="news_all_34">हर मेनू में वापस आने पर स्क्रॉल की जगह याद रहती है। अंक दबाए रखने पर PC कीबोर्ड के चिह्न (1!, 2@, 3#…) आते हैं। उच्चारण में कुंजियों पर वर्ण दिखाने का नया स्विच।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_35">शब्द सुझाव अब हर ऐप में काम करते हैं (Instagram, YouTube आदि)। o दबाए रखने पर पहले ó आता है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_tool_virus">वायरस जाँच</string>
+    <string name="kb_virus_title">वायरस स्कैनर</string>
+    <string name="kb_virus_desc">कीबोर्ड से ही VirusTotal द्वारा लिंक और फ़ाइलें जाँचें (टूल्स → वायरस जाँच)। इसके लिए VirusTotal खाता चाहिए। खाता और API कुंजी मुफ़्त हैं।</string>
+    <string name="kb_virus_steps">1) VirusTotal पर मुफ़्त खाता बनाएँ। 2) प्रोफ़ाइल खोलकर API कुंजी कॉपी करें। 3) नीचे पेस्ट करें।</string>
+    <string name="kb_virus_site_signup">मुफ़्त खाता बनाएँ</string>
+    <string name="kb_virus_site_key">मेरी API कुंजी पाएँ</string>
+    <string name="kb_virus_key_label">VirusTotal API कुंजी</string>
+    <string name="kb_virus_save">कुंजी सहेजें</string>
+    <string name="kb_virus_remove">कुंजी हटाएँ</string>
+    <string name="kb_virus_saved">कुंजी सहेजी गई:</string>
+    <string name="kb_virus_need_key">लिंक और फ़ाइलें जाँचने के लिए VirusTotal API कुंजी चाहिए। यह मुफ़्त है, पर खाता ज़रूरी है। \'API सेट करें\' दबाएँ।</string>
+    <string name="kb_virus_config">API सेट करें</string>
+    <string name="kb_virus_get_key">मुफ़्त कुंजी पाएँ</string>
+    <string name="kb_virus_paste">लिंक पेस्ट</string>
+    <string name="kb_virus_type">लिंक लिखें</string>
+    <string name="kb_virus_file">फ़ाइल चुनें</string>
+    <string name="kb_virus_scan">लिंक जाँचें</string>
+    <string name="kb_virus_type_hint">लिंक लिखकर Enter दबाएँ</string>
+    <string name="kb_virus_idle">लिंक पेस्ट/लिखें या जाँचने के लिए फ़ाइल चुनें।</string>
+    <string name="kb_virus_working">जाँच हो रही है… %1$d%%। 1 मिनट तक लग सकता है।</string>
+    <string name="kb_virus_clean">सुरक्षित: %1$d में से किसी एंटीवायरस को समस्या नहीं मिली।</string>
+    <string name="kb_virus_warn">सावधान: %2$d में से %1$d एंटीवायरस ने इसे संदिग्ध बताया।</string>
+    <string name="kb_virus_bad">खतरा: %2$d में से %1$d एंटीवायरस ने ख़तरा पाया। मत खोलें!</string>
+    <string name="kb_virus_report">पूरी रिपोर्ट देखें</string>
+    <string name="kb_virus_err_key">VirusTotal ने कुंजी अस्वीकार की। ऐप में API कुंजी जाँचें।</string>
+    <string name="kb_virus_err_limit">मुफ़्त सीमा पूरी हुई (4 प्रति मिनट, 500 प्रति दिन)। थोड़ी देर बाद कोशिश करें।</string>
+    <string name="kb_virus_err_big">650 MB से बड़ी फ़ाइल VirusTotal स्वीकार नहीं करता।</string>
+    <string name="kb_virus_err_net">कनेक्शन नहीं है या VirusTotal ने जवाब नहीं दिया।</string>
+    <string name="kb_virus_err_other">अभी जाँच नहीं हो सकी। फिर कोशिश करें।</string>
+    <string name="news_all_36">टूल्स में नया: वायरस जाँच। कीबोर्ड से ही VirusTotal से लिंक और फ़ाइलें जाँचें (कीबोर्ड → वायरस स्कैनर में मुफ़्त API कुंजी डालें)। O दबाए रखने पर पहले ó, उसके बगल में ô।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_test">कुंजी जाँचें</string>
+    <string name="kb_virus_test_running">जाँच हो रही है…</string>
+    <string name="kb_virus_test_ok">काम कर रही है! कुंजी मान्य है।</string>
+    <string name="kb_virus_test_bad">VirusTotal ने यह कुंजी अस्वीकार की। जाँचें कि पूरी कॉपी की है।</string>
+    <string name="kb_virus_test_net">VirusTotal से कनेक्ट नहीं हो सका। इंटरनेट जाँचें।</string>
+    <string name="kb_virus_test_other">VirusTotal का अनपेक्षित उत्तर। फिर कोशिश करें (मुफ़्त सीमा हो सकती है)।</string>
+    <string name="kb_virus_undetected">कुछ नहीं मिला</string>
+    <string name="kb_virus_noanswer">कोई उत्तर नहीं</string>
+    <string name="kb_tools_pin_hint">सुझाव: किसी टूल को दबाए रखें तो वह कीबोर्ड बार में पिन हो जाता है।</string>
+    <string name="news_all_37">वायरस जाँच अब कीबोर्ड में सभी एंटीवायरस की सूची दिखाती है (मिले हुए लाल में), ऐप में कुंजी जाँचने का बटन है और लिंक पेस्ट करते ही जाँच होती है। टूल्स में टिप: दबाए रखने पर पिन होता है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_clear_all">सब मिटाएँ</string>
+    <string name="news_all_38">वायरस जाँच: जाँच के दौरान प्रगति पट्टी, लिंक मिटाकर दोबारा जाँचने का ✕ बटन, और फ़ाइल चुनने के बाद पैनल सही लौटता है। लिखते समय सब मिटाने का बटन।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_sending">VirusTotal को फ़ाइल भेजी जा रही है… %1$d%%</string>
+    <string name="kb_virus_err_slow">VirusTotal अभी विश्लेषण कर रहा है। फ़ाइल भेजी जा चुकी है: 1 मिनट बाद फिर चुनें।</string>
+    <string name="news_all_39">वायरस जाँच अब बड़ी फ़ाइलें (APK, APKM, ZIP, RAR, EXE, PDF, Word, Excel, MP3… 650 MB तक) स्वीकार करती है, फ़ाइल का नाम, चरण (भेजना/विश्लेषण) और त्रुटि का कारण दिखाती है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_40">ठीक किया: वायरस जाँच में फ़ाइल चुनने पर अब जाँच सचमुच शुरू होती है (पहले चयन विंडो फ़ाइल दिए बिना बंद हो जाती थी)।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_shot_offer">नए स्क्रीनशॉट पेस्ट के लिए दिखाएँ</string>
+    <string name="kb_shot_offer_sub">स्क्रीनशॉट लेने पर वह कीबोर्ड बार में थंबनेल के साथ पेस्ट के लिए दिखता है। फ़ोटो देखने की अनुमति चाहिए।</string>
+    <string name="kb_tool_keycfg">कुंजी अनुकूलित करें</string>
+    <string name="kb_keycfg_emoji">इमोजी कुंजी</string>
+    <string name="kb_keycfg_period">पूर्ण विराम कुंजी</string>
+    <string name="kb_keycfg_swap">जगह बदलें</string>
+    <string name="kb_keycfg_reset">डिफ़ॉल्ट</string>
+    <string name="kb_keycfg_switch_ime">कीबोर्ड बदलें</string>
+    <string name="news_all_41">सभी लेआउट में पारदर्शिता बंद है। कीबोर्ड पर इमोजी कुंजी दबाए रखकर कोई भी शॉर्टकट चुनें (VirusTotal, स्क्रीनशॉट, घड़ी, आपके बटन) और उसे पूर्ण विराम से बदलें। बैकअप अब API कुंजियों समेत सब सहेजता है। नए स्क्रीनशॉट पेस्ट के लिए बार में दिखते हैं। लिंक लिखते समय वापस बटन, और VirusTotal कुंजी तुरंत जाँची जाती है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_keycfg_hint">स्पेस बार के पास दो हाइलाइट की गई कुंजियों में से एक दबाकर उसका शॉर्टकट चुनें।</string>
+    <string name="kb_keycfg_left">बाईं कुंजी (अल्पविराम के पास)</string>
+    <string name="kb_keycfg_right">दाईं कुंजी (Enter के पास)</string>
+    <string name="news_all_42">कुंजी अनुकूलन आसान हुआ: कीबोर्ड में केवल स्पेस के पास की दो कुंजियाँ सक्रिय रहती हैं, एक दबाकर शॉर्टकट चुनें। टेक्स्ट, लिंक और स्क्रीनशॉट काटने/कॉपी करने पर पेस्ट के लिए बार में दिखते हैं, और काटने के बाद पुराना सुझाव नहीं रहता। कीबोर्ड सक्रिय करने के बाद सही स्क्रीन पर लौटता है।</string>
 </resources>

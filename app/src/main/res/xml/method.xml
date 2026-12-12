@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Teclado proprio do TecladoIA (liquid glass). Sem subtipos: um unico teclado, os idiomas de acento ficam nos ajustes. -->
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.odorizzioficial.tecladoia.ui.MainActivity" />

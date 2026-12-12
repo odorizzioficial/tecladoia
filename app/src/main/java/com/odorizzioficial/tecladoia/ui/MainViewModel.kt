@@ -385,7 +385,7 @@ class MainViewModel(
     /** Exporta as funcoes atuais para um arquivo JSON na pasta Downloads. */
     fun exportPromptsBackup() = viewModelScope.launch {
         _backup.update { it.copy(busy = true, message = null) }
-        when (val result = PromptBackup.export(context, prompts.value)) {
+        when (val result = com.odorizzioficial.tecladoia.data.FullBackup.export(context, settingsRepo, prompts.value)) {
             is BackupResult.Success -> _backup.update {
                 it.copy(
                     busy = false,
@@ -411,8 +411,9 @@ class MainViewModel(
     /** Le o arquivo escolhido pelo usuario e substitui as funcoes atuais por ele. */
     fun importPromptsBackup(uri: Uri) = viewModelScope.launch {
         _backup.update { it.copy(busy = true, message = null) }
-        val items = PromptBackup.import(context, uri)
-        if (items == null) {
+        val parsed = com.odorizzioficial.tecladoia.data.FullBackup.read(context, uri)
+        val items = parsed?.prompts
+        if (parsed == null || items == null) {
             _backup.update {
                 it.copy(
                     busy = false,
@@ -423,6 +424,7 @@ class MainViewModel(
             return@launch
         }
         promptRepo.replaceAll(items)
+        parsed.root?.let { com.odorizzioficial.tecladoia.data.FullBackup.apply(context, settingsRepo, it) }
         _backup.update {
             it.copy(
                 busy = false,

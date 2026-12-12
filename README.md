@@ -2,19 +2,68 @@
 
 <img width="1672" height="941" alt="CapaTecladoIAOdorizzi" src="https://github.com/user-attachments/assets/1c1c8ba2-60f0-40fa-ab6a-a3ca2fc0a83b" />
 
-App Android nativo (Kotlin + Jetpack Compose) que desenha uma **barra de IA direto acima do teclado que você já usa** (Gboard, Samsung Keyboard, etc.), em qualquer app do aparelho. Não troca seu teclado por outro: adiciona um overlay compacto de acessibilidade com atalhos de IA sobre o campo de texto em que você está digitando. Corrige, melhora, traduz, muda o tom, resume, reescreve e dita por voz — tudo aplicado na hora, sem tela de confirmação. Usa a **API do Google Gemini** com a chave da própria pessoa, sem servidor intermediário.
+**Um teclado Android com IA dentro.** Corrija, melhore, traduza, resuma e reescreva o que você digita, ou dite por voz, sem sair do app em que você está. Funciona com a sua chave do **Google Gemini** ou com uma **IA offline** que roda no próprio aparelho, sem servidor intermediário e sem conta.
 
-## ⚡ Na barra, sobre o teclado
+App nativo em Kotlin + Jetpack Compose. Grátis, de código aberto e sem root.
+
+<p align="center">
+  <img src="docs/screenshots/04-assistente.jpg" width="23%" alt="Assistente: motor de IA em uso e estado do serviço">
+  <img src="docs/screenshots/03-funcoes.jpg" width="23%" alt="Minhas funções: seus próprios prompts">
+  <img src="docs/screenshots/01-layout.jpg" width="23%" alt="Teclado: layout Vidro Líquido">
+  <img src="docs/screenshots/02-definicoes.jpg" width="23%" alt="Definições: IA, idiomas, barra e aparência">
+</p>
+
+## ✨ Destaques
+
+- **IA em cada tecla de atalho:** Corrigir, Melhorar, Traduzir, Mudar tom, Resumir e Reescrever, aplicados direto no campo, com **Desfazer** na própria barra.
+- **Ditado por voz com IA:** o texto aparece enquanto você fala e, a cada pausa, o trecho já sai pontuado e corrigido.
+- **Gemini (nuvem) ou IA offline:** use a sua chave do Gemini ou um modelo local (como o Gemma), que funciona sem internet. A chave fica guardada com criptografia no aparelho.
+- **Minhas Funções:** crie os seus próprios prompts, escolha um emoji, fixe na barra e reordene arrastando.
+- **4 layouts de teclado** para escolher no carrossel, cada um com tamanho e aparência próprios.
+- **Ferramentas dentro do teclado:** calculadora, relógio mundial, temporizador, calendário, lembretes, captura de tela, área de transferência e **verificador de vírus** (VirusTotal).
+- **Backup completo** de funções, ajustes e chaves, num único arquivo.
+- **10 idiomas** na interface.
+
+## 🧭 Duas formas de usar
+
+1. **Barra de IA sobre o seu teclado atual** (Gboard, Samsung Keyboard etc.): aparece em qualquer campo de texto, sem trocar de teclado.
+2. **Teclado próprio do app:** ative na aba **Teclado** e a IA fica dentro do teclado, junto das ferramentas e dos layouts abaixo.
+
+## ⌨️ Os layouts
+
+| Layout | Como é |
+|---|---|
+| **Vidro Líquido** | Teclas em vidro líquido, ao estilo do teclado da Google (layout Pixel). |
+| **ModBoard** | Teclas sólidas, com o visual do teclado ModBoard e a sua IA nos atalhos. |
+| **ColorBoard** | Visual claro e arejado, e você escolhe a cor de cada parte em Aparência. |
+| **RGB** | Vidro líquido com moldura RGB que corre em volta e luz colorida embaixo de cada tecla. |
+
+Todos começam com a transparência desligada (você ajusta do seu jeito) e guardam o próprio tamanho e aparência. Deslize no carrossel da aba **Teclado** para ver cada um e toque em **Mudar aparência** para aplicar.
+
+## 🎹 O que o teclado faz
+
+- **Tamanho igual ao do Gboard**, com ajuste livre de altura, espaços e margens. Segure o **Enter** e arraste as bordas para redimensionar na hora.
+- **Sugestões e correção automática** com acentos, em qualquer app. Apagar logo após uma correção devolve a palavra original. Não funcionam em senhas, e-mails e apps de banco.
+- **Acentos ao segurar a tecla**, na ordem que você definir. Os números 1 a 0 dão os símbolos do PC (`1!` `2@` `3#`...).
+- **Modo gestos:** deslizar na barra de espaço move o cursor; deslizar em apagar apaga palavra por palavra.
+- **Teclas personalizáveis ao lado do espaço:** em **Personalizar tecla**, o teclado aparece com só a última fileira ativa e você escolhe qual ferramenta, botão ou símbolo fica nas teclas de emoji e de ponto, ou troca uma pela outra.
+- **Área de transferência:** textos, links e prints copiados ou recortados aparecem na barra para colar, com miniatura do print.
+- **Barra de cima reorganizável:** segure um item e arraste; segure uma ferramenta para fixá-la na barra.
+- **Verificar vírus:** cole um link ou escolha um arquivo (APK, ZIP, RAR, EXE, PDF, Word, Excel, MP3... até 650 MB) e veja a lista de antivírus do VirusTotal, direto no teclado. Precisa de uma chave de API gratuita do VirusTotal (exige conta).
+- **Emojis**, **calculadora**, **relógio mundial** com alarme, **temporizador**, **calendário** e **lembretes** com data e hora.
+- Em campos de senha e apps de banco, a barra de IA some.
+
+## ⚡ A barra de IA
 
 - **Corrigir** — ortografia, gramática e pontuação, sem mudar o sentido.
 - **Melhorar** — deixa o texto mais claro e natural.
-- **Traduzir** — para o idioma configurado em Ajustes.
+- **Traduzir** — para o idioma configurado em Definições.
 - **Mudar tom** — 8 tons: Profissional, Amigável, Casual, Formal, Romântico, Direto, Educado, Criativo.
-- **Resumir** — preserva as informações essenciais. Corrigir, Melhorar, Resumir e Mudar tom mantêm o idioma do texto: o app reconhece em que idioma você escreveu (sem internet) e diz isso à IA. Se você escreveu ou traduziu para o inglês, a correção continua em inglês.
+- **Resumir** — preserva as informações essenciais. Corrigir, Melhorar, Resumir e Mudar tom mantêm o idioma do texto: o app reconhece o idioma em que você escreveu (sem internet) e avisa a IA.
 - **Reescrever** — reescreve seguindo uma instrução padrão.
-- **Voz** — ditado em tempo real: o texto aparece no campo enquanto você fala e, a cada pausa, o trecho que acabou de ser dito já é pontuado e corrigido pela IA (Gemini ou modelo offline). Ao concluir, só o que sobrou sem corrigir passa pela IA.
+- **Voz** — ditado em tempo real, com correção a cada pausa.
 
-Tocar em qualquer atalho aplica o resultado direto no campo, sem passar por tela nenhuma; um **Desfazer** aparece na própria barra logo em seguida. A barra é arrastável — a posição em que você deixar fica salva e volta igual da próxima vez — e tem um modo minimizado, que encolhe tudo em um botão pequeno para não atrapalhar o app por baixo.
+Tocar em qualquer atalho aplica o resultado direto no campo. A barra sobre o seu teclado atual é arrastável, lembra a posição e tem um modo minimizado.
 
 ## 🧩 Minhas Funções
 
@@ -28,10 +77,11 @@ Prompts personalizados, feitos por você.
 
 ## 💾 Backup
 
-Suas funções personalizadas não ficam presas a um aparelho só.
+Tudo o que você configurou fica num único arquivo, e não preso a um aparelho só.
 
-- Em **Ajustes › Backup**, exporte todas de uma vez para um arquivo `.json` salvo direto na pasta **Downloads** do aparelho.
-- Restaure a partir de um arquivo salvo antes — pede confirmação primeiro, já que substitui as funções atuais.
+- Em **Definições › Backup**, exporte de uma vez as suas funções, todos os ajustes do app e do teclado e as chaves de API (Gemini e VirusTotal) para um arquivo `.json` salvo na pasta **Downloads**.
+- Atenção: as chaves vão no arquivo em texto simples. Guarde-o em lugar seguro e não o compartilhe.
+- Restaure a partir de um arquivo salvo antes. O app pede confirmação, já que substitui o que está configurado.
 - Sem nuvem, sem conta: o arquivo é seu, para guardar ou transferir como preferir.
 
 ## 🎨 Interface
@@ -101,6 +151,7 @@ Para publicar uma atualização: aumente o `versionCode` e o `versionName`, gere
 
 ## 🙏 Créditos
 
+- **[WM Keyboard](https://github.com/wasi-master/wmkeyboard)** · MIT — referência para a ideia do vidro líquido do teclado (fundo amostrado pelas teclas, lente na borda e fio de luz). O shader do TecladoIA é próprio.
 - **[Google Gemini API](https://ai.google.dev/)** — o modelo de linguagem por trás de todos os atalhos de IA, usado com a chave gratuita que cada pessoa cria no [Google AI Studio](https://aistudio.google.com/app/apikey).
 - **[LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM)** · Apache License 2.0 — o motor que roda os modelos offline no aparelho.
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** (MIT) pela biblioteca **[Llamatik](https://github.com/ferranpons/Llamatik)** (MIT) — o motor que roda os arquivos `.gguf` no aparelho.
@@ -116,3 +167,22 @@ Feito por **[@odorizzioficial](https://www.youtube.com/@odorizzioficial)**.
 ## 📄 Licença
 
 Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+
+### Área de transferência, calculadora e layouts
+
+- **Área de transferência:** guarda textos, códigos e fotos copiados (só no aparelho). Dá para fixar itens, apagar um por um ("Selecionar") ou tudo de uma vez, e escolher a limpeza automática (nunca, 1 hora, 24 horas, 7 ou 30 dias) em **Teclado › Área de transferência**. Itens fixados nunca são apagados sozinhos, e cópias marcadas como sensíveis não são guardadas.
+- **Calculadora científica:** opcional (desligada por padrão) em **Teclado › Calculadora**: sin, cos, tan, asin/acos/atan, ln, log, √, ∛, xʸ, n!, π, e, graus/radianos.
+- **Layouts:** *Vidro Líquido* e *ModBoard* (teclas sólidas no estilo do Gboard), com a sua IA nos atalhos.
+
+### Créditos do dicionário do teclado
+
+As sugestões, a correção e a digitação por deslizar usam listas de palavras geradas com o [wordfreq](https://github.com/rspeer/wordfreq) (Robyn Speer; dados combinados de várias fontes, licença **CC BY-SA 4.0**), que inclui listas derivadas do projeto [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave, legendas do OpenSubtitles).
+
+### Shizuku (opcional)
+Na lista de permissões há uma linha opcional do [Shizuku](https://shizuku.rikka.app/) (Rikka, licença Apache 2.0, bibliotecas `dev.rikka.shizuku`) que ativa de uma vez microfone, notificações, instalação de atualização, bateria, acessibilidade e o teclado. Sem o Shizuku nada muda: cada permissão continua sendo pedida pelas telas do Android.
+
+### Botões de texto pronto
+Em Ferramentas > Botões o teclado guarda textos prontos (Pix, e-mail, endereço...). Toque no botão para inserir, ou digite o atalho (padrão `?nome`, ex.: `?pix`) e dê espaço: o atalho vira o texto. Segurar o Enter ou usar Ferramentas > Ajustar, Tamanho e Aparência muda o teclado ali mesmo.
+
+### Layouts
+Vidro Líquido, ModBoard, ColorBoard (você escolhe a cor de tudo em Aparência) e RGB (vidro líquido com moldura colorida animada e luz embaixo de cada tecla). Cada layout guarda o próprio tamanho e aparência. Segurar o Enter redimensiona o teclado arrastando as bordas, como no Gboard.
