@@ -126,6 +126,21 @@ fun KeyboardScreen(modifier: Modifier = Modifier) {
     var test by remember { mutableStateOf("") }
     val savedPrompts by AppGraph.prompts.prompts.collectAsState(initial = emptyList())
 
+    // Print novo na barra vem ligado por padrao: na primeira vez que a aba abre, ja pede a permissao de fotos.
+    val shotPermTop = if (android.os.Build.VERSION.SDK_INT >= 33) android.Manifest.permission.READ_MEDIA_IMAGES
+    else android.Manifest.permission.READ_EXTERNAL_STORAGE
+    val shotAskLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
+    ) { granted -> KeyboardPrefs.putBool(context, "shot_offer", granted) }
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        if (!KeyboardPrefs.getBool(context, "shot_asked", false) &&
+            androidx.core.content.ContextCompat.checkSelfPermission(context, shotPermTop) != android.content.pm.PackageManager.PERMISSION_GRANTED
+        ) {
+            KeyboardPrefs.putBool(context, "shot_asked", true)
+            shotAskLauncher.launch(shotPermTop)
+        }
+    }
+
     // Ao voltar dos ajustes do Android, confere de novo se o teclado ficou ativo.
     val owner = LocalLifecycleOwner.current
     DisposableEffect(owner) {
@@ -326,6 +341,14 @@ fun KeyboardScreen(modifier: Modifier = Modifier) {
                 checked = cfg.numberRow,
                 onCheckedChange = { change(cfg.copy(numberRow = it)) }
             )
+            ToggleRow(
+                title = stringResource(R.string.kb_emoji_row),
+                subtitle = stringResource(R.string.kb_emoji_row_sub),
+                icon = Icons.Rounded.Keyboard,
+                fullText = true,
+                checked = cfg.emojiRow,
+                onCheckedChange = { change(cfg.copy(emojiRow = it)) }
+            )
             Box(Modifier.padding(16.dp)) {
                 AuroraButton(
                     text = stringResource(R.string.kb_size_reset),
@@ -338,6 +361,9 @@ fun KeyboardScreen(modifier: Modifier = Modifier) {
             LayoutBadge(cfg.style)
             if (cfg.style == KeyboardStyle.GBOARD_LIGHT) {
                 ColorBoardSection(cfg) { change(it) }
+            }
+            if (cfg.style == KeyboardStyle.PIXEL_GLASS) {
+                EnterKeySection(cfg) { change(it) }
             }
             if (!cfg.style.solid) {
                 SliderRow(stringResource(R.string.kb_refraction), cfg.refraction, 0f..1f) {
@@ -598,6 +624,7 @@ private fun ClipboardSection() {
         title = stringResource(R.string.kb_shot_offer),
         subtitle = stringResource(R.string.kb_shot_offer_sub),
         icon = Icons.Rounded.ContentPaste,
+        fullText = true,
         checked = shotOn,
         onCheckedChange = {
             if (!it) { shotOn = false; KeyboardPrefs.putBool(context, "shot_offer", false) }
@@ -610,6 +637,7 @@ private fun ClipboardSection() {
         title = stringResource(R.string.kb_clip_switch),
         subtitle = stringResource(R.string.kb_clip_switch_sub),
         icon = Icons.Rounded.ContentPaste,
+        fullText = true,
         checked = enabled,
         onCheckedChange = { enabled = it; ClipStore.setEnabled(context, it) }
     )

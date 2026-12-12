@@ -923,4 +923,16 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_43">Vérifier les virus : quand VirusTotal est lent, le clavier affiche les secondes d\'attente et une barre continue pour montrer que rien n\'est bloqué.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_emoji_row">Emojis récents au-dessus des chiffres</string>
+    <string name="kb_emoji_row_sub">Une rangée en haut du clavier avec les derniers emojis utilisés, à toucher directement.</string>
+    <string name="kb_enter_title">Touche Entrée</string>
+    <string name="kb_enter_default">Par défaut</string>
+    <string name="kb_enter_glass">Verre</string>
+    <string name="kb_enter_color">Couleur</string>
+    <string name="kb_enter_pick">Choisir la couleur d’Entrée</string>
+    <string name="kb_enter_rgb">Entrée en RGB</string>
+    <string name="kb_enter_rgb_sub">Bordure et lumière colorées qui parcourent Entrée, comme dans la disposition RGB.</string>
+    <string name="news_all_44">Alarmes et rappels ont maintenant une heure numérique (n’importe quelle minute) et des interrupteurs son et vibration. Le clavier ajoute une rangée d’emojis récents au-dessus des chiffres et, en Verre liquide, Entrée peut avoir sa couleur, rester en verre ou avoir une lumière RGB. L’offre de capture est activée par défaut et les textes du presse-papiers s’affichent en entier.</string>
 </resources>

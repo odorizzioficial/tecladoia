@@ -85,6 +85,12 @@ class SkinPalette(
             Color(0xFF1A1C1F), Color(0xFF33373C), Color(0xFF3B4858), Color(0xFF4A6FA5), Color(0xFF2D3035),
             Color(0xFF3E5C94), Color(0xFFF2F2F7), Color(0xFFF2F2F7), Color(0xFF2C2E33)
         )
+        /** Vidro Liquido com so a tecla Enter em modo RGB. */
+        val GLASS_ENTER_RGB = SkinPalette(
+            Color(0xFF1A1C1F), Color(0xFF33373C), Color(0xFF3B4858), Color(0xFF4A6FA5), Color(0xFF2D3035),
+            Color(0xFF3E5C94), Color(0xFFF2F2F7), Color(0xFFF2F2F7), Color(0xFF2C2E33),
+            rgb = true
+        )
         val MODBOARD = SkinPalette(
             Color(0xFF1A1C1F), Color(0xFF33373C), Color(0xFF3B4858), Color(0xFF4A6FA5), Color(0xFF2D3035),
             Color(0xFF3E5C94), Color(0xFFF2F2F7), Color(0xFFF2F2F7), Color(0xFF2C2E33)

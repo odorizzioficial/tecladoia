@@ -139,7 +139,8 @@ fun KeyboardRoot(state: KbState, actions: KbActions, windowBlur: Boolean, inPrev
     val solid = cfg.style.solid
     val pal = SkinPalette.of(cfg.style, cfg.cb)
     val rgbOn = pal.rgb
-    val rgbPhase: androidx.compose.runtime.State<Float>? = if (rgbOn) {
+    val enterRgbOn = cfg.style == com.odorizzioficial.tecladoia.keyboard.KeyboardStyle.PIXEL_GLASS && cfg.enterRgb
+    val rgbPhase: androidx.compose.runtime.State<Float>? = if (rgbOn || enterRgbOn) {
         androidx.compose.animation.core.rememberInfiniteTransition(label = "rgb").animateFloat(
             initialValue = 0f,
             targetValue = 1f,

@@ -215,24 +215,15 @@ private fun AlarmsTab() {
     var minute by remember { mutableStateOf(0) }
 
     Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Row(
-            Modifier.fillMaxWidth().height(48.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp)
-        ) {
-            ToolButton("−", Modifier.width(40.dp).fillMaxSize(), onClick = { hour = (hour + 23) % 24 })
-            Text("%02d".format(hour), color = ToolText, fontSize = 26.sp)
-            ToolButton("+", Modifier.width(40.dp).fillMaxSize(), onClick = { hour = (hour + 1) % 24 })
-            Text(":", color = ToolText, fontSize = 26.sp)
-            ToolButton("−", Modifier.width(40.dp).fillMaxSize(), onClick = { minute = (minute + 55) % 60 })
-            Text("%02d".format(minute), color = ToolText, fontSize = 26.sp)
-            ToolButton("+", Modifier.width(40.dp).fillMaxSize(), onClick = { minute = (minute + 5) % 60 })
+        DigitalTimeEntry(hour, minute) { h, m -> hour = h; minute = m }
+        Row(Modifier.fillMaxWidth().height(38.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             ToolButton(
                 stringResource(R.string.kb_alarm_set), Modifier.weight(1f).fillMaxSize(),
-                accent = true, fontSize = 14,
+                accent = true, fontSize = 15,
                 onClick = { alarms = Alarms.add(context, hour, minute) }
             )
         }
+        SoundVibrateRow(Alarms.PREF_ALARM_SOUND, Alarms.PREF_ALARM_VIBRATE)
         if (alarms.isEmpty()) {
             Text(
                 stringResource(R.string.kb_alarm_none), color = ToolText.copy(alpha = 0.6f),

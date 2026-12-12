@@ -923,4 +923,16 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_43">바이러스 검사: VirusTotal이 느릴 때 대기 시간(초)과 계속 움직이는 막대를 보여 줘서 멈춘 것이 아님을 알 수 있습니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_emoji_row">숫자 위에 최근 이모지</string>
+    <string name="kb_emoji_row_sub">키보드 맨 위에 최근 사용한 이모지를 보여 주어 바로 누를 수 있습니다.</string>
+    <string name="kb_enter_title">Enter 키</string>
+    <string name="kb_enter_default">기본</string>
+    <string name="kb_enter_glass">유리</string>
+    <string name="kb_enter_color">색상</string>
+    <string name="kb_enter_pick">Enter 키 색상 선택</string>
+    <string name="kb_enter_rgb">Enter 키 RGB</string>
+    <string name="kb_enter_rgb_sub">RGB 레이아웃처럼 Enter 키에 색 테두리와 빛이 흐릅니다.</string>
+    <string name="news_all_44">알람과 미리 알림에 디지털 시간 입력(1분 단위)과 소리·진동 스위치가 생겼습니다. 숫자 위에 최근 이모지 줄이 추가되었고, 리퀴드 글래스에서는 Enter 키의 색을 바꾸거나 유리·RGB로 쓸 수 있습니다. 스크린샷 제안은 기본으로 켜지고 클립보드 글은 전체가 보입니다.</string>
 </resources>

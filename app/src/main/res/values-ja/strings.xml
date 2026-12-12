@@ -923,4 +923,16 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_43">ウイルス確認：VirusTotalが遅いときは、待機秒数と動き続けるバーを表示し、止まっていないことが分かります。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_emoji_row">数字の上に最近使った絵文字</string>
+    <string name="kb_emoji_row_sub">キーボードの上に最近使った絵文字を並べ、そのままタップできます。</string>
+    <string name="kb_enter_title">Enterキー</string>
+    <string name="kb_enter_default">標準</string>
+    <string name="kb_enter_glass">ガラス</string>
+    <string name="kb_enter_color">色</string>
+    <string name="kb_enter_pick">Enterキーの色を選ぶ</string>
+    <string name="kb_enter_rgb">EnterキーをRGBに</string>
+    <string name="kb_enter_rgb_sub">RGBレイアウトのように、Enterキーに色付きの枠と光が流れます。</string>
+    <string name="news_all_44">アラームとリマインダーはデジタル入力（1分刻み）になり、音と振動のスイッチを追加。キーボードの数字の上に最近の絵文字の行を追加し、リキッドガラスではEnterキーの色を変えたり、ガラスやRGBにできます。スクショの提案は初期でオン、クリップボードの文章は全文表示になりました。</string>
 </resources>

@@ -46,6 +46,10 @@ object Alarms {
     const val PREF_TIMER_SOUND_ON = "timer_sound_on"
     const val PREF_TIMER_VIBRATE_ON = "timer_vibrate_on"
     const val PREF_TIMER_SOUND_URI = "timer_sound_uri"
+    const val PREF_ALARM_SOUND = "alarm_sound_on"
+    const val PREF_ALARM_VIBRATE = "alarm_vibrate_on"
+    const val PREF_REM_SOUND = "reminder_sound_on"
+    const val PREF_REM_VIBRATE = "reminder_vibrate_on"
 
     fun load(context: Context): List<AlarmItem> =
         KeyboardPrefs.getString(context, KEY_ALARMS).split(';').mapNotNull { part ->
@@ -280,10 +284,16 @@ class AlarmReceiver : BroadcastReceiver() {
             Alarms.ACTION_ALARM -> {
                 // Disparo unico: depois de tocar, o alarme fica desligado.
                 Alarms.setEnabled(context, id, false)
+                // Som e vibracao seguem as chaves do painel de alarmes (ligadas por padrao).
+                Alarms.ring(
+                    context, KeyboardPrefs.getBool(context, Alarms.PREF_ALARM_SOUND, true),
+                    KeyboardPrefs.getBool(context, Alarms.PREF_ALARM_VIBRATE, true), ""
+                )
                 Alarms.notifyRing(
                     context, id,
                     context.getString(R.string.kb_alarm_title),
-                    context.getString(R.string.kb_alarm_ring)
+                    context.getString(R.string.kb_alarm_ring),
+                    quiet = true
                 )
             }
 
@@ -305,10 +315,15 @@ class AlarmReceiver : BroadcastReceiver() {
             Alarms.ACTION_REMINDER -> {
                 val item = Alarms.loadReminders(context).firstOrNull { it.id == id }
                 Alarms.removeReminder(context, id)
+                Alarms.ring(
+                    context, KeyboardPrefs.getBool(context, Alarms.PREF_REM_SOUND, true),
+                    KeyboardPrefs.getBool(context, Alarms.PREF_REM_VIBRATE, true), ""
+                )
                 Alarms.notifyRing(
                     context, 9500 + id,
                     context.getString(R.string.kb_reminder_notif_title),
-                    item?.text.orEmpty()
+                    item?.text.orEmpty(),
+                    quiet = true
                 )
             }
         }

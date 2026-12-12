@@ -923,4 +923,16 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_43">Verificare viruși: când VirusTotal întârzie, tastatura arată secundele de așteptare și o bară continuă, ca să știi că nu s-a blocat.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_emoji_row">Emoji recente deasupra cifrelor</string>
+    <string name="kb_emoji_row_sub">Un rând sus pe tastatură cu ultimele emoji folosite, pentru a le atinge direct.</string>
+    <string name="kb_enter_title">Tasta Enter</string>
+    <string name="kb_enter_default">Implicit</string>
+    <string name="kb_enter_glass">Sticlă</string>
+    <string name="kb_enter_color">Culoare</string>
+    <string name="kb_enter_pick">Alege culoarea Enter</string>
+    <string name="kb_enter_rgb">Enter RGB</string>
+    <string name="kb_enter_rgb_sub">Contur și lumină colorate care aleargă pe Enter, ca în aspectul RGB.</string>
+    <string name="news_all_44">Alarmele și mementourile au acum oră digitală (orice minut) și comutatoare pentru sunet și vibrație. Tastatura are un rând de emoji recente peste cifre, iar în Sticlă lichidă Enter poate avea culoare proprie, rămâne din sticlă sau are lumină RGB. Oferta de captură e activă implicit, iar textele din Clipboard apar complet.</string>
 </resources>

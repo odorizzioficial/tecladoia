@@ -731,7 +731,7 @@
     <string name="kb_clip_ttl_7d">7 dias</string>
     <string name="kb_clip_ttl_30d">30 dias</string>
     <string name="kb_clip_note">Itens fixados nunca são apagados sozinhos. Tudo fica só neste aparelho. Cópias marcadas como sensíveis (como senhas de gerenciadores) não são guardadas.</string>
-    <string name="kb_clip_count">%d itens guardados</string>
+    <string name="kb_clip_count">Itens guardados: %d</string>
     <string name="kb_clip_clear_everything">Apagar tudo (inclusive fixados)</string>
     <string name="kb_calc_title">Calculadora</string>
     <string name="kb_sci_switch">Calculadora científica</string>
@@ -942,4 +942,16 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_43">Verificar vírus: quando o VirusTotal demora, o teclado mostra os segundos de espera e uma barra contínua, para você saber que não travou.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_emoji_row">Emojis recentes sobre os números</string>
+    <string name="kb_emoji_row_sub">Uma fileira no alto do teclado com os últimos emojis que você usou, para tocar direto.</string>
+    <string name="kb_enter_title">Tecla Enter</string>
+    <string name="kb_enter_default">Padrão</string>
+    <string name="kb_enter_glass">Vidro</string>
+    <string name="kb_enter_color">Cor</string>
+    <string name="kb_enter_pick">Escolher a cor do Enter</string>
+    <string name="kb_enter_rgb">Enter com RGB</string>
+    <string name="kb_enter_rgb_sub">Moldura e luz coloridas que correm no Enter, como no layout RGB.</string>
+    <string name="news_all_44">Alarmes e lembretes agora têm hora digital (qualquer minuto, não só de 5 em 5) e chaves de som e vibração. O teclado ganhou uma fileira de emojis recentes sobre os números e, no Vidro Líquido, o Enter pode ter cor própria, ficar em vidro ou ter luz RGB. O aviso de print vem ligado por padrão e os textos da Área de transferência aparecem inteiros.</string>
 </resources>

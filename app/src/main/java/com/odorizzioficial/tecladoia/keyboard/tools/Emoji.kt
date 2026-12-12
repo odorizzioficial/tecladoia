@@ -80,13 +80,34 @@ private val GROUPS = listOf(
 
 private const val RECENT_KEY = "emoji_recent"
 
+/** Emojis usados por ultimo (o painel de emojis e a fileira sobre os numeros usam a mesma lista). */
+object EmojiRecents {
+    var list by androidx.compose.runtime.mutableStateOf<List<String>>(emptyList())
+        private set
+    private var loaded = false
+
+    fun load(context: android.content.Context) {
+        if (loaded) return
+        loaded = true
+        list = KeyboardPrefs.getString(context, RECENT_KEY).split(' ').filter { it.isNotBlank() }
+    }
+
+    fun add(context: android.content.Context, e: String) {
+        load(context)
+        list = (listOf(e) + list.filter { it != e }).take(32)
+        KeyboardPrefs.putString(context, RECENT_KEY, list.joinToString(" "))
+    }
+
+    /** Emojis de partida enquanto a pessoa ainda nao usou nenhum. */
+    val STARTERS = listOf("😀", "😂", "❤️", "👍", "🙏", "😍", "😭", "😊", "🔥", "🎉")
+}
+
 /** Painel de emojis (como o do Gboard): categorias em cima, grade embaixo e recentes. */
 @Composable
 fun EmojiPanel(actions: KbActions) {
     val context = LocalContext.current
-    var recents by remember {
-        mutableStateOf(KeyboardPrefs.getString(context, RECENT_KEY).split(' ').filter { it.isNotBlank() })
-    }
+    EmojiRecents.load(context)
+    val recents = EmojiRecents.list
     val scrolls = LocalPanelScrolls.current
     var tab by remember { mutableStateOf(scrolls.emojiTab ?: if (recents.isEmpty()) 1 else 0) }
     scrolls.emojiTab = tab
@@ -133,9 +154,7 @@ fun EmojiPanel(actions: KbActions) {
                             .clickable {
                                 actions.onHaptic()
                                 actions.onText(e)
-                                val next = (listOf(e) + recents.filter { it != e }).take(32)
-                                recents = next
-                                KeyboardPrefs.putString(context, RECENT_KEY, next.joinToString(" "))
+                                EmojiRecents.add(context, e)
                             },
                         contentAlignment = Alignment.Center
                     ) {

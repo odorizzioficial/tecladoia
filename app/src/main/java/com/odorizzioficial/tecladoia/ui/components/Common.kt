@@ -103,6 +103,7 @@ fun SettingRow(
     icon: ImageVector,
     modifier: Modifier = Modifier,
     onClick: (() -> Unit)? = null,
+    fullText: Boolean = false,
     trailing: @Composable () -> Unit = {}
 ) {
     val base = Modifier
@@ -122,7 +123,7 @@ fun SettingRow(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurface,
-                maxLines = 1,
+                maxLines = if (fullText) Int.MAX_VALUE else 1,
                 overflow = TextOverflow.Ellipsis
             )
             if (subtitle != null) {
@@ -130,7 +131,7 @@ fun SettingRow(
                     text = subtitle,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 2,
+                    maxLines = if (fullText) Int.MAX_VALUE else 2,
                     overflow = TextOverflow.Ellipsis
                 )
             }
@@ -147,13 +148,15 @@ fun ToggleRow(
     icon: ImageVector,
     checked: Boolean,
     onCheckedChange: (Boolean) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    fullText: Boolean = false
 ) {
     SettingRow(
         title = title,
         subtitle = subtitle,
         icon = icon,
         modifier = modifier,
+        fullText = fullText,
         onClick = { onCheckedChange(!checked) }
     ) {
         Switch(

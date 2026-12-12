@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
@@ -118,7 +120,7 @@ fun ColorBoardSection(cfg: KeyboardConfig, onChange: (KeyboardConfig) -> Unit) {
 /** Seletor simples: cores prontas e tres controles (cor, intensidade e brilho). */
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
-private fun ColorPickDialog(initial: Int, title: String, onPick: (Int) -> Unit, onClose: () -> Unit) {
+internal fun ColorPickDialog(initial: Int, title: String, onPick: (Int) -> Unit, onClose: () -> Unit) {
     val hsv = remember { FloatArray(3).also { android.graphics.Color.colorToHSV(initial, it) } }
     var h by remember { mutableFloatStateOf(hsv[0]) }
     var s by remember { mutableFloatStateOf(hsv[1]) }
@@ -168,4 +170,60 @@ private fun ColorPickDialog(initial: Int, title: String, onPick: (Int) -> Unit, 
         },
         confirmButton = { TextButton(onClick = onClose) { Text(stringResource(R.string.common_ok)) } }
     )
+}
+
+/** Vidro Liquido: cor da tecla Enter (padrao, vidro ou qualquer cor) e o modo RGB. */
+@Composable
+fun EnterKeySection(cfg: KeyboardConfig, onChange: (KeyboardConfig) -> Unit) {
+    var picking by remember { mutableStateOf(false) }
+    Text(
+        stringResource(R.string.kb_enter_title),
+        style = MaterialTheme.typography.titleSmall,
+        color = MaterialTheme.colorScheme.onSurface,
+        modifier = Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp)
+    )
+    val options = listOf(0 to R.string.kb_enter_default, 1 to R.string.kb_enter_glass, 2 to R.string.kb_enter_color)
+    Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        options.forEach { (mode, label) ->
+            androidx.compose.material3.FilterChip(
+                selected = cfg.enterMode == mode,
+                onClick = {
+                    onChange(cfg.copy(enterMode = mode))
+                    if (mode == 2) picking = true
+                },
+                label = { Text(stringResource(label)) }
+            )
+        }
+    }
+    if (cfg.enterMode == 2) {
+        Row(
+            Modifier.fillMaxWidth().clickable { picking = true }.padding(horizontal = 16.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                stringResource(R.string.kb_enter_pick), style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurface, modifier = Modifier.weight(1f)
+            )
+            Box(
+                Modifier.size(30.dp).clip(CircleShape).background(Color(cfg.enterColor))
+                    .border(1.dp, MaterialTheme.colorScheme.outline, CircleShape)
+            )
+        }
+    }
+    com.odorizzioficial.tecladoia.ui.components.ToggleRow(
+        title = stringResource(R.string.kb_enter_rgb),
+        subtitle = stringResource(R.string.kb_enter_rgb_sub),
+        icon = Icons.Rounded.Palette,
+        fullText = true,
+        checked = cfg.enterRgb,
+        onCheckedChange = { onChange(cfg.copy(enterRgb = it)) }
+    )
+    if (picking) {
+        ColorPickDialog(
+            initial = cfg.enterColor,
+            title = stringResource(R.string.kb_enter_pick),
+            onPick = { onChange(cfg.copy(enterMode = 2, enterColor = it)) },
+            onClose = { picking = false }
+        )
+    }
 }

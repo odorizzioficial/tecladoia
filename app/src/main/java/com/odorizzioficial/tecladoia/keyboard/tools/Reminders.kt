@@ -2,6 +2,8 @@ package com.odorizzioficial.tecladoia.keyboard.tools
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -106,12 +108,12 @@ fun RemindersPanel(state: KbState, actions: KbActions) {
     val maxDay = YearMonth.of(state.remYear, state.remMonth).lengthOfMonth()
     val thisYear = LocalDateTime.now().year
     Column(
-        Modifier.fillMaxSize().padding(horizontal = 8.dp, vertical = 2.dp),
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 8.dp, vertical = 2.dp),
         verticalArrangement = Arrangement.spacedBy(4.dp)
     ) {
         ToolButton(
             if (state.remNote.isBlank()) stringResource(R.string.kb_reminder_note_hint) else state.remNote,
-            Modifier.fillMaxWidth().height(38.dp), accent = state.remNote.isNotBlank(), fontSize = 14,
+            Modifier.fillMaxWidth().height(44.dp), accent = state.remNote.isNotBlank(), fontSize = 14,
             onClick = {
                 state.inputText = state.remNote
                 state.typingHint = R.string.kb_reminder_note_hint
@@ -128,13 +130,9 @@ fun RemindersPanel(state: KbState, actions: KbActions) {
             MiniStepper(stringResource(R.string.kb_reminder_year), state.remYear.toString(), Modifier.weight(1.3f),
                 { state.remYear = maxOf(thisYear, state.remYear - 1) },
                 { state.remYear = minOf(thisYear + 10, state.remYear + 1) })
-            MiniStepper(stringResource(R.string.kb_reminder_hour), "%02d".format(state.remHour), Modifier.weight(1f),
-                { state.remHour = (state.remHour + 23) % 24 },
-                { state.remHour = (state.remHour + 1) % 24 })
-            MiniStepper(stringResource(R.string.kb_reminder_minute), "%02d".format(state.remMinute), Modifier.weight(1f),
-                { state.remMinute = (state.remMinute + 55) % 60 },
-                { state.remMinute = (state.remMinute + 5) % 60 })
         }
+        DigitalTimeEntry(state.remHour, state.remMinute) { h, m -> state.remHour = h; state.remMinute = m }
+        SoundVibrateRow(Alarms.PREF_REM_SOUND, Alarms.PREF_REM_VIBRATE)
         if (error) {
             Text(
                 stringResource(R.string.kb_reminder_invalid), color = Color(0xFFFF8A80),

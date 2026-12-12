@@ -49,6 +49,13 @@ data class KeyboardConfig(
     val cedillaKey: Boolean = false,
     val cedillaAuto: Boolean = true,
     val numberRow: Boolean = true,
+    /** Fileira de emojis recentes acima dos numeros. */
+    val emojiRow: Boolean = false,
+    /** Tecla Enter do Vidro Liquido: 0 = padrao (azul), 1 = vidro, 2 = cor escolhida. */
+    val enterMode: Int = 0,
+    val enterColor: Int = 0xFF6EA8FF.toInt(),
+    /** Enter com moldura e luz RGB, como no layout RGB. */
+    val enterRgb: Boolean = false,
     val haptics: Boolean = true,
     val aiBar: Boolean = true,
     val tools: Boolean = true,
@@ -165,6 +172,10 @@ object KeyboardPrefs {
             cedillaKey = p.getBoolean("cedilla_key", false),
             cedillaAuto = p.getBoolean("cedilla_auto", true),
             haptics = p.getBoolean("haptics", true),
+            emojiRow = p.getBoolean("emoji_row", false),
+            enterMode = p.getInt("enter_mode", 0),
+            enterColor = p.getInt("enter_color", 0xFF6EA8FF.toInt()),
+            enterRgb = p.getBoolean("enter_rgb", false),
             aiBar = p.getBoolean("ai_bar", true),
             tools = p.getBoolean("tools", true),
             gestures = p.getBoolean("gestures", true),
@@ -229,6 +240,10 @@ object KeyboardPrefs {
             .putBoolean("cedilla_auto", c.cedillaAuto)
             .putBoolean(k("number_row"), c.numberRow)
             .putBoolean("haptics", c.haptics)
+            .putBoolean("emoji_row", c.emojiRow)
+            .putInt("enter_mode", c.enterMode)
+            .putInt("enter_color", c.enterColor)
+            .putBoolean("enter_rgb", c.enterRgb)
             .putBoolean("ai_bar", c.aiBar)
             .putBoolean("tools", c.tools)
             .putFloat(k("refraction"), c.refraction)

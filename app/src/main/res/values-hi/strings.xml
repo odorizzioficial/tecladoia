@@ -923,4 +923,16 @@
 
     <!-- Teclado 1.5.1 -->
     <string name="news_all_43">वायरस जाँच: VirusTotal धीमा होने पर कीबोर्ड इंतज़ार के सेकंड और चलती पट्टी दिखाता है, ताकि पता रहे कि अटका नहीं है।</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_emoji_row">संख्याओं के ऊपर हाल के इमोजी</string>
+    <string name="kb_emoji_row_sub">कीबोर्ड के ऊपर हाल में इस्तेमाल किए इमोजी की एक पंक्ति, सीधे दबाने के लिए।</string>
+    <string name="kb_enter_title">Enter कुंजी</string>
+    <string name="kb_enter_default">डिफ़ॉल्ट</string>
+    <string name="kb_enter_glass">काँच</string>
+    <string name="kb_enter_color">रंग</string>
+    <string name="kb_enter_pick">Enter का रंग चुनें</string>
+    <string name="kb_enter_rgb">RGB Enter कुंजी</string>
+    <string name="kb_enter_rgb_sub">RGB लेआउट की तरह Enter पर रंगीन किनारा और रोशनी चलती है।</string>
+    <string name="news_all_44">अलार्म और रिमाइंडर में अब डिजिटल समय (कोई भी मिनट) और ध्वनि-कंपन स्विच हैं। कीबोर्ड में अंकों के ऊपर हाल के इमोजी की पंक्ति जुड़ी है, और लिक्विड ग्लास में Enter का अपना रंग, काँच या RGB रोशनी हो सकती है। स्क्रीनशॉट सुझाव डिफ़ॉल्ट रूप से चालू है और क्लिपबोर्ड का पाठ पूरा दिखता है।</string>
 </resources>

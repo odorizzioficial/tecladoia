@@ -1,6 +1,7 @@
 package com.odorizzioficial.tecladoia.keyboard.ui
 
 import android.os.SystemClock
+import com.odorizzioficial.tecladoia.keyboard.tools.EmojiRecents
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.waitForUpOrCancellation
@@ -40,6 +41,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import com.odorizzioficial.tecladoia.keyboard.KeyboardStyle
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.Path
@@ -209,7 +212,7 @@ private suspend fun AwaitPointerEventScope.waitEnd(timeoutMs: Long): Wait {
 fun keysAreaHeightDp(cfg: KeyboardConfig): Int = keysAreaHeightF(cfg).let { Math.ceil(it.toDouble()).toInt() }
 
 private fun keysAreaHeightF(cfg: KeyboardConfig): Float {
-    val rows = if (cfg.numberRow) 5 else 4
+    val rows = (if (cfg.numberRow) 5 else 4) + (if (cfg.emojiRow) 1 else 0)
     return rows * (cfg.keyHeightDp + cfg.rowGapDp) + padTopDp(cfg) + padBottomDp(cfg)
 }
 
@@ -312,6 +315,22 @@ fun KeysArea(state: KbState, actions: KbActions, modifier: Modifier = Modifier) 
         ) {
           CompositionLocalProvider(LocalKeyGap provides KeyGap(cfg.keyGapDp.dp, cfg.rowGapDp.dp)) {
             val shifted = state.shift != ShiftMode.OFF
+            if (cfg.emojiRow) {
+                // Emojis recentes sobre os numeros (e sobre os simbolos).
+                val ctx = androidx.compose.ui.platform.LocalContext.current
+                EmojiRecents.load(ctx)
+                val recent = EmojiRecents.list
+                val shown = (recent + EmojiRecents.STARTERS.filter { it !in recent }).take(10)
+                KeyRow(cfg) {
+                    shown.forEach { e ->
+                        ActionKey(
+                            weight = 1f, height = keyH, env = env, actions = actions,
+                            onTap = { actions.onText(e); EmojiRecents.add(ctx, e) },
+                            tint = Color.White.copy(alpha = 0.06f), text = e, textSp = 20
+                        )
+                    }
+                }
+            }
             if (state.layer == Layer.LETTERS) {
                 if (cfg.numberRow) {
                     KeyRow(cfg) {
@@ -393,9 +412,21 @@ fun KeysArea(state: KbState, actions: KbActions, modifier: Modifier = Modifier) 
                     EnterKind.DONE, EnterKind.GO -> Icons.Rounded.Check
                     else -> Icons.AutoMirrored.Rounded.KeyboardReturn
                 }
+                // Vidro Liquido: o Enter pode ter cor propria, ficar em vidro ou ter a luz RGB.
+                val glassSkin = cfg.style == KeyboardStyle.PIXEL_GLASS
+                val enterTint = if (!glassSkin) ENTER_TINT else when (cfg.enterMode) {
+                    1 -> Color.White.copy(alpha = 0.07f)
+                    2 -> Color(cfg.enterColor).copy(alpha = 0.75f)
+                    else -> ENTER_TINT
+                }
+                val enterEnv = if (glassSkin && cfg.enterRgb && env.rgbPhase != null) GlassEnv(
+                    env.backdrop, env.refraction, env.keyAlpha, env.solid,
+                    palette = SkinPalette.GLASS_ENTER_RGB, rgbPhase = env.rgbPhase, spanPx = env.spanPx
+                ) else env
+                val enterInk = if (glassSkin && cfg.enterMode == 2 && Color(cfg.enterColor).luminance() > 0.6f) Color(0xFF1B1B1B) else null
                 ActionKey(
-                    weight = 1.5f, height = keyH, env = env, icon = enterIcon,
-                    tint = ENTER_TINT, actions = actions, onTap = actions::onEnter, lift = 0.08f,
+                    weight = 1.5f, height = keyH, env = enterEnv, icon = enterIcon, inkOverride = enterInk,
+                    tint = enterTint, actions = actions, onTap = actions::onEnter, lift = 0.08f,
                     onLong = { actions.onStripItem("tool:ADJUST") }, longMs = cfg.longPressMs.toLong()
                 )
             }
@@ -638,7 +669,9 @@ private fun RowScope.ActionKey(
     text: String? = null,
     lift: Float = 0f,
     onLong: (() -> Unit)? = null,
-    longMs: Long = 350L
+    longMs: Long = 350L,
+    textSp: Int = 14,
+    inkOverride: Color? = null
 ) {
     val gap = LocalKeyGap.current
     var pressed by remember { mutableStateOf(false) }
@@ -675,9 +708,9 @@ private fun RowScope.ActionKey(
             .glassKey(env, cornerDp = 12f, lift = lift + animLift(pressed, 0.25f), tint = tint),
         contentAlignment = Alignment.Center
     ) {
-        val ink = if (tint.alpha > 0.3f) env.palette.onEnter else env.palette.text
+        val ink = inkOverride ?: if (tint.alpha > 0.3f) env.palette.onEnter else env.palette.text
         if (icon != null) Icon(icon, null, tint = ink, modifier = Modifier.size(22.dp))
-        if (text != null) Text(text, color = ink, fontSize = 14.sp, fontWeight = FontWeight.Medium)
+        if (text != null) Text(text, color = ink, fontSize = textSp.sp, fontWeight = FontWeight.Medium)
     }
 }
 

@@ -113,7 +113,7 @@ fun ResizeOverlay(state: KbState, actions: KbActions) {
                                 when (zone) {
                                     1 -> {
                                         val area = hDp - (y - grab)
-                                        val rows = if (cfg.numberRow) 5 else 4
+                                        val rows = (if (cfg.numberRow) 5 else 4) + (if (cfg.emojiRow) 1 else 0)
                                         val padTop = (4f - cfg.rowGapDp / 2f).coerceAtLeast(0f)
                                         val padBottom = (cfg.bottomPadDp - cfg.rowGapDp / 2f).coerceAtLeast(0f)
                                         val kh = ((area - padTop - padBottom) / rows - cfg.rowGapDp).roundToInt()
