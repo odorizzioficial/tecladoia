@@ -935,4 +935,7 @@
     <string name="kb_enter_rgb">RGB 回车键</string>
     <string name="kb_enter_rgb_sub">彩色边框和灯光在回车键上流动，和 RGB 布局一样。</string>
     <string name="news_all_44">闹钟和提醒现在可用数字输入时间（任意分钟）并有声音和振动开关。键盘新增数字行上方的最近表情行；在液态玻璃布局中，回车键可自定义颜色、保持玻璃或使用 RGB 灯光。截图提示默认开启，剪贴板文字完整显示。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">闹钟和提醒现在有指针式时钟：点按或拖动先选小时，再选分钟（任意分钟）。</string>
 </resources>

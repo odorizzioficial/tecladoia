@@ -935,4 +935,7 @@
     <string name="kb_enter_rgb">Enter con RGB</string>
     <string name="kb_enter_rgb_sub">Borde y luz de colores que recorren Enter, como en el diseño RGB.</string>
     <string name="news_all_44">Las alarmas y recordatorios ahora tienen hora digital (cualquier minuto, no solo de 5 en 5) e interruptores de sonido y vibración. El teclado tiene una fila de emojis recientes sobre los números y, en Vidrio Líquido, Enter puede tener su propio color, quedar en cristal o tener luz RGB. El aviso de captura viene activado y los textos del Portapapeles se ven completos.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">Las alarmas y recordatorios ahora tienen un reloj de agujas: toca o arrastra para elegir la hora y luego los minutos (cualquier minuto).</string>
 </resources>

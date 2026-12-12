@@ -214,23 +214,25 @@ private fun AlarmsTab() {
     var hour by remember { mutableStateOf(7) }
     var minute by remember { mutableStateOf(0) }
 
-    Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        DigitalTimeEntry(hour, minute) { h, m -> hour = h; minute = m }
-        Row(Modifier.fillMaxWidth().height(38.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+    LazyColumn(Modifier.fillMaxSize(), state = panelListState("alarms"), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        item { ClockTimePicker(hour, minute) { h, m -> hour = h; minute = m } }
+        item {
             ToolButton(
-                stringResource(R.string.kb_alarm_set), Modifier.weight(1f).fillMaxSize(),
+                stringResource(R.string.kb_alarm_set), Modifier.fillMaxWidth().height(38.dp),
                 accent = true, fontSize = 15,
                 onClick = { alarms = Alarms.add(context, hour, minute) }
             )
         }
-        SoundVibrateRow(Alarms.PREF_ALARM_SOUND, Alarms.PREF_ALARM_VIBRATE)
+        item { SoundVibrateRow(Alarms.PREF_ALARM_SOUND, Alarms.PREF_ALARM_VIBRATE) }
         if (alarms.isEmpty()) {
-            Text(
-                stringResource(R.string.kb_alarm_none), color = ToolText.copy(alpha = 0.6f),
-                fontSize = 13.sp, modifier = Modifier.padding(8.dp)
-            )
+            item {
+                Text(
+                    stringResource(R.string.kb_alarm_none), color = ToolText.copy(alpha = 0.6f),
+                    fontSize = 13.sp, modifier = Modifier.padding(8.dp)
+                )
+            }
         }
-        LazyColumn(Modifier.fillMaxSize(), state = panelListState("alarms"), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+        run {
             items(alarms, key = { it.id }) { a ->
                 Row(
                     Modifier

@@ -935,4 +935,7 @@
     <string name="kb_enter_rgb">Enter RGB</string>
     <string name="kb_enter_rgb_sub">Contur și lumină colorate care aleargă pe Enter, ca în aspectul RGB.</string>
     <string name="news_all_44">Alarmele și mementourile au acum oră digitală (orice minut) și comutatoare pentru sunet și vibrație. Tastatura are un rând de emoji recente peste cifre, iar în Sticlă lichidă Enter poate avea culoare proprie, rămâne din sticlă sau are lumină RGB. Oferta de captură e activă implicit, iar textele din Clipboard apar complet.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">Alarmele și mementourile au acum un ceas cu ace: atinge sau trage pentru a alege ora, apoi minutele (orice minut).</string>
 </resources>

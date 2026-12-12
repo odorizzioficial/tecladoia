@@ -20,7 +20,7 @@ data class ReleaseNotes(
 object Changelog {
 
     /** Versao atual: comparada com a ultima vista para abrir as novidades. */
-    const val CURRENT = "1.10.3"
+    const val CURRENT = "1.10.4"
 
     /** Primeira versao coberta pela lista de novidades. */
     const val SINCE = "1.2.1"
@@ -74,7 +74,8 @@ object Changelog {
                 R.string.news_all_41,
                 R.string.news_all_42,
                 R.string.news_all_43,
-                R.string.news_all_44
+                R.string.news_all_44,
+                R.string.news_all_45
             )
         )
     )

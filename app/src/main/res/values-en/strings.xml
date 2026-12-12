@@ -935,4 +935,7 @@
     <string name="kb_enter_rgb">RGB Enter key</string>
     <string name="kb_enter_rgb_sub">Colored rim and light running around Enter, like the RGB layout.</string>
     <string name="news_all_44">Alarms and reminders now have a digital time entry (any minute, not just steps of 5) plus sound and vibration switches. The keyboard gained a row of recent emojis above the numbers and, in Liquid Glass, the Enter key can have its own color, stay glass or get RGB light. The screenshot offer is on by default and Clipboard texts are shown in full.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">Alarms and reminders now have an analog clock: tap or drag to pick the hour and then the minutes (any minute).</string>
 </resources>

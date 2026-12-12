@@ -935,4 +935,7 @@
     <string name="kb_enter_rgb">Entrée en RGB</string>
     <string name="kb_enter_rgb_sub">Bordure et lumière colorées qui parcourent Entrée, comme dans la disposition RGB.</string>
     <string name="news_all_44">Alarmes et rappels ont maintenant une heure numérique (n’importe quelle minute) et des interrupteurs son et vibration. Le clavier ajoute une rangée d’emojis récents au-dessus des chiffres et, en Verre liquide, Entrée peut avoir sa couleur, rester en verre ou avoir une lumière RGB. L’offre de capture est activée par défaut et les textes du presse-papiers s’affichent en entier.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">Alarmes et rappels ont maintenant une horloge à aiguilles : touchez ou faites glisser pour choisir l’heure puis les minutes (n’importe lesquelles).</string>
 </resources>

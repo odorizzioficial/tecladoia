@@ -935,4 +935,7 @@
     <string name="kb_enter_rgb">EnterキーをRGBに</string>
     <string name="kb_enter_rgb_sub">RGBレイアウトのように、Enterキーに色付きの枠と光が流れます。</string>
     <string name="news_all_44">アラームとリマインダーはデジタル入力（1分刻み）になり、音と振動のスイッチを追加。キーボードの数字の上に最近の絵文字の行を追加し、リキッドガラスではEnterキーの色を変えたり、ガラスやRGBにできます。スクショの提案は初期でオン、クリップボードの文章は全文表示になりました。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">アラームとリマインダーに針式の時計を追加。タップやドラッグで時、続けて分（1分刻み）を選べます。</string>
 </resources>

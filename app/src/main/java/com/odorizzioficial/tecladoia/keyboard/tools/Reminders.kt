@@ -131,7 +131,7 @@ fun RemindersPanel(state: KbState, actions: KbActions) {
                 { state.remYear = maxOf(thisYear, state.remYear - 1) },
                 { state.remYear = minOf(thisYear + 10, state.remYear + 1) })
         }
-        DigitalTimeEntry(state.remHour, state.remMinute) { h, m -> state.remHour = h; state.remMinute = m }
+        ClockTimePicker(state.remHour, state.remMinute) { h, m -> state.remHour = h; state.remMinute = m }
         SoundVibrateRow(Alarms.PREF_REM_SOUND, Alarms.PREF_REM_VIBRATE)
         if (error) {
             Text(

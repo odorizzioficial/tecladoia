@@ -954,4 +954,7 @@
     <string name="kb_enter_rgb">Enter com RGB</string>
     <string name="kb_enter_rgb_sub">Moldura e luz coloridas que correm no Enter, como no layout RGB.</string>
     <string name="news_all_44">Alarmes e lembretes agora têm hora digital (qualquer minuto, não só de 5 em 5) e chaves de som e vibração. O teclado ganhou uma fileira de emojis recentes sobre os números e, no Vidro Líquido, o Enter pode ter cor própria, ficar em vidro ou ter luz RGB. O aviso de print vem ligado por padrão e os textos da Área de transferência aparecem inteiros.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_45">Alarmes e lembretes agora têm um relógio de ponteiros: toque ou arraste para escolher a hora e depois os minutos (qualquer minuto).</string>
 </resources>
