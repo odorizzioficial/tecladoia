@@ -917,4 +917,10 @@
     <string name="kb_keycfg_left">Tecla izquierda (junto a la coma)</string>
     <string name="kb_keycfg_right">Tecla derecha (junto a enter)</string>
     <string name="news_all_42">Personalizar tecla es más simple: el teclado aparece con solo las dos teclas junto al espacio activas, toca una para elegir su atajo. Cortar o copiar texto, enlaces y capturas aparece en la barra para pegar, y cortar ya no deja una sugerencia vieja. Activar el teclado vuelve a la pantalla correcta.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">Esperando a VirusTotal… %1$d s. Su cola a veces tarda, no se ha bloqueado.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">Verificar virus: cuando VirusTotal tarda, el teclado muestra los segundos de espera y una barra continua para saber que no se ha bloqueado.</string>
 </resources>

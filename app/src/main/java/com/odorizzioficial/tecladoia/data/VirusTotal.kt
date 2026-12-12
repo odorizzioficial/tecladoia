@@ -59,6 +59,9 @@ object VirusScan {
     /** Andamento da verificacao (0..1), so para a pessoa ver que nao travou. */
     var progress by mutableStateOf(0f)
 
+    /** Segundos desde que a verificacao comecou. */
+    var elapsedSec by mutableStateOf(0)
+
     /** Nome (e tamanho) do arquivo em verificacao. */
     var subject by mutableStateOf("")
 
@@ -186,11 +189,14 @@ object VirusScan {
         job?.cancel()
         result = VtResult.Working
         progress = 0f
+        elapsedSec = 0
         job = scope.launch {
+            val t0 = System.currentTimeMillis()
             val ticker = launch {
                 while (true) {
                     delay(300)
                     progress += (0.95f - progress) * 0.05f
+                    elapsedSec = ((System.currentTimeMillis() - t0) / 1000).toInt()
                 }
             }
             val r = try {

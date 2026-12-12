@@ -164,9 +164,13 @@ fun VirusPanel(state: KbState, actions: KbActions) {
             }
             else -> {
                 val (text, color) = when (res) {
-                    is VtResult.Working -> stringResource(
-                        if (VirusScan.phase == 1) R.string.kb_virus_sending else R.string.kb_virus_working,
-                        (VirusScan.progress * 100).toInt()
+                    is VtResult.Working -> (
+                        if (VirusScan.phase != 1 && VirusScan.progress >= 0.9f)
+                            stringResource(R.string.kb_virus_queue, VirusScan.elapsedSec)
+                        else stringResource(
+                            if (VirusScan.phase == 1) R.string.kb_virus_sending else R.string.kb_virus_working,
+                            (VirusScan.progress * 100).toInt()
+                        )
                     ) to ToolText
                     is VtResult.Error -> stringResource(
                         when (res.kind) {
@@ -190,12 +194,21 @@ fun VirusPanel(state: KbState, actions: KbActions) {
                             Text(res.detail, color = color.copy(alpha = 0.7f), fontSize = 11.sp)
                         }
                         if (res is VtResult.Working) {
-                            LinearProgressIndicator(
-                                progress = { VirusScan.progress },
-                                modifier = Modifier.fillMaxWidth().height(6.dp),
-                                color = ToolAccent,
-                                trackColor = Color.White.copy(alpha = 0.15f)
-                            )
+                            if (VirusScan.phase != 1 && VirusScan.progress >= 0.9f) {
+                                // Passou da estimativa: o VirusTotal esta na fila. Barra sem fim, para ninguem achar que travou.
+                                LinearProgressIndicator(
+                                    modifier = Modifier.fillMaxWidth().height(6.dp),
+                                    color = ToolAccent,
+                                    trackColor = Color.White.copy(alpha = 0.15f)
+                                )
+                            } else {
+                                LinearProgressIndicator(
+                                    progress = { VirusScan.progress },
+                                    modifier = Modifier.fillMaxWidth().height(6.dp),
+                                    color = ToolAccent,
+                                    trackColor = Color.White.copy(alpha = 0.15f)
+                                )
+                            }
                         }
                     }
                 }

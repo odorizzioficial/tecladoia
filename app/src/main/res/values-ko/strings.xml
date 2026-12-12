@@ -917,4 +917,10 @@
     <string name="kb_keycfg_left">왼쪽 키(쉼표 옆)</string>
     <string name="kb_keycfg_right">오른쪽 키(Enter 옆)</string>
     <string name="news_all_42">키 사용자 지정이 더 쉬워졌습니다: 스페이스 옆 두 키만 활성화되고 눌러서 단축 기능을 고릅니다. 텍스트·링크·스크린샷을 잘라내거나 복사하면 바에 나타나 붙여넣을 수 있고, 잘라낸 뒤 예전 추천이 남지 않습니다. 키보드 활성화 후 올바른 화면으로 돌아옵니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">VirusTotal 대기 중… %1$d초. 대기열이 느릴 때가 있으며 멈춘 것이 아닙니다.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">바이러스 검사: VirusTotal이 느릴 때 대기 시간(초)과 계속 움직이는 막대를 보여 줘서 멈춘 것이 아님을 알 수 있습니다.</string>
 </resources>

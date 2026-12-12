@@ -917,4 +917,10 @@
     <string name="kb_keycfg_left">Touche de gauche (à côté de la virgule)</string>
     <string name="kb_keycfg_right">Touche de droite (à côté d\'entrée)</string>
     <string name="news_all_42">Personnaliser la touche est plus simple : le clavier n\'active que les deux touches à côté de l\'espace, touchez-en une pour choisir son raccourci. Couper ou copier un texte, un lien ou une capture s\'affiche dans la barre pour coller, et couper ne laisse plus de suggestion périmée. Activer le clavier revient à l\'écran voulu.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">En attente de VirusTotal… %1$d s. Sa file est parfois lente, ce n\'est pas bloqué.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">Vérifier les virus : quand VirusTotal est lent, le clavier affiche les secondes d\'attente et une barre continue pour montrer que rien n\'est bloqué.</string>
 </resources>

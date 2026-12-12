@@ -38,8 +38,8 @@ android {
         applicationId = "com.odorizzioficial.tecladoia"
         minSdk = 26
         targetSdk = 35
-        versionCode = 40
-        versionName = "1.10.1"
+        versionCode = 41
+        versionName = "1.10.2"
         vectorDrawables.useSupportLibrary = true
     }
 

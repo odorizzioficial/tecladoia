@@ -917,4 +917,10 @@
     <string name="kb_keycfg_left">左侧按键（逗号旁）</string>
     <string name="kb_keycfg_right">右侧按键（回车旁）</string>
     <string name="news_all_42">自定义按键更简单：键盘只启用空格两侧的两个按键，点按其一即可选择快捷方式。剪切或复制文字、链接和截图都会出现在键盘栏供粘贴，剪切后不再残留旧建议。启用键盘后会回到正确的界面。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">正在等待 VirusTotal… %1$d 秒。其队列有时较慢，并没有卡住。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">病毒检查：VirusTotal 较慢时，键盘会显示等待秒数和持续进度条，让你知道没有卡住。</string>
 </resources>

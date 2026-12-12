@@ -936,4 +936,10 @@
     <string name="kb_keycfg_left">Tecla da esquerda (ao lado da vírgula)</string>
     <string name="kb_keycfg_right">Tecla da direita (ao lado do enter)</string>
     <string name="news_all_42">Personalizar tecla ficou mais simples: o teclado aparece com só as duas teclas ao lado do espaço ativas, toque numa para escolher o atalho. Recortar ou copiar texto, link e print agora aparece na barra para colar, e recortar não deixa mais sugestão velha. Ativar o teclado volta direto para a tela certa.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">Aguardando o VirusTotal… %1$d s. A fila dele às vezes demora, não travou.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">Verificar vírus: quando o VirusTotal demora, o teclado mostra os segundos de espera e uma barra contínua, para você saber que não travou.</string>
 </resources>

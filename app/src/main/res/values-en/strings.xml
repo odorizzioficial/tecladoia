@@ -917,4 +917,10 @@
     <string name="kb_keycfg_left">Left key (next to the comma)</string>
     <string name="kb_keycfg_right">Right key (next to enter)</string>
     <string name="news_all_42">Customize key is simpler: the keyboard shows with only the two keys next to the space bar active, tap one to pick its shortcut. Cutting or copying text, links and screenshots now shows in the bar to paste, and cutting no longer leaves a stale suggestion. Enabling the keyboard returns to the right screen.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">Waiting for VirusTotal… %1$d s. Its queue is sometimes slow, it hasn\'t frozen.</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">Virus check: when VirusTotal is slow, the keyboard shows the waiting seconds and a continuous bar so you know it hasn\'t frozen.</string>
 </resources>

@@ -917,4 +917,10 @@
     <string name="kb_keycfg_left">左のキー（カンマの隣）</string>
     <string name="kb_keycfg_right">右のキー（Enterの隣）</string>
     <string name="news_all_42">キーのカスタマイズが簡単に：スペースの両隣の2キーだけが有効になり、タップしてショートカットを選べます。テキスト・リンク・スクショの切り取り/コピーがバーに表示され貼り付け可能に。切り取り後に古い候補が残りません。キーボード有効化後は正しい画面に戻ります。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="kb_virus_queue">VirusTotalを待っています… %1$d 秒。キューが混むことがあります。止まってはいません。</string>
+
+    <!-- Teclado 1.5.1 -->
+    <string name="news_all_43">ウイルス確認：VirusTotalが遅いときは、待機秒数と動き続けるバーを表示し、止まっていないことが分かります。</string>
 </resources>
